@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-109",
+  "phase": "before",
+  "screen": "completion-review",
+  "state": "review",
+  "overlay": null,
+  "url": "/completion-review?state=review",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:0f6944a7d11eb586db176b31aaac02ae8e7f07708a2a68c2c871aa218604aaf2",
+  "measuredAt": "2026-11-09T01:49:55.463Z",
+  "screenshot": "design/04-build/evidence/rv-109--completion-review--review--before.png",
+  "elements": [
+    {
+      "selector": ".review-head",
+      "index": 0,
+      "tag": "section.review-head",
+      "text": "완료 확인을 마쳤어요 남겨 주신 후기는 다른 고객이 기사님을 고를 때 도",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 56,
+        "width": 390,
+        "height": 207
+      },
+      "fontSize": "26px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.h1",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 159.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 159.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".review-head .h1",
+      "index": 0,
+      "tag": "h1.h1",
+      "text": "완료 확인을 마쳤어요",
+      "disabled": false,
+      "rect": {
+        "x": 87.9,
+        "y": 144,
+        "width": 214.3,
+        "height": 35
+      },
+      "fontSize": "26px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.h1",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 93.9,
+            "y": 161.5
+          },
+          "rgb": "rgb(51, 53, 57)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 83.9,
+            "y": 161.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 11.16
+      }
+    },
+    {
+      "selector": "[data-testid=star-card]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "별점을 선택해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 263,
+        "width": 358,
+        "height": 115
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.st__label",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 320.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 320.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

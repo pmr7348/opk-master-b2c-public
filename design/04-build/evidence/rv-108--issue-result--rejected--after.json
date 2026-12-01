@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-108",
+  "phase": "after",
+  "screen": "issue-result",
+  "state": "rejected",
+  "overlay": null,
+  "url": "/issue-result?state=rejected",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:04a66931d2ac67c01dc873c7010cdf31c43086cf1e51aa159dfbb9962538e3e9",
+  "measuredAt": "2026-11-09T01:58:22.135Z",
+  "screenshot": "design/04-build/evidence/rv-108--issue-result--rejected--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=auto-complete-note]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_warning",
+      "text": "12월 12일⁠(토)⁠에 자동으로 완료돼요 이의 신청을 하면 결과가 나올",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 1068.7,
+        "width": 358,
+        "height": 66
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_warning",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 1101.7
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 1101.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1.03,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    }
+  ]
+}

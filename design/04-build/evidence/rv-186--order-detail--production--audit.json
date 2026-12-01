@@ -1,0 +1,200 @@
+{
+  "tool": "measure",
+  "tag": "rv-186",
+  "phase": "audit",
+  "screen": "order-detail",
+  "state": "production",
+  "overlay": null,
+  "url": "/order-detail?state=production",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:4aa8cf47c158cd49a5deb47a18da8eb99a175dbe4ec7b5b75587d3132840ec67",
+  "measuredAt": "2026-11-16T01:27:51.744Z",
+  "screenshot": "design/04-build/evidence/rv-186--order-detail--production--audit.png",
+  "elements": [
+    {
+      "selector": ".payinfo__sub",
+      "index": 0,
+      "tag": "div.payinfo__sub",
+      "text": "후보는 3개예요. 하나를 고르면 시공 일정이 확정돼요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 423,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.sent",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 445
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 445
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".payinfo__sub",
+      "index": 1,
+      "tag": "div.payinfo__sub",
+      "text": "11월 12일⁠(목)⁠ 오후 3시까지는 전액 취소할 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 479,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.sent",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 501
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 501
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".card__cap",
+      "index": 0,
+      "tag": "div.card__cap.card__cap--x2",
+      "text": "실측비 30,000원은 시공 대금에서 뺐어요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 2219.8,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.sent",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 2230.8
+          },
+          "rgb": "rgb(183, 184, 185)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 2230.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.99
+      }
+    },
+    {
+      "selector": ".card__cap",
+      "index": 1,
+      "tag": "div.card__cap.card__cap--x2",
+      "text": "시공 대금은 모두 냈어요. 추가 작업이 필요하면 앱에서 금액을 보여 드리",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 2249.8,
+        "width": 318,
+        "height": 66
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.sent",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 2282.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 2282.8
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

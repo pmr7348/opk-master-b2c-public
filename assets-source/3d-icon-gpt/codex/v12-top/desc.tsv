@@ -1,0 +1,9 @@
+one-sliding	ONE single glass panel slid fully to the RIGHT along a top track, parked in front of the right wall; the green zone is the floor strip directly in front of the right wall where the parked panel sits (as wide as the panel)
+perfect-sliding	three linked glass panels stacked together at the LEFT side, parked in front of the left wall; the green zone is the floor strip in front of the left wall where the stacked panels sit
+double-sliding	two glass panels overlapped on the LEFT half of the opening, one behind the other on two parallel tracks; the green zone is the floor strip in front of the left wall covering the overlapped panels
+bi-parting-sliding	two glass panels slid apart to the LEFT and RIGHT, each parked in front of its side wall; TWO green zones, one in front of each side wall
+pocket	the glass panel slid almost completely INSIDE a thick hollow wall cavity on the right (wall cut away slightly so the hidden panel is visible inside); the green zone is INSIDE the wall cavity, the floor in front of the walls stays clear
+hanger-hidden	a single glass panel hanging from a top track with two round rollers, slid fully to the LEFT in front of the left wall, NO floor rail; the green zone is the floor strip in front of the left wall
+folding	several narrow glass panels folded accordion-style (zig-zag) and gathered at the RIGHT end of the opening, sticking out into the room; the green zone is the floor area right in front of the folded stack
+center-pivot	one large glass door rotated about 80 degrees on a CENTRAL vertical pivot, standing almost perpendicular in the middle of the opening; the green zone is a CIRCULAR area on the floor on BOTH sides of the opening around the pivot (the area the door sweeps)
+swing	one glass door on hinges at the LEFT edge swung open about 90 degrees into the room; the green zone is a QUARTER-CIRCLE fan on the floor in front of the opening that the door sweeps

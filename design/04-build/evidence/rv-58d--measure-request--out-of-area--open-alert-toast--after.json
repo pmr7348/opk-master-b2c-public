@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-58d",
+  "phase": "after",
+  "screen": "measure-request",
+  "state": "out-of-area",
+  "overlay": "open-alert-toast",
+  "url": "/measure-request?state=out-of-area",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:21.943Z",
+  "screenshot": "design/04-build/evidence/rv-58d--measure-request--out-of-area--open-alert-toast--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=get-open-alert]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "알림 신청 완료",
+      "disabled": true,
+      "rect": {
+        "x": 20,
+        "y": 728,
+        "width": 350,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-box.bottom-action-area"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 754
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 754
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.36,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

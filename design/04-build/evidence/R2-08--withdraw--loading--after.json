@@ -1,0 +1,156 @@
+{
+  "tool": "measure",
+  "tag": "R2-08",
+  "phase": "after",
+  "screen": "withdraw",
+  "state": "loading",
+  "overlay": null,
+  "url": "/withdraw?state=loading",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:4a6bc62bf9243e8160290a26ab9ccacb8702707bf47b50e2909054051bd7e590",
+  "measuredAt": "2026-11-24T08:30:27.500Z",
+  "screenshot": "design/04-build/evidence/R2-08--withdraw--loading--after.png",
+  "elements": [
+    {
+      "selector": ".page .cards > .card",
+      "index": 0,
+      "tag": "div.card",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 243,
+        "width": 358,
+        "height": 166
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.card",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 326
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 326
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".page .cards > .card",
+      "index": 1,
+      "tag": "div.card",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 421,
+        "width": 358,
+        "height": 189
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.card",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 515.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 515.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".page .cards > .card",
+      "index": 2,
+      "tag": "div.card",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 622,
+        "width": 358,
+        "height": 311
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.card",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 777.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 777.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

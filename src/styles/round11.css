@@ -1,0 +1,469 @@
+/* 라운드 11 — 전체 정밀 검수 반영 (design-rules §20 · 값은 SEED 토큰만) */
+
+/* §20.3 예외 한 모양 — 본문 영역 flex:1 · 안의 블록 세로 가운데 · 아래 보정 x16 */
+.exception-fill {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: var(--seed-dimension-x16);
+}
+.exception-fill > .cards:last-child {
+  padding-bottom: 0;
+}
+.hero__icon3d--96 {
+  width: calc(var(--seed-dimension-x16) * 1.5);
+  height: calc(var(--seed-dimension-x16) * 1.5);
+}
+.lead--exception {
+  padding-inline: var(--seed-dimension-x6);
+  text-align: center;
+}
+
+/* ui-33 · wr-21 */
+.consent__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+}
+.pb__hint[data-testid="pay-locked-reason"] {
+  margin-bottom: calc(var(--seed-dimension-x3) - var(--seed-dimension-x2_5));
+}
+
+/* ui-34 단계 표시줄 — 오른쪽 라벨 칸 폭 고정 96 · 오른쪽 정렬 */
+.lstep__label {
+  width: calc(var(--seed-dimension-x16) * 1.5);
+  text-align: right;
+}
+
+/* ui-06 login-start.error — 두 묶음 간격 x4 (그래픽 크기는 auth.css · §20.19) */
+.login__error {
+  margin-bottom: var(--seed-dimension-x1);
+}
+
+/* ui-25 주문 줄 썸네일 — 정사각 cover */
+.orderrow__thumb img,
+.orderrow__thumb [class*="seed-image-frame"] img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ui-28 주문 카드 위치 점 */
+.carousel-dots {
+  margin-top: var(--seed-dimension-x3);
+}
+
+/* ui-13 home.loading — 실제 부품 크기 · 순서 · 모서리 그대로 낱개 */
+/* 도어 칸 뼈대 — 실제 칸(흰 r4 · 아이콘 56 · 이름 두 줄 자리)과 같은 크기 · 순서 · 모서리 */
+.doorcell--skel {
+  cursor: default;
+}
+.seed-skeleton.doorcell-skel-icon {
+  width: var(--seed-dimension-x14);
+  height: var(--seed-dimension-x14);
+  border-radius: var(--seed-radius-r3);
+}
+.seed-skeleton.casecell-skel {
+  border-radius: var(--seed-radius-r3);
+}
+.casecell-skel-wrap {
+  gap: var(--seed-dimension-x2);
+}
+.ordercard-skel,
+.cards > .card[aria-hidden="true"] {
+  border-radius: var(--seed-radius-r6);
+}
+
+/* ui-35 신뢰 카드 사실 줄 — 기본 줄바꿈 · 체크는 첫 줄 높이 칸의 가운데 */
+.facts-list li {
+  align-items: flex-start;
+  line-height: var(--seed-line-height-t5);
+}
+.facts-list li > span:last-child {
+  text-wrap: pretty;
+}
+.facts-list__check {
+  margin-top: calc((var(--seed-line-height-t5) - var(--seed-dimension-x5)) / 2);
+}
+
+/* §14 크기 단계 96 — SEED 에 x24 토큰이 없어 x16 × 1.5 */
+.ico3d--96 {
+  width: calc(var(--seed-dimension-x16) * 1.5);
+  height: calc(var(--seed-dimension-x16) * 1.5);
+}
+.exception-fill .cards > .full + .full {
+  margin-top: calc(var(--seed-dimension-x2) * -1);
+}
+
+/* ui-41 기사님 카드 안 전화 안내 — 버튼 바로 위 */
+.mc__call-note {
+  margin: 0 0 var(--seed-dimension-x3);
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* ui-36 아바타 — 사진이 없으면 그린 면 + 흰 이니셜 굵게 (56 칸 t7 · 48 칸 t6) */
+:root .seed-avatar__fallback {
+  background: var(--seed-color-fg-positive);
+  color: var(--seed-color-fg-neutral-inverted);
+  font-weight: var(--seed-font-weight-bold);
+}
+.profilecard .seed-avatar__fallback {
+  font-size: var(--seed-font-size-t7);
+}
+.mc .seed-avatar__fallback {
+  font-size: var(--seed-font-size-t6);
+}
+
+/* 고객센터 시트 — 전화 줄 시간 밖 모양(§4 비활성) · 안내 두 줄 */
+.support-hours-note p {
+  margin: 0;
+}
+.support-hours-note p + p {
+  margin-top: var(--seed-dimension-x1);
+}
+.support-call:is(:disabled, [disabled], [data-disabled]) {
+  background: var(--seed-color-bg-disabled);
+  border: 1px solid var(--seed-color-stroke-neutral-weak);
+  color: var(--seed-color-fg-neutral-subtle);
+}
+.sheet-footer > .support-call {
+  margin-top: 0;
+}
+
+/* ui-31 · pc-57 환불 계좌 입력 — 은행 · 계좌번호 · 예금주가 같은 outline large (흰 면 · 1px · r3 · x14), 사이 x3 */
+.form--refund {
+  gap: var(--seed-dimension-x3);
+}
+.selectfield--outline {
+  min-height: var(--seed-dimension-x14);
+  padding-block: 0;
+  border: 1px solid var(--seed-color-stroke-neutral-weak);
+  background: var(--seed-color-bg-layer-default);
+}
+.selectfield--outline:disabled {
+  background: var(--seed-color-bg-layer-basement);
+  color: var(--seed-color-fg-neutral);
+  cursor: progress;
+}
+.form--refund .field-label {
+  margin: 0 0 var(--seed-dimension-x2);
+}
+/* 신청 금액 면 — 흰 시트 안이라 회색 면 */
+.refund-amount-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+  padding: var(--seed-dimension-x4);
+  border-radius: var(--seed-radius-r3);
+  background: var(--seed-color-bg-neutral-weak);
+}
+.refund-amount-box__amount {
+  margin: 0;
+  font-size: var(--seed-font-size-t9);
+  line-height: 1.25;
+  font-weight: var(--seed-font-weight-bold);
+  font-variant-numeric: tabular-nums;
+}
+.refund-timing {
+  margin: 0;
+  text-align: left;
+}
+
+/* §20.7b 환불 안내 세 줄 — 금액(t6 굵게, 가장 먼저) → 받는 곳(t5) → 입금 시기(t4 보조) */
+.refundinfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+}
+.refundinfo__amount {
+  margin: 0;
+  font-size: var(--seed-font-size-t6);
+  line-height: var(--seed-line-height-t6);
+  font-weight: var(--seed-font-weight-bold);
+}
+.refundinfo__amount .ar__row {
+  font-size: var(--seed-font-size-t6);
+  line-height: var(--seed-line-height-t6);
+  font-weight: var(--seed-font-weight-bold);
+}
+.refundinfo__dest {
+  margin: 0;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral);
+}
+.refundinfo__timing {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+.refundinfo__none {
+  margin: 0;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+}
+.dialog-amount .refundinfo {
+  padding: var(--seed-dimension-x3) 0;
+}
+.dialog-amount .ar {
+  padding: 0;
+}
+
+/* ui-08 지갑 잔액 카드 — 한 부품 · 한 배치 */
+.walletbal {
+  gap: 0;
+}
+.walletbal__top {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x3);
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  text-align: left;
+  color: var(--seed-color-fg-neutral);
+}
+.walletbal__top--link {
+  cursor: pointer;
+}
+.walletbal__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--seed-dimension-x0_5);
+  min-width: 0;
+}
+.walletbal__amount {
+  font-size: var(--seed-font-size-t9);
+  line-height: 1.25;
+  font-weight: var(--seed-font-weight-bold);
+  font-variant-numeric: tabular-nums;
+}
+.walletbal__rows {
+  display: flex;
+  flex-direction: column;
+  margin-top: var(--seed-dimension-x4);
+  border-top: 1px solid var(--seed-color-stroke-neutral-subtle);
+}
+.walletbal__row {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x3);
+  min-height: var(--seed-dimension-x12);
+  padding-top: var(--seed-dimension-x2);
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-variant-numeric: tabular-nums;
+}
+.walletbal__row > :first-child {
+  flex: 1;
+  color: var(--seed-color-fg-neutral-muted);
+}
+.walletbal__row + .walletbal__row {
+  padding-top: var(--seed-dimension-x1);
+}
+.walletbal__reason {
+  margin: var(--seed-dimension-x1) 0 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-align: right;
+}
+.walletbal__row .seed-action-button {
+  min-height: var(--seed-dimension-x10);
+}
+.review-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--seed-dimension-x2);
+}
+/* 내역 칩 5개 — 한 줄 (390 · 360 에서 줄이 갈라지지 않게 칩 간격 · 안쪽 여백을 줄임), 칩 높이 고정 x10 (wr-02 · rv-102) */
+.chips--filter {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--seed-dimension-x1_5);
+  overflow: visible;
+}
+.chips--filter .chip-pick {
+  height: var(--seed-dimension-x10);
+  min-height: var(--seed-dimension-x10);
+  padding-inline: var(--seed-dimension-x1);
+}
+.notice-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+}
+.notice-card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-bold);
+}
+.notice-card__check {
+  display: inline-flex;
+  flex: none;
+  color: var(--seed-color-fg-positive-contrast);
+}
+.notice-card__sub {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* ui-20 measure-payment 첫 화면 — 실측비에 포함된 것 세 줄 행 높이 x10 · 아이콘 x6 */
+.incl {
+  gap: var(--seed-dimension-x1);
+}
+.incl li {
+  min-height: var(--seed-dimension-x10);
+}
+.incl__icon {
+  width: var(--seed-dimension-x6);
+  height: var(--seed-dimension-x6);
+}
+
+/* ui-26 빈 사진 칸 — 점선 1px dashed + 가운데 + (실선 흰 칸 금지) */
+:root .seed-attachment-input-trigger__root {
+  box-shadow: none;
+  border: 1px dashed var(--seed-color-stroke-neutral-muted);
+  color: var(--seed-color-fg-neutral-subtle);
+  --seed-icon-color: var(--seed-color-fg-neutral-subtle);
+}
+
+/* SEED 스타일이 화면 조각(lazy chunk)과 함께 한 번 더 뒤에 실리므로 SEED 클래스를 덮는 규칙은 :root 로 우선순위를 올린다 */
+/* ui-21 달력 3곳 — 요일 muted · 날짜 fg-neutral · 지난 날짜 subtle(취소선 없음) · 오늘 = 숫자 아래 점 */
+:root .seed-date-picker__weekday {
+  color: var(--seed-color-fg-neutral-muted);
+}
+:root .seed-date-picker__dateButton {
+  color: var(--seed-color-fg-neutral);
+}
+:root .seed-date-picker__dateButton:is([data-unavailable], :disabled, [disabled], [data-disabled]) {
+  color: var(--seed-color-fg-neutral-subtle);
+}
+:root .seed-date-picker__dateButton[data-unavailable] [data-date-picker-day] {
+  text-decoration: none;
+}
+/* 면 있는 원은 "선택됨"(주황 면) 하나뿐 — 오늘은 숫자 아래 점 */
+:root .seed-date-picker__dateButton[data-today]:before {
+  background-color: var(--seed-color-bg-transparent);
+}
+:root .seed-date-picker__dateButton:is([aria-selected="true"], [data-selected]):before {
+  background-color: var(--seed-color-bg-brand-solid);
+}
+:root .seed-date-picker__dateButton[data-today] .seed-date-picker__dateContent::after {
+  content: "";
+  position: absolute;
+  top: calc(var(--seed-dimension-x1) * 9);
+  left: 50%;
+  width: var(--seed-dimension-x1);
+  height: var(--seed-dimension-x1);
+  border-radius: var(--seed-radius-full);
+  background: var(--seed-color-bg-positive-solid);
+  transform: translateX(-50%);
+}
+:root .seed-date-picker__dateButton[data-today]:is([aria-selected="true"], [data-selected]) .seed-date-picker__dateContent::after {
+  background: var(--seed-color-fg-neutral-inverted);
+}
+
+/* ui-29 도어 타일 — 제목 t5 중간 → 보충 줄 t4 fg-neutral 중간 굵기 → 설명 t4 muted 보통. 보충 줄 색 · 굵기는 SelectTile.css 에 있다 (같은 우선순위에서 컴포넌트 CSS 에 져 반영되지 않던 것 · R4-01). 보충 ↔ 설명 x1 */
+.stile__alias + .stile__desc {
+  /* §20.11 별칭 ↔ 설명 x1 (칸 사이 gap x0_5 + 이 여백 x0_5) */
+  margin-top: var(--seed-dimension-x0_5);
+}
+
+/* ui-16 out-of-area-applied — 그린 체크 + 한 줄 안내 (Callout 아님 · 면 없음) */
+.applied-notice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--seed-dimension-x2);
+  margin: 0;
+  padding-inline: var(--seed-dimension-x6);
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral);
+  text-align: center;
+}
+.applied-notice__check {
+  display: inline-flex;
+  flex: none;
+  color: var(--seed-color-fg-positive-contrast);
+}
+
+/* ui-10 노랑 Callout 안 배지 — 노랑 배지 금지 → 흰 알약 */
+.white-pill {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: var(--seed-dimension-x0_5) var(--seed-dimension-x2_5);
+  border-radius: var(--seed-radius-full);
+  background: var(--seed-color-bg-layer-default);
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-warning-contrast);
+}
+
+/* ui-14 채팅 번호 경고의 잠긴 [보내기] — 입력이 빈 때와 한 모양(§4 비활성: 회색 면 + 1px 선 + 한 단계 진한 글자) */
+.inputbar .seed-action-button--variant_brandSolid[data-locked] {
+  background: var(--seed-color-bg-disabled);
+  box-shadow: inset 0 0 0 1px var(--seed-color-stroke-neutral-weak);
+  border: 0;
+  color: var(--seed-color-fg-neutral-subtle);
+  --seed-prefix-icon-color: var(--seed-color-fg-neutral-subtle);
+}
+
+/* ui-30 탈퇴 두 카드 — 같은 글머리(앞 칸 x5): 사라지는 것 = 엑스 critical · 남는 것 = 체크 그린 */
+.loselist li {
+  display: grid;
+  grid-template-columns: var(--seed-dimension-x5) minmax(0, 1fr);
+  column-gap: var(--seed-dimension-x2);
+  row-gap: var(--seed-dimension-x0_5);
+}
+.loselist li > :not(.loselist__mark) {
+  grid-column: 2;
+}
+.loselist__mark {
+  display: inline-flex;
+  grid-row: 1;
+  align-items: center;
+  justify-content: center;
+  width: var(--seed-dimension-x5);
+  height: var(--seed-line-height-t5);
+}
+.loselist__mark--lose {
+  color: var(--seed-color-fg-critical);
+}
+.loselist__mark--keep {
+  color: var(--seed-color-fg-positive-contrast);
+}
+
+/* 누르는 영역 40 — SEED 인라인 배너 링크(높이 24)는 보이는 크기는 그대로 두고 눌리는 영역만 위아래로 넓힌다 */
+.seed-inline-banner__link {
+  position: relative;
+}
+.seed-inline-banner__link::after {
+  content: "";
+  position: absolute;
+  inset: calc(var(--seed-dimension-x2) * -1) 0;
+}
+:root .seed-date-picker__dateButton:is([aria-selected="true"], [data-selected]) {
+  color: var(--seed-color-fg-neutral-inverted);
+}
+
+/* rv-93 · rv-91 시트 이유 줄 — 왼쪽 정렬 · 버튼과 줄 사이 x3 (푸터 gap x2 + 아래 x1). 로그인 시트(auth)는 푸터 gap 이 이미 x3 */
+.sheet-opk:not(.sheet-opk--auth) .sheet-footer > .sheet-reason {
+  margin-bottom: var(--seed-dimension-x1);
+}

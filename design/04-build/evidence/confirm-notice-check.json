@@ -1,0 +1,19 @@
+{
+ "codeHash": "sha256:99ee1ee57b9f86ba14a4d7c168bf7ba880854acddf1178fc3fbcc2add032f7d5",
+ "widths": [
+  {
+   "width": 360,
+   "noticeTop": 541,
+   "noticeBottom": 648,
+   "barTop": 696,
+   "hidden": false
+  },
+  {
+   "width": 390,
+   "noticeTop": 541,
+   "noticeBottom": 648,
+   "barTop": 696,
+   "hidden": false
+  }
+ ]
+}

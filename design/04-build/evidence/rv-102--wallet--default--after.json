@@ -1,0 +1,368 @@
+{
+  "tool": "measure",
+  "tag": "rv-102",
+  "phase": "after",
+  "screen": "wallet",
+  "state": "default",
+  "overlay": null,
+  "url": "/wallet?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bb159c46e7186e456f34feb1323c4776e5590ca964db92c9d237856015944611",
+  "measuredAt": "2026-11-09T00:31:59.246Z",
+  "screenshot": "design/04-build/evidence/rv-102--wallet--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=history-chips]",
+      "index": 0,
+      "tag": "div.chips.chips--filter",
+      "text": "전체 충전 결제 환불 입금 보상",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 363,
+        "width": 318,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 383
+          },
+          "rgb": "rgb(237, 246, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "전체",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 363,
+        "width": 48,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgb(237, 246, 235)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(237, 246, 235)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 383
+          },
+          "rgb": "rgb(237, 246, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.42,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 1,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "충전",
+      "disabled": false,
+      "rect": {
+        "x": 90,
+        "y": 363,
+        "width": 48,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 96,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 86,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 2,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "결제",
+      "disabled": false,
+      "rect": {
+        "x": 144,
+        "y": 363,
+        "width": 48,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 150,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 140,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 3,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "환불 입금",
+      "disabled": false,
+      "rect": {
+        "x": 198,
+        "y": 363,
+        "width": 71.8,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 204,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 194,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 4,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "보상",
+      "disabled": false,
+      "rect": {
+        "x": 275.8,
+        "y": 363,
+        "width": 48,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 281.8,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 271.8,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/rv-102--wallet--default--before.json",
+    "beforeCodeHash": "sha256:026cbaea82c0914758a1dcc708c0f8768fa78ef0306b6f117b7928f2d74063ba",
+    "changes": [
+      {
+        "element": "[data-testid=history-chips][0]",
+        "field": "rect.height",
+        "before": 88,
+        "after": 40
+      },
+      {
+        "element": "[data-testid=history-chips][0]",
+        "field": "pixel.surface",
+        "before": "rgb(255, 255, 255)",
+        "after": "rgb(237, 246, 235)"
+      },
+      {
+        "element": "[data-testid^=history-chip-][0]",
+        "field": "rect.width",
+        "before": 52.2,
+        "after": 48
+      },
+      {
+        "element": "[data-testid^=history-chip-][1]",
+        "field": "rect.width",
+        "before": 52.2,
+        "after": 48
+      },
+      {
+        "element": "[data-testid^=history-chip-][1]",
+        "field": "rect.x",
+        "before": 96.2,
+        "after": 90
+      },
+      {
+        "element": "[data-testid^=history-chip-][2]",
+        "field": "rect.width",
+        "before": 52.2,
+        "after": 48
+      },
+      {
+        "element": "[data-testid^=history-chip-][2]",
+        "field": "rect.x",
+        "before": 156.4,
+        "after": 144
+      },
+      {
+        "element": "[data-testid^=history-chip-][3]",
+        "field": "rect.width",
+        "before": 79.8,
+        "after": 71.8
+      },
+      {
+        "element": "[data-testid^=history-chip-][3]",
+        "field": "rect.x",
+        "before": 216.6,
+        "after": 198
+      },
+      {
+        "element": "[data-testid^=history-chip-][4]",
+        "field": "rect.width",
+        "before": 52.2,
+        "after": 48
+      },
+      {
+        "element": "[data-testid^=history-chip-][4]",
+        "field": "rect.x",
+        "before": 36,
+        "after": 275.8
+      },
+      {
+        "element": "[data-testid^=history-chip-][4]",
+        "field": "rect.y",
+        "before": 411,
+        "after": 363
+      }
+    ]
+  }
+}

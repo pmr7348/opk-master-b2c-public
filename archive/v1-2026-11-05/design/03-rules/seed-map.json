@@ -1,0 +1,5791 @@
+{
+  "seedVersion": "2.6.1",
+  "screens": {
+    "measure-request": {
+      "default": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "question-progress",
+          "kind": "custom",
+          "component": "QuestionProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "question-step-label",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t5Bold",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "question-title",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t10Bold",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x3",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-dimension-x7"
+          ]
+        },
+        {
+          "element": "option-tiles",
+          "kind": "custom",
+          "component": "SelectTile",
+          "props": {
+            "layout": "choice"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-stroke-brand-solid",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x2_5",
+            "--seed-font-size-t5",
+            "--seed-font-size-t4",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "door-type-icon",
+          "kind": "seed",
+          "component": "ImageFrame",
+          "props": {
+            "ratio": "1:1",
+            "src": "public/assets/3d-blender/door-types/{perfect-sliding|double-sliding|bi-parting-sliding|pocket|hanger-hidden|folding|center-pivot|swing|unknown}.png",
+            "alt": ""
+          },
+          "tokens": [
+            "--seed-dimension-x14",
+            "--seed-dimension-x1"
+          ]
+        },
+        {
+          "element": "dont-know",
+          "kind": "custom",
+          "component": "SelectTile",
+          "props": {
+            "layout": "wide"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-stroke-brand-solid",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x14",
+            "--seed-font-size-t5"
+          ]
+        },
+        {
+          "element": "photo-upload",
+          "kind": "seed",
+          "component": "AttachmentInput",
+          "props": {},
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "next-step",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle"
+          ]
+        }
+      ],
+      "loading": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "question-progress",
+          "kind": "custom",
+          "component": "QuestionProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "price-skeleton",
+          "kind": "seed",
+          "component": "Skeleton",
+          "props": {
+            "radius": "8",
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        },
+        {
+          "element": "loading-message",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t4Regular"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4"
+          ]
+        }
+      ],
+      "estimate": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "question-progress",
+          "kind": "custom",
+          "component": "QuestionProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "price-range",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t9Bold"
+          },
+          "tokens": [
+            "--seed-font-size-t9",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "estimate-summary",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "price-note",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4"
+          ],
+          "note": "요약 카드(section-card) 안 맨 끝(estimate-summary 아래). 카드 바깥 회색 바탕 위에 두지 않는다"
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "book-measure",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ],
+      "schedule": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "question-progress",
+          "kind": "custom",
+          "component": "QuestionProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "question-step-label",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t5Bold",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "question-title",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t10Bold",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x3",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-dimension-x7"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "date-picker",
+          "kind": "seed",
+          "component": "DatePicker",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x10"
+          ]
+        },
+        {
+          "element": "ampm-chips",
+          "kind": "custom",
+          "component": "SelectTile",
+          "props": {
+            "layout": "option"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-stroke-brand-solid",
+            "--seed-radius-r3",
+            "--seed-dimension-x14",
+            "--seed-font-size-t5"
+          ]
+        },
+        {
+          "element": "selected-slots",
+          "kind": "seed",
+          "component": "Chip",
+          "props": {
+            "variant": "solid",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-color-bg-neutral-inverted"
+          ]
+        },
+        {
+          "element": "slot-limit-notice",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "warning"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "next-step",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle"
+          ]
+        }
+      ],
+      "confirm": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "question-progress",
+          "kind": "custom",
+          "component": "QuestionProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "request-summary",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "submit-notice",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4"
+          ],
+          "note": "요약 카드(section-card) 안 맨 끝(request-summary 아래)"
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "submit-request",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ],
+      "error": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "exception-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-dimension-x3",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "exception-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "exception-title",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t10Bold",
+            "textAlign": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "error-callout",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "critical"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5"
+          ],
+          "note": "큰 제목(exception-title) 아래 카드 바깥 알림 — 할 일 안내만 담는다(무슨 일은 제목이 말함). 머리글 아래 --seed-dimension-x5"
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "retry",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ],
+      "out-of-area": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "exception-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-dimension-x3",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "exception-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "exception-title",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t10Bold",
+            "textAlign": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "out-of-area-notice",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "warning"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5"
+          ],
+          "note": "큰 제목(exception-title) 아래 카드 바깥 알림 — 할 일 안내만 담는다(무슨 일은 제목이 말함). 머리글 아래 --seed-dimension-x5"
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "get-open-alert",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "edit-address",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "ghost",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "open-alert-toast",
+          "kind": "seed",
+          "component": "Snackbar",
+          "props": {
+            "variant": "default"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-inverted"
+          ]
+        }
+      ]
+    },
+    "measure-payment": {
+      "default": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "auto-cancel-timer",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "warning"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "request-summary",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t4Regular",
+            "color": "fg.neutralMuted",
+            "maxLines": 2
+          },
+          "tokens": [
+            "--seed-font-size-t4",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "fee-amount",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "fee-included",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "cancel-rule",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-color-fg-neutral",
+            "--seed-font-size-t5"
+          ]
+        },
+        {
+          "element": "pay-bar",
+          "kind": "custom",
+          "component": "PayBar",
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-color-bg-brand-solid",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "pay-and-find-master",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "signup-method-sheet",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        },
+        {
+          "element": "signup-method-buttons",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralOutline",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak"
+          ]
+        },
+        {
+          "element": "signup-terms-sheet",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        },
+        {
+          "element": "terms-checkbox",
+          "kind": "seed",
+          "component": "Checkbox",
+          "props": {
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "terms-required-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "brand",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "sms-verify-sheet",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        },
+        {
+          "element": "sms-phone-input",
+          "kind": "seed",
+          "component": "TextField",
+          "props": {
+            "variant": "outline",
+            "size": "large",
+            "inputMode": "numeric"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-radius-r3"
+          ]
+        },
+        {
+          "element": "sms-send-code",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle"
+          ]
+        },
+        {
+          "element": "sms-code-sheet",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        },
+        {
+          "element": "sms-code-input",
+          "kind": "seed",
+          "component": "TextField",
+          "props": {
+            "variant": "outline",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-radius-r3"
+          ]
+        },
+        {
+          "element": "sms-code-timer",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t3Regular",
+            "color": "fg.neutralMuted"
+          },
+          "tokens": [
+            "--seed-font-size-t3",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "sms-resend",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "ghost",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "sms-verify-submit",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle"
+          ]
+        },
+        {
+          "element": "sms-verify-error",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        },
+        {
+          "element": "signup-name-sheet",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        },
+        {
+          "element": "name-input",
+          "kind": "seed",
+          "component": "TextField",
+          "props": {
+            "variant": "outline",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-radius-r3"
+          ]
+        }
+      ],
+      "loading": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "request-summary",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t4Regular",
+            "color": "fg.neutralMuted",
+            "maxLines": 2
+          },
+          "tokens": [
+            "--seed-font-size-t4",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "paying-indicator",
+          "kind": "seed",
+          "component": "ProgressCircle",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-brand-solid"
+          ]
+        },
+        {
+          "element": "paying-message",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t4Regular"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4"
+          ]
+        }
+      ],
+      "error": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "exception-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-dimension-x3",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "exception-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "exception-title",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t10Bold",
+            "textAlign": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "pay-error-callout",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "critical"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5"
+          ],
+          "note": "큰 제목(exception-title) 아래 카드 바깥 알림 — 할 일 안내만 담는다(무슨 일은 제목이 말함). 머리글 아래 --seed-dimension-x5"
+        },
+        {
+          "element": "auto-cancel-timer",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "warning"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "retry-payment",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ]
+    },
+    "order-detail": {
+      "default": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "cancel-order",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "cancel-refund-dialog",
+          "kind": "seed",
+          "component": "Dialog",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r4"
+          ]
+        },
+        {
+          "element": "cancel-refund-amount",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "cancel-refund-actions",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2",
+            "align": "stretch"
+          },
+          "tokens": [
+            "--seed-dimension-x2",
+            "--seed-dimension-x4"
+          ],
+          "note": "두 버튼은 항상 세로로 쌓는다 — 위 안전한 쪽 · 아래 취소 확정, 둘 다 전체 폭(rv-47)"
+        },
+        {
+          "element": "cancel-refund-dismiss",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "cancel-refund-confirm",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "criticalSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-critical-solid"
+          ]
+        }
+      ],
+      "payment-pending": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "cancel-order",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "pay-measure-fee",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "cancel-refund-dialog",
+          "kind": "seed",
+          "component": "Dialog",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r4"
+          ]
+        },
+        {
+          "element": "cancel-refund-actions",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2",
+            "align": "stretch"
+          },
+          "tokens": [
+            "--seed-dimension-x2",
+            "--seed-dimension-x4"
+          ],
+          "note": "두 버튼은 항상 세로로 쌓는다 — 위 안전한 쪽 · 아래 취소 확정, 둘 다 전체 폭(rv-47)"
+        },
+        {
+          "element": "cancel-refund-dismiss",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "cancel-refund-confirm",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "criticalSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-critical-solid"
+          ]
+        }
+      ],
+      "measure-scheduled": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "master-card",
+          "kind": "custom",
+          "component": "MasterCard",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-warning",
+            "--seed-font-size-t4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5",
+            "--seed-radius-full"
+          ],
+          "props": {
+            "showCall": false,
+            "buttonSize": "medium",
+            "showChat": true,
+            "avatar": {
+              "component": "Avatar",
+              "size": 48,
+              "shape": "circle",
+              "image": "photo",
+              "fallback": "initial"
+            }
+          }
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "cancel-order",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "call-master",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "cancel-refund-dialog",
+          "kind": "seed",
+          "component": "Dialog",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r4"
+          ]
+        },
+        {
+          "element": "cancel-refund-amount",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "cancel-refund-actions",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2",
+            "align": "stretch"
+          },
+          "tokens": [
+            "--seed-dimension-x2",
+            "--seed-dimension-x4"
+          ],
+          "note": "두 버튼은 항상 세로로 쌓는다 — 위 안전한 쪽 · 아래 취소 확정, 둘 다 전체 폭(rv-47)"
+        },
+        {
+          "element": "cancel-refund-dismiss",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "cancel-refund-confirm",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "criticalSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-critical-solid"
+          ]
+        }
+      ],
+      "quote-ready": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "master-card",
+          "kind": "custom",
+          "component": "MasterCard",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-warning",
+            "--seed-font-size-t4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5",
+            "--seed-radius-full"
+          ],
+          "props": {
+            "showCall": true,
+            "buttonSize": "medium",
+            "avatar": {
+              "component": "Avatar",
+              "size": 48,
+              "shape": "circle",
+              "image": "photo",
+              "fallback": "initial"
+            }
+          }
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "cancel-order",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "view-quote",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "cancel-refund-dialog",
+          "kind": "seed",
+          "component": "Dialog",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r4"
+          ]
+        },
+        {
+          "element": "cancel-refund-amount",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "cancel-refund-actions",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2",
+            "align": "stretch"
+          },
+          "tokens": [
+            "--seed-dimension-x2",
+            "--seed-dimension-x4"
+          ],
+          "note": "두 버튼은 항상 세로로 쌓는다 — 위 안전한 쪽 · 아래 취소 확정, 둘 다 전체 폭(rv-47)"
+        },
+        {
+          "element": "cancel-refund-dismiss",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "cancel-refund-confirm",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "criticalSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-critical-solid"
+          ]
+        }
+      ],
+      "production": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "master-card",
+          "kind": "custom",
+          "component": "MasterCard",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-warning",
+            "--seed-font-size-t4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5",
+            "--seed-radius-full"
+          ],
+          "props": {
+            "showCall": true,
+            "buttonSize": "medium",
+            "avatar": {
+              "component": "Avatar",
+              "size": 48,
+              "shape": "circle",
+              "image": "photo",
+              "fallback": "initial"
+            }
+          }
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "cancel-order",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "cancel-refund-dialog",
+          "kind": "seed",
+          "component": "Dialog",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r4"
+          ]
+        },
+        {
+          "element": "cancel-refund-amount",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "cancel-refund-help",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t3Regular",
+            "color": "fg.neutralMuted"
+          },
+          "tokens": [
+            "--seed-font-size-t3",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "cancel-refund-actions",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2",
+            "align": "stretch"
+          },
+          "tokens": [
+            "--seed-dimension-x2",
+            "--seed-dimension-x4"
+          ],
+          "note": "두 버튼은 항상 세로로 쌓는다 — 위 안전한 쪽 · 아래 취소 확정, 둘 다 전체 폭(rv-47)"
+        },
+        {
+          "element": "cancel-refund-dismiss",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "cancel-refund-confirm",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "criticalSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-critical-solid"
+          ]
+        }
+      ],
+      "confirm-pending": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "master-card",
+          "kind": "custom",
+          "component": "MasterCard",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-warning",
+            "--seed-font-size-t4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5",
+            "--seed-radius-full"
+          ],
+          "props": {
+            "showCall": true,
+            "buttonSize": "medium",
+            "avatar": {
+              "component": "Avatar",
+              "size": 48,
+              "shape": "circle",
+              "image": "photo",
+              "fallback": "initial"
+            }
+          }
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "start-completion-check",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ],
+      "done": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "master-card",
+          "kind": "custom",
+          "component": "MasterCard",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-warning",
+            "--seed-font-size-t4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5",
+            "--seed-radius-full"
+          ],
+          "props": {
+            "showCall": true,
+            "buttonSize": "medium",
+            "avatar": {
+              "component": "Avatar",
+              "size": 48,
+              "shape": "circle",
+              "image": "photo",
+              "fallback": "initial"
+            }
+          }
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "my-review",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t4Regular"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral",
+            "--seed-font-size-t4"
+          ]
+        }
+      ],
+      "closed": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "critical",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "closed-reason",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        }
+      ],
+      "unassigned-24h": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "change-date",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "request-refund",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "change-date-sheet",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        },
+        {
+          "element": "change-date-picker",
+          "kind": "seed",
+          "component": "DatePicker",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x10"
+          ]
+        },
+        {
+          "element": "refund-confirm-dialog",
+          "kind": "seed",
+          "component": "Dialog",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r4"
+          ]
+        },
+        {
+          "element": "refund-confirm-actions",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2",
+            "align": "stretch"
+          },
+          "tokens": [
+            "--seed-dimension-x2",
+            "--seed-dimension-x4"
+          ],
+          "note": "다이얼로그 버튼 규칙(design-rules §7)을 따른다 — 세로 쌓기, 안전한 쪽 위"
+        }
+      ],
+      "issue-reported": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "master-card",
+          "kind": "custom",
+          "component": "MasterCard",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-warning",
+            "--seed-font-size-t4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5",
+            "--seed-radius-full"
+          ],
+          "props": {
+            "showCall": true,
+            "buttonSize": "medium",
+            "avatar": {
+              "component": "Avatar",
+              "size": 48,
+              "shape": "circle",
+              "image": "photo",
+              "fallback": "initial"
+            }
+          }
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "dispute-banner",
+          "kind": "seed",
+          "component": "InlineBanner",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-warning-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4"
+          ]
+        }
+      ],
+      "loading": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-skeleton",
+          "kind": "seed",
+          "component": "Skeleton",
+          "props": {
+            "radius": "8",
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        },
+        {
+          "element": "card-skeleton",
+          "kind": "seed",
+          "component": "Skeleton",
+          "props": {
+            "radius": "8",
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        }
+      ],
+      "error": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "exception-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-dimension-x3",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "exception-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "exception-title",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t10Bold",
+            "textAlign": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "error-callout",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "critical"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5"
+          ],
+          "note": "큰 제목(exception-title) 아래 카드 바깥 알림 — 할 일 안내만 담는다(무슨 일은 제목이 말함). 머리글 아래 --seed-dimension-x5"
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "retry",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ],
+      "measuring": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "master-card",
+          "kind": "custom",
+          "component": "MasterCard",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-warning",
+            "--seed-font-size-t4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5",
+            "--seed-radius-full"
+          ],
+          "props": {
+            "showCall": false,
+            "buttonSize": "medium",
+            "showChat": true,
+            "avatar": {
+              "component": "Avatar",
+              "size": 48,
+              "shape": "circle",
+              "image": "photo",
+              "fallback": "initial"
+            }
+          }
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "cancel-order",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "call-master",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "cancel-refund-dialog",
+          "kind": "seed",
+          "component": "Dialog",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r4"
+          ]
+        },
+        {
+          "element": "cancel-refund-amount",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "cancel-refund-actions",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2",
+            "align": "stretch"
+          },
+          "tokens": [
+            "--seed-dimension-x2",
+            "--seed-dimension-x4"
+          ],
+          "note": "두 버튼은 항상 세로로 쌓는다 — 위 안전한 쪽 · 아래 취소 확정, 둘 다 전체 폭(rv-47)"
+        },
+        {
+          "element": "cancel-refund-dismiss",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "cancel-refund-confirm",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "criticalSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-critical-solid"
+          ]
+        }
+      ],
+      "schedule-confirmed": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "master-card",
+          "kind": "custom",
+          "component": "MasterCard",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-warning",
+            "--seed-font-size-t4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5",
+            "--seed-radius-full"
+          ],
+          "props": {
+            "showCall": true,
+            "buttonSize": "medium",
+            "avatar": {
+              "component": "Avatar",
+              "size": 48,
+              "shape": "circle",
+              "image": "photo",
+              "fallback": "initial"
+            }
+          }
+        },
+        {
+          "element": "call-master-in-card",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "cancel-order",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        },
+        {
+          "element": "cancel-refund-dialog",
+          "kind": "seed",
+          "component": "Dialog",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r4"
+          ]
+        },
+        {
+          "element": "cancel-refund-amount",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "cancel-refund-help",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t3Regular",
+            "color": "fg.neutralMuted"
+          },
+          "tokens": [
+            "--seed-font-size-t3",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "cancel-refund-actions",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2",
+            "align": "stretch"
+          },
+          "tokens": [
+            "--seed-dimension-x2",
+            "--seed-dimension-x4"
+          ],
+          "note": "두 버튼은 항상 세로로 쌓는다 — 위 안전한 쪽 · 아래 취소 확정, 둘 다 전체 폭(rv-47)"
+        },
+        {
+          "element": "cancel-refund-dismiss",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralWeak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "cancel-refund-confirm",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "criticalSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-critical-solid"
+          ]
+        }
+      ],
+      "in-progress": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "status-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t6",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "status-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "status-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "weak",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-weak"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "step-progress",
+          "kind": "custom",
+          "component": "StepProgress",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-muted",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x5",
+            "--seed-dimension-x6",
+            "--seed-radius-full"
+          ]
+        },
+        {
+          "element": "master-card",
+          "kind": "custom",
+          "component": "MasterCard",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-warning",
+            "--seed-font-size-t4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x1",
+            "--seed-dimension-x1_5",
+            "--seed-dimension-x2",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5",
+            "--seed-radius-full"
+          ],
+          "props": {
+            "showCall": true,
+            "buttonSize": "medium",
+            "avatar": {
+              "component": "Avatar",
+              "size": 48,
+              "shape": "circle",
+              "image": "photo",
+              "fallback": "initial"
+            }
+          }
+        },
+        {
+          "element": "schedule-list",
+          "kind": "seed",
+          "component": "Grid",
+          "props": {
+            "columns": 2,
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-dimension-x4",
+            "--seed-dimension-x1",
+            "--seed-font-size-t4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast"
+          ]
+        },
+        {
+          "element": "request-list",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "payment-list",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "contact-support",
+          "kind": "seed",
+          "component": "List",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x14",
+            "--seed-dimension-x5",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium"
+          ]
+        }
+      ]
+    },
+    "quote-checkout": {
+      "default": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "total-hero-label",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t5Medium",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "total-hero-vat-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "outline",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "total-hero-amount",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t13Bold",
+            "color": "fg.neutral",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t13",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "deadline-callout",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "warning",
+            "variant": "weak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "deadline-desc",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t4Regular",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t4",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x1_5"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "measure-result",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r4",
+            "--seed-font-size-t9",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t5",
+            "--seed-dimension-x4",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "product-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-radius-r3",
+            "--seed-dimension-x16",
+            "--seed-dimension-x4",
+            "--seed-font-size-t6",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "option-chips",
+          "kind": "custom",
+          "component": "SelectTile",
+          "props": {
+            "layout": "option"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-stroke-brand-solid",
+            "--seed-radius-r3",
+            "--seed-dimension-x14",
+            "--seed-font-size-t5"
+          ]
+        },
+        {
+          "element": "amount-rows",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "refund-notice",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t5Regular"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral",
+            "--seed-font-size-t5",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "refund-checkbox",
+          "kind": "seed",
+          "component": "Checkbox",
+          "props": {
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r3",
+            "--seed-dimension-x14",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "decline-quote",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "ghost",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "decline-reason-sheet",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        },
+        {
+          "element": "decline-reasons",
+          "kind": "seed",
+          "component": "RadioGroup",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-weak"
+          ]
+        },
+        {
+          "element": "pay-bar",
+          "kind": "custom",
+          "component": "PayBar",
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-color-bg-brand-solid",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "pay-construction",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ],
+      "recalculating": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "deadline-callout",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "warning",
+            "variant": "weak",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-warning-weak",
+            "--seed-color-fg-warning-contrast",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "deadline-desc",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t4Regular",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t4",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x1_5"
+          ]
+        },
+        {
+          "element": "total-hero-label",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t5Medium",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "total-hero-skeleton",
+          "kind": "seed",
+          "component": "Skeleton",
+          "props": {
+            "radius": 8
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak"
+          ]
+        },
+        {
+          "element": "total-recalc-indicator",
+          "kind": "seed",
+          "component": "ProgressCircle",
+          "props": {},
+          "tokens": [
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "total-recalc-caption",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t3Regular",
+            "color": "fg.neutralMuted"
+          },
+          "tokens": [
+            "--seed-font-size-t3",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "amount-skeleton",
+          "kind": "seed",
+          "component": "Skeleton",
+          "props": {
+            "radius": "8",
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        },
+        {
+          "element": "pay-bar",
+          "kind": "custom",
+          "component": "PayBar",
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-color-bg-brand-solid",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "pay-locked",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large",
+            "disabled": true
+          },
+          "tokens": [
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle"
+          ]
+        }
+      ],
+      "loading": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "quote-skeleton",
+          "kind": "seed",
+          "component": "Skeleton",
+          "props": {
+            "radius": "8",
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        },
+        {
+          "element": "amount-skeleton",
+          "kind": "seed",
+          "component": "Skeleton",
+          "props": {
+            "radius": "8",
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        }
+      ],
+      "paying": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "paying-indicator",
+          "kind": "seed",
+          "component": "ProgressCircle",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-brand-solid"
+          ]
+        },
+        {
+          "element": "paying-message",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t4Regular"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-font-size-t4"
+          ]
+        }
+      ],
+      "pay-error": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "pay-error-callout",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "critical"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "total-hero-label",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t5Medium",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-color-fg-neutral-muted",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "total-hero-amount",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t13Bold",
+            "color": "fg.neutral",
+            "align": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t13",
+            "--seed-font-weight-bold",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "total-hero-vat-badge",
+          "kind": "seed",
+          "component": "Badge",
+          "props": {
+            "tone": "neutral",
+            "variant": "outline",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "amount-rows",
+          "kind": "custom",
+          "component": "AmountRows",
+          "tokens": [
+            "--seed-color-fg-neutral-muted",
+            "--seed-color-fg-neutral",
+            "--seed-color-fg-brand-contrast",
+            "--seed-color-stroke-neutral-subtle",
+            "--seed-dimension-x1",
+            "--seed-dimension-x3_5",
+            "--seed-dimension-x4",
+            "--seed-font-size-t5",
+            "--seed-font-weight-medium",
+            "--seed-font-weight-bold"
+          ]
+        },
+        {
+          "element": "pay-bar",
+          "kind": "custom",
+          "component": "PayBar",
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-color-bg-brand-solid",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "retry-payment",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ],
+      "expired": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "exception-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-dimension-x3",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "exception-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "exception-title",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t10Bold",
+            "textAlign": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "expired-callout",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "critical"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5"
+          ],
+          "note": "큰 제목(exception-title) 아래 카드 바깥 알림 — 할 일 안내만 담는다(무슨 일은 제목이 말함). 머리글 아래 --seed-dimension-x5"
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "back-to-order",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ],
+      "error": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "exception-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-dimension-x3",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "exception-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "exception-title",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t10Bold",
+            "textAlign": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "error-callout",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "critical"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5"
+          ],
+          "note": "큰 제목(exception-title) 아래 카드 바깥 알림 — 할 일 안내만 담는다(무슨 일은 제목이 말함). 머리글 아래 --seed-dimension-x5"
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "retry",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ]
+    },
+    "completion-review": {
+      "default": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "auto-confirm-callout",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "warning"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "photo-compare",
+          "kind": "custom",
+          "component": "PhotoCompare",
+          "tokens": [
+            "--seed-radius-r3",
+            "--seed-dimension-x2",
+            "--seed-font-size-t4",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral-muted"
+          ]
+        },
+        {
+          "element": "check-list",
+          "kind": "seed",
+          "component": "Checkbox",
+          "props": {
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "decision-buttons",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "confirm-complete",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralOutline",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "report-issue",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralOutline",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "issue-report-sheet",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        },
+        {
+          "element": "issue-reasons",
+          "kind": "seed",
+          "component": "RadioGroup",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-stroke-neutral-weak"
+          ]
+        },
+        {
+          "element": "issue-photo-upload",
+          "kind": "seed",
+          "component": "AttachmentInput",
+          "props": {},
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        },
+        {
+          "element": "issue-text-input",
+          "kind": "seed",
+          "component": "TextField",
+          "props": {
+            "variant": "outline",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-radius-r3"
+          ]
+        },
+        {
+          "element": "submit-issue",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle"
+          ]
+        },
+        {
+          "element": "issue-reported-toast",
+          "kind": "seed",
+          "component": "Snackbar",
+          "props": {
+            "variant": "default"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-inverted"
+          ]
+        }
+      ],
+      "no-photos": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "auto-confirm-callout",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "warning"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "no-photo-notice",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3",
+            "--seed-font-size-t7",
+            "--seed-font-weight-bold",
+            "--seed-font-size-t5",
+            "--seed-color-fg-neutral-muted"
+          ],
+          "note": "흰 카드 안 제목(t7 굵게) + 본문 한 단락(t5 보조색). Callout informative 폐기(rv-44). 카드 순서: 자동 완료 안내(Callout warning) → 이 카드 → 체크리스트 카드"
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "check-list",
+          "kind": "seed",
+          "component": "Checkbox",
+          "props": {
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "decision-buttons",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "gap": "x2"
+          },
+          "tokens": [
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "confirm-complete",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralOutline",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "report-issue",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "neutralOutline",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "issue-report-sheet-no-photos",
+          "kind": "seed",
+          "component": "BottomSheet",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6"
+          ]
+        }
+      ],
+      "review": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "section-card",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x3"
+          ]
+        },
+        {
+          "element": "star-rating",
+          "kind": "custom",
+          "component": "StarRating",
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-bg-neutral-weak",
+            "--seed-dimension-x8",
+            "--seed-dimension-x10",
+            "--seed-font-size-t4"
+          ]
+        },
+        {
+          "element": "benefit-tags",
+          "kind": "custom",
+          "component": "SelectTile",
+          "props": {
+            "layout": "option",
+            "multiple": true
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-stroke-brand-solid",
+            "--seed-radius-r3",
+            "--seed-dimension-x14",
+            "--seed-font-size-t5"
+          ]
+        },
+        {
+          "element": "review-text",
+          "kind": "seed",
+          "component": "TextField",
+          "props": {
+            "variant": "outline",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-radius-r3"
+          ]
+        },
+        {
+          "element": "review-photo-upload",
+          "kind": "seed",
+          "component": "AttachmentInput",
+          "props": {},
+          "tokens": [
+            "--seed-color-stroke-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        },
+        {
+          "element": "showcase-consent",
+          "kind": "seed",
+          "component": "Checkbox",
+          "props": {
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-color-bg-layer-basement",
+            "--seed-radius-r3",
+            "--seed-dimension-x14",
+            "--seed-dimension-x4"
+          ]
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "submit-review",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4",
+            "--seed-color-bg-disabled",
+            "--seed-color-stroke-neutral-weak",
+            "--seed-color-fg-neutral-subtle"
+          ]
+        },
+        {
+          "element": "review-later",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "ghost",
+            "size": "medium"
+          },
+          "tokens": [
+            "--seed-color-fg-neutral-subtle"
+          ]
+        }
+      ],
+      "loading": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "photo-skeleton",
+          "kind": "seed",
+          "component": "Skeleton",
+          "props": {
+            "radius": "8",
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        },
+        {
+          "element": "checklist-skeleton",
+          "kind": "seed",
+          "component": "Skeleton",
+          "props": {
+            "radius": "8",
+            "tone": "neutral"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r2"
+          ]
+        }
+      ],
+      "error": [
+        {
+          "element": "app-bar",
+          "kind": "seed",
+          "component": "Flex",
+          "props": {
+            "alignItems": "center"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x14"
+          ]
+        },
+        {
+          "element": "exception-header",
+          "kind": "seed",
+          "component": "VStack",
+          "props": {
+            "alignItems": "center",
+            "gap": "x3"
+          },
+          "tokens": [
+            "--seed-color-bg-layer-basement",
+            "--seed-dimension-x6",
+            "--seed-dimension-x8",
+            "--seed-dimension-x3",
+            "--seed-dimension-x2"
+          ]
+        },
+        {
+          "element": "exception-icon",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-dimension-x16",
+            "--seed-radius-r5",
+            "--seed-color-bg-brand-weak",
+            "--seed-color-fg-brand-contrast"
+          ]
+        },
+        {
+          "element": "exception-title",
+          "kind": "seed",
+          "component": "Text",
+          "props": {
+            "textStyle": "t10Bold",
+            "textAlign": "center"
+          },
+          "tokens": [
+            "--seed-font-size-t10",
+            "--seed-font-weight-bold",
+            "--seed-color-fg-neutral"
+          ]
+        },
+        {
+          "element": "error-callout",
+          "kind": "seed",
+          "component": "Callout",
+          "props": {
+            "tone": "critical"
+          },
+          "tokens": [
+            "--seed-color-bg-neutral-weak",
+            "--seed-radius-r3",
+            "--seed-dimension-x4",
+            "--seed-dimension-x5"
+          ],
+          "note": "큰 제목(exception-title) 아래 카드 바깥 알림 — 할 일 안내만 담는다(무슨 일은 제목이 말함). 머리글 아래 --seed-dimension-x5"
+        },
+        {
+          "element": "bottom-action-area",
+          "kind": "seed",
+          "component": "Box",
+          "props": {},
+          "tokens": [
+            "--seed-color-bg-layer-default",
+            "--seed-radius-r6",
+            "--seed-dimension-x5",
+            "--seed-dimension-x4",
+            "--seed-dimension-spacing-y-screen-bottom"
+          ]
+        },
+        {
+          "element": "retry",
+          "kind": "seed",
+          "component": "ActionButton",
+          "props": {
+            "variant": "brandSolid",
+            "size": "large"
+          },
+          "tokens": [
+            "--seed-color-bg-brand-solid",
+            "--seed-dimension-x4"
+          ]
+        }
+      ]
+    }
+  }
+}

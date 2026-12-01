@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-140r35",
+  "phase": "audit",
+  "screen": "order-detail",
+  "state": "schedule-confirmed",
+  "overlay": null,
+  "url": "/order-detail?state=schedule-confirmed",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:eb7db926e36bb78130fb37a16f1c4ca20a3e48683a21edc08e95920899dcd312",
+  "measuredAt": "2026-11-11T05:38:51.808Z",
+  "screenshot": "design/04-build/evidence/rv-140r35--order-detail--schedule-confirmed--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=change-install-date]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "일정 바꾸기",
+      "disabled": false,
+      "rect": {
+        "x": 136.1,
+        "y": 332,
+        "width": 117.7,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(168, 67, 15)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 142.1,
+            "y": 352
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 132.1,
+            "y": 352
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

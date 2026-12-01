@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "rv-190",
+  "phase": "before",
+  "screen": "measure-request",
+  "state": "step-sidewall",
+  "overlay": null,
+  "url": "/measure-request?state=step-sidewall",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:56608a97564da3eb13bf1969bfaed33ade8729c465d95b8ddff69ec4e4eeedeb",
+  "measuredAt": "2026-11-16T00:55:00.842Z",
+  "screenshot": "design/04-build/evidence/rv-190--measure-request--step-sidewall--before.png",
+  "elements": [
+    {
+      "selector": ".stile",
+      "index": 0,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "양쪽 다 있어요 문 양옆에 벽이 넉넉해요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 291,
+        "width": 358,
+        "height": 90.7
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.stile__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 336.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 336.3
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".stile",
+      "index": 1,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "한쪽만 있어요 한쪽은 넉넉하고 반대쪽은 짧아요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 389.7,
+        "width": 358,
+        "height": 90.7
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.stile__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 435
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 435
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".stile",
+      "index": 2,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "거의 없어요 문 바로 옆이 모서리예요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 488.3,
+        "width": 358,
+        "height": 90.7
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.stile__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 533.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 533.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".stile",
+      "index": 3,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "모르겠어요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 587,
+        "width": 358,
+        "height": 90.7
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.stile__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 632.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 632.3
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=dont-know]",
+      "index": 0,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "모르겠어요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 587,
+        "width": 358,
+        "height": 90.7
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.stile__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 632.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 632.3
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

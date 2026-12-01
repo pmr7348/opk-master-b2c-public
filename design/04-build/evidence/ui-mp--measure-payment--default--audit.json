@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "ui-mp",
+  "phase": "audit",
+  "screen": "measure-payment",
+  "state": "default",
+  "overlay": null,
+  "url": "/measure-payment?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:48:34.532Z",
+  "screenshot": "design/04-build/evidence/ui-mp--measure-payment--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=request-summary]",
+      "index": 0,
+      "tag": "p.card__summary",
+      "text": "2연동 슬라이딩(미서기) · 거실-주방 · 1.2~2m · 서울 성동구 ",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 159,
+        "width": 318,
+        "height": 38
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.nb",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 178
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 178
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "button:has-text('변경')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "변경",
+      "disabled": false,
+      "rect": {
+        "x": 303.5,
+        "y": 533,
+        "width": 50.5,
+        "height": 32
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 309.5,
+            "y": 549
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 299.5,
+            "y": 549
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "img",
+      "index": 0,
+      "tag": "img.incl__icon",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 364,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.incl__icon",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 384
+          },
+          "rgb": "rgb(74, 121, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 384
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 5.19
+      }
+    },
+    {
+      "selector": "img",
+      "index": 1,
+      "tag": "img.incl__icon",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 414,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.incl__icon",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 434
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 434
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "img",
+      "index": 2,
+      "tag": "img.incl__icon",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 464,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.incl__icon",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 484
+          },
+          "rgb": "rgb(204, 193, 181)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 484
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.77
+      }
+    }
+  ]
+}

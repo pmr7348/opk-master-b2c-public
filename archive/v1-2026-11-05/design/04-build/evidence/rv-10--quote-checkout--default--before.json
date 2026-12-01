@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-10",
+  "phase": "before",
+  "screen": "quote-checkout",
+  "state": "default",
+  "overlay": null,
+  "url": "/quote-checkout?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:469210c76c9b6c27d1f7a1dbb589d58b6092ac298bc8c700f436958ba260289c",
+  "measuredAt": "2026-11-05T07:30:48.812Z",
+  "screenshot": "design/04-build/evidence/rv-10--quote-checkout--default--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=deadline-callout]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_warning",
+      "text": "견적 기한 7일 남음 · 11월 12일(목)까지기한이 지나면 실측이 종료",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 68,
+        "width": 358,
+        "height": 88
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_warning",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.screen"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 112
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 112
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1.03,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": "[data-testid=measure-result] .notice",
+      "index": 0,
+      "tag": "div.notice",
+      "text": "11월 9일(월) 오전 · 김도현 기사님 메모 문틀 하단이 2mm 기울어",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 497.5,
+        "width": 324,
+        "height": 96
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.seed-text.seed-text--textStyle_t3Bold",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 545.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 545.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

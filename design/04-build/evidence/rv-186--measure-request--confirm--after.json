@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-186",
+  "phase": "after",
+  "screen": "measure-request",
+  "state": "confirm",
+  "overlay": null,
+  "url": "/measure-request?state=confirm",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:4aa8cf47c158cd49a5deb47a18da8eb99a175dbe4ec7b5b75587d3132840ec67",
+  "measuredAt": "2026-11-16T01:17:59.493Z",
+  "screenshot": "design/04-build/evidence/rv-186--measure-request--confirm--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"confirm-fee-note\"] .fee-note__line",
+      "index": 0,
+      "tag": "div.fee-note__line",
+      "text": "시공을 진행하지 않으면 실측비는 돌려드리지 않아요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 628,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.sent",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.fee-note"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 650
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 650
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"confirm-fee-note\"] .fee-note__line",
+      "index": 1,
+      "tag": "div.fee-note__line",
+      "text": "견적을 받은 날부터 30일 안에 다시 의뢰하면 실측비는 면제돼요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 676,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.sent",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.fee-note"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 698
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 698
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

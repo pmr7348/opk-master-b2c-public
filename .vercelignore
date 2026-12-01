@@ -1,0 +1,11 @@
+node_modules
+dist
+archive
+assets-source
+design/*
+!design/03-rules
+design/03-rules/*
+!design/03-rules/content.json
+CLAUDE.md
+PRD.md
+src/preview

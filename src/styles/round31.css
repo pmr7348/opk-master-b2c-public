@@ -1,0 +1,493 @@
+/* ───────── 라운드 31 · 고객 관점 기획 검토 반영 (design-rules §21) ───────── */
+
+/* §21.1 돈 안내 블록 — 흰 카드 · 안쪽 위아래 x4 · 좌우 x5 · 높이 128 이하 */
+.fee-note {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+  box-sizing: border-box;
+  /* rv-194 — 높이 상한 제거 · 카드는 내용 높이만큼 · 아래 안쪽 여백 x5 */
+  padding: var(--seed-dimension-x4) var(--seed-dimension-x5) var(--seed-dimension-x5);
+  border-radius: var(--seed-radius-r6);
+  background: var(--seed-color-bg-layer-default);
+}
+.fee-note__title {
+  margin: 0;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+}
+.fee-note__line {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: balance;
+}
+.fee-note__line + .fee-note__line {
+  margin-top: 0;
+}
+
+/* 가격대 포함 범위 — 가격대 바로 아래 t4 보조색 가운데 · 가격대보다 작고 약하게 */
+.estimate__scope {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x0_5);
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: balance;
+}
+.estimate__scope p {
+  margin: 0;
+}
+.estimate .unsure-note {
+  align-self: stretch;
+  margin-bottom: var(--seed-dimension-x2);
+  text-align: left;
+}
+
+/* 폭 재는 법 카드 + 구간 선택지 한 줄에 하나 (구간 제목 + 기준 글 t4 1줄) */
+.tile-grid--width .stile--wide.stile--plain {
+  min-height: var(--seed-dimension-x14);
+}
+.stile--wide .stile__desc {
+  min-height: 0;
+}
+.qpage-cap {
+  margin: var(--seed-dimension-x3) 0 0;
+  padding: 0 var(--seed-dimension-x2);
+  text-align: center;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: balance;
+}
+.cards--stack-x3 > .stile,
+.cards--stack-x3 > .fee-note {
+  margin: 0;
+}
+
+/* 결제 실패 보조 — [다시 결제하기] 바로 아래 가운데 ghost medium (높이 x10) */
+.pay-other {
+  align-self: center;
+  min-height: var(--seed-dimension-x10);
+}
+.no-charge {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+  margin: 0;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-positive-contrast);
+}
+.no-charge svg {
+  flex: none;
+}
+.cards--figure {
+  padding-bottom: var(--seed-dimension-x3);
+}
+
+/* B-04 요청 요약 보조 줄 — 희망 일시 · 예상 가격대: 라벨 t4 보조색 + 값 t5 중간 굵기 + 설명 t4 보조색 */
+.pay-summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x3);
+  margin: var(--seed-dimension-x4) 0 0;
+}
+.pay-summary__row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--seed-dimension-x4);
+}
+.pay-summary dt {
+  flex: none;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral-muted);
+}
+.pay-summary dd {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--seed-dimension-x0_5);
+  margin: 0;
+  min-width: 0;
+  text-align: right;
+}
+.pay-summary__value {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral);
+  font-variant-numeric: tabular-nums;
+}
+.pay-summary__hint {
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* §21.1 견적 금액 카드 — 예상가 비교 줄(맨 위 · 아래 구분선 1px) */
+.estimate-compare {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+  padding-bottom: var(--seed-dimension-x3_5);
+  margin-bottom: var(--seed-dimension-x1);
+  border-bottom: 1px solid var(--seed-color-stroke-neutral-subtle);
+}
+.estimate-compare__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--seed-dimension-x3);
+}
+.estimate-compare__label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x0_5);
+  min-width: 0;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral-muted);
+}
+.estimate-compare__range {
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral);
+  font-variant-numeric: tabular-nums;
+}
+.estimate-compare__reason {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* 결제 전 확인 카드 — 첫 줄 t5 중간 굵기(핵심 답) → t4 보조색 · 줄 사이 x3 · 아이콘 없음 */
+.payinfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x3);
+}
+.payinfo p {
+  margin: 0;
+}
+.payinfo__main {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral);
+}
+.payinfo__sub {
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: balance;
+}
+.refund__deadline {
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+}
+
+/* 거절 시트 대안 — 사유 아래 세로 쌓기 · 확정보다 약하게 */
+.decline-alt {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+}
+.decline-alt__title {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* 시공 일정 후보 타일 — 한 줄에 하나(전체 폭) · 날짜 + 시간대 한 줄 */
+.tile-grid.tile-grid--col1 {
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--seed-dimension-x2);
+}
+.tile-grid--col1 .stile--option {
+  min-height: var(--seed-dimension-x14);
+}
+.tile-grid--col1 .stile__title {
+  white-space: nowrap;
+  text-wrap: nowrap;
+}
+.sheet-ghost {
+  align-self: center;
+}
+
+/* ───────── §21.6 시공 일정 ───────── */
+/* 상태 머리글 안 — [일정 바꾸기] 가운데 ghost medium + 마감 한 줄 t4 보조색 */
+.hero__change {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--seed-dimension-x1);
+}
+.hero__change-note {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+/* 변경 결과 노트 — 머리글 바로 아래 같은 자리 · 한 번에 하나 */
+.change-notes {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x3);
+  margin-bottom: var(--seed-dimension-x3);
+}
+.change-notes .card {
+  padding: var(--seed-dimension-x4);
+}
+.change-notes__contact {
+  align-self: flex-start;
+  margin-top: var(--seed-dimension-x3);
+}
+/* 시공 날 준비할 것 — 6줄 세로 · 줄마다 한 문장 · 도착 시간대만 굵게(1순위) */
+.prep {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.prep__item {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral);
+  text-wrap: balance;
+}
+.prep__item--first {
+  font-weight: var(--seed-font-weight-bold);
+}
+
+/* ───────── §21.7 시공 완료 이후 ───────── */
+.warranty-card__line {
+  margin: 0 0 var(--seed-dimension-x3);
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral);
+}
+.warranty-card__buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--seed-dimension-x2);
+}
+.warranty-card__buttons--single {
+  grid-template-columns: minmax(0, 1fr);
+}
+.review-prompt__stars {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--seed-dimension-x4);
+}
+/* A/S 일정 — 확정 방문 일시가 카드의 1순위(t6 굵게) → 담당 기사 t5 */
+.as-visit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+  margin-bottom: var(--seed-dimension-x4);
+  padding-bottom: var(--seed-dimension-x4);
+  border-bottom: 1px solid var(--seed-color-stroke-neutral-subtle);
+}
+.as-visit__title {
+  margin: 0 0 var(--seed-dimension-x1);
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral-muted);
+}
+.as-visit__datetime,
+.as-visit__master,
+.as-visit__pending,
+.as-visit__note {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+.as-visit__datetime {
+  font-size: var(--seed-font-size-t6);
+  line-height: var(--seed-line-height-t6);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+}
+.as-visit__master,
+.as-visit__pending {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral);
+}
+.as-visit__k {
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  font-weight: var(--seed-font-weight-regular);
+  color: var(--seed-color-fg-neutral-muted);
+}
+.as-visit__note {
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+.as-visit__pending .as-visit__k {
+  display: inline;
+}
+/* 취소 확인창 — 환불 내역(시공비 · 추가 작업비 · 환불 안 되는 제품가) */
+.refund-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+  margin: var(--seed-dimension-x2) 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+/* 보증 내용 시트 — 두 묶음은 같은 줄 모양 */
+.warranty {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x5);
+}
+.warranty__group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--seed-dimension-x2);
+}
+.warranty__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral);
+}
+.warranty__out {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+}
+.warranty__out-title {
+  margin: 0;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+}
+.warranty__out-line {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* §21.7 완료 확인 효과 안내 — 두 버튼 바로 위 */
+.complete-effect {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+  margin-bottom: var(--seed-dimension-x4);
+}
+.complete-effect p {
+  margin: 0;
+}
+.complete-effect__note {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral);
+}
+.complete-effect__warranty {
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* ───────── §22 고객 테스트 전 마무리 ───────── */
+/* 22.1 [일정 바꾸기] — 글자 · › 같은 색 fg-brand-contrast (ghost 글자색은 --seed-box-color) */
+.hero__change-btn {
+  min-height: var(--seed-dimension-x10);
+}
+/* 22.7 A/S 담당 기사 — 이름 오른쪽 같은 줄 배지 (좁으면 배지가 아래 줄) */
+.as-visit__who {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--seed-dimension-x1) var(--seed-dimension-x2);
+}
+.as-visit__name {
+  white-space: nowrap;
+}
+/* 22.4 service-area-note */
+.service-area-note {
+  margin: var(--seed-dimension-x2) 0 0;
+  text-align: center;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: balance;
+}
+.service-area-note--before-link {
+  margin-bottom: var(--seed-dimension-x3);
+}
+/* 22.5 ask-master */
+.ask-master {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: var(--seed-dimension-x1);
+}
+.ask-master > button {
+  min-height: var(--seed-dimension-x10);
+}
+/* 22.6 option-price-delta */
+.option-price-delta {
+  margin: var(--seed-dimension-x1) 0 0;
+  text-align: center;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+/* 22.3 설명 글 줄바꿈 */
+.qhead .lead,
+.hero__change-note,
+.fee-note__line {
+  text-wrap: balance;
+}
+.option-cell{display:flex;flex-direction:column;min-width:0}
+.option-price-delta:empty{min-height:var(--seed-line-height-t4)}
+.ask-master > button{margin-left:calc(var(--seed-dimension-x4) * -1)}
+/* 22.2 estimate · estimate-unsure 높이 예산 — 카드 안쪽 위아래 x6→x5 · 요약 행 x3→x2_5 · 노트 아래 x2→x1 */
+.estimate[data-ready] {
+  padding-block: var(--seed-dimension-x5);
+}
+.estimate[data-ready] .unsure-note {
+  margin-bottom: var(--seed-dimension-x1);
+}
+.cards--estimate > .card {
+  padding-block: var(--seed-dimension-x5);
+}
+.cards--estimate .kv__row {
+  padding-block: var(--seed-dimension-x2_5);
+}
+
+/* rv-149 도착 시간대 2단 — 라벨 t4 보조색 → 값 t5 굵게 */
+.prep__item--first{display:flex;flex-direction:column;gap:var(--seed-dimension-x1)}
+.prep__label{font-size:var(--seed-font-size-t4);line-height:var(--seed-line-height-t4);font-weight:var(--seed-font-weight-regular);color:var(--seed-color-fg-neutral-muted)}
+.prep__value{white-space:nowrap}

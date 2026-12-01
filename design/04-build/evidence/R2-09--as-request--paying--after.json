@@ -1,0 +1,246 @@
+{
+  "tool": "measure",
+  "tag": "R2-09",
+  "phase": "after",
+  "screen": "as-request",
+  "state": "paying",
+  "overlay": null,
+  "url": "/as-request?state=paying",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:4a6bc62bf9243e8160290a26ab9ccacb8702707bf47b50e2909054051bd7e590",
+  "measuredAt": "2026-11-24T08:30:29.981Z",
+  "screenshot": "design/04-build/evidence/R2-09--as-request--paying--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=as-reasons] .seed-radiomark__root",
+      "index": 0,
+      "tag": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "text": "",
+      "disabled": true,
+      "rect": {
+        "x": 36,
+        "y": 326,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "backgroundColor": "rgb(238, 239, 241)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(238, 239, 241)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 338
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 338
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.83,
+        "surfaceOnBackdrop": 1.15,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    },
+    {
+      "selector": "[data-testid=as-reasons] .seed-radiomark__root",
+      "index": 1,
+      "tag": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "text": "",
+      "disabled": true,
+      "rect": {
+        "x": 36,
+        "y": 386,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 398
+          },
+          "rgb": "rgb(140, 145, 153)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 398
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.17
+      }
+    },
+    {
+      "selector": "[data-testid=as-reasons] .seed-radiomark__root",
+      "index": 2,
+      "tag": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "text": "",
+      "disabled": true,
+      "rect": {
+        "x": 36,
+        "y": 446,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "backgroundColor": "rgb(238, 239, 241)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(238, 239, 241)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 458
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 458
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.83,
+        "surfaceOnBackdrop": 1.15,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    },
+    {
+      "selector": "[data-testid=as-reasons] .seed-radiomark__root",
+      "index": 3,
+      "tag": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "text": "",
+      "disabled": true,
+      "rect": {
+        "x": 36,
+        "y": 506,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "backgroundColor": "rgb(238, 239, 241)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(238, 239, 241)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 518
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 518
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.83,
+        "surfaceOnBackdrop": 1.15,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    },
+    {
+      "selector": "[data-testid=as-reasons] .seed-radiomark__root",
+      "index": 4,
+      "tag": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "text": "",
+      "disabled": true,
+      "rect": {
+        "x": 36,
+        "y": 566,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "backgroundColor": "rgb(238, 239, 241)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(238, 239, 241)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 578
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 578
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.83,
+        "surfaceOnBackdrop": 1.15,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    }
+  ]
+}

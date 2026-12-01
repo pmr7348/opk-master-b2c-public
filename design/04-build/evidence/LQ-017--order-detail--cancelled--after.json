@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "LQ-017",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "cancelled",
+  "overlay": null,
+  "url": "/order-detail?state=cancelled",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ccf37a19be1a12611ef7519e8e3fe877953ca6fe0df8647d8f3544a92ef2e325",
+  "measuredAt": "2026-11-24T07:17:25.471Z",
+  "screenshot": "design/04-build/evidence/LQ-017--order-detail--cancelled--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=status-badge]",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_large",
+      "text": "취소됨",
+      "disabled": false,
+      "rect": {
+        "x": 171.4,
+        "y": 144,
+        "width": 47.1,
+        "height": 24
+      },
+      "fontSize": "12px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_large",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 177.4,
+            "y": 156
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 167.4,
+            "y": 156
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

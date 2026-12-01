@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-53",
+  "phase": "after",
+  "screen": "my",
+  "state": "default",
+  "overlay": "logout-dialog",
+  "url": "/my?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:58.131Z",
+  "screenshot": "design/04-build/evidence/rv-53--my--default--logout-dialog--after.png",
+  "elements": [
+    {
+      "selector": ".dialog-opk",
+      "index": 0,
+      "tag": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false",
+      "text": "로그아웃할까요 로그아웃해도 주문 내역은 그대로예요 취소 로그아웃",
+      "disabled": false,
+      "rect": {
+        "x": 59,
+        "y": 299.5,
+        "width": 272,
+        "height": 245
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_0_-title.seed-dialog__title.seed-dialog__title--skipAnimation_false",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 65,
+            "y": 422
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 55,
+            "y": 422
+          },
+          "rgb": "rgb(139, 139, 139)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 3.41
+      }
+    }
+  ]
+}

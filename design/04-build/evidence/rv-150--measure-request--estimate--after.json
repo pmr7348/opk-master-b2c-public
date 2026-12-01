@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-150",
+  "phase": "after",
+  "screen": "measure-request",
+  "state": "estimate",
+  "overlay": null,
+  "url": "/measure-request?state=estimate",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:ab40cbb5c041ba6f1a8e5de862302d3ada6871b859a508e4b3719c60e24b1f7e",
+  "measuredAt": "2026-11-11T06:00:28.101Z",
+  "screenshot": "design/04-build/evidence/rv-150--measure-request--estimate--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"measure-fee-note\"]",
+      "index": 0,
+      "tag": "section.seed-box.fee-note",
+      "text": "실측 예약할 때 실측비 30,000원을 결제해요 방문 전날까지 취소하면 ",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 557,
+        "width": 358,
+        "height": 123
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.fee-note__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 618.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 618.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

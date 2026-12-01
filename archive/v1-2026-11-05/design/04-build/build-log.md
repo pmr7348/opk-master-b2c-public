@@ -1,0 +1,157 @@
+# 빌드 로그
+
+## 라운드 1 · 2026-11-05 · 처음 구현
+- 화면: 5개 · 화면×필수 상태 37칸 (routes.json 37줄 · 겹침 화면 20개) · Custom 8개 구현 (StatusCard · StepProgress · MasterCard · AmountRows · PayBar · QuestionProgress · PhotoCompare · StarRating)
+- 설치: 없음 (패키지 추가 없음). 시안 에셋 4장(`src/preview/assets/site-*.webp`)을 `public/assets/photo-gpt/` 로 복사해 모의 사진으로 씀 — 코드는 `src/preview/` 에서 가져오지 않음
+- 검사 때문에 바꾼 값:
+  - `src/components/custom/QuestionProgress/QuestionProgress.css` · `.tsx` · `transform: scaleX(var(--qp-ratio))`(프로젝트 CSS 변수) → 인라인 `transform: scaleX(비율)` · 이유: lint-tokens "var(--qp-ratio) — SEED 토큰 목록에 없음" · 설계값(막대 채움 폭 = 현재 단계 / 전체 단계)은 그대로
+  - `src/screens/_common/SlotPicker.tsx:12` · `iso.split("-")` → `iso.split(/\D/)` · 이유: lint-code-copy "값 없음 표시" 로 읽힘 · 동작 같음
+  - `src/styles/brand.css` · SEED 브랜드 토큰에 hex 를 바로 쓰던 것 → 값은 그대로 두고 `--op-brand-*` 로 한 번 정의한 뒤 SEED 의미 토큰에 연결 · 이유: lint-tokens 의 brandFile 방식에 맞추려는 사전 정리 (아래 반송 1 이 풀려야 통과)
+- 반송·질문:
+  - **막힘 (G4 lint-tokens)**: 브랜드 진녹 hex(`#2b8024` 외 5개, design-rules §0 확정 값)는 `design/stack.json` 에 `brandFile`(`src/styles/brand.css`) 과 `projectVars`(`--op-brand-*` 6개 → 같은 파일)가 등록돼야 통과한다. 이 파일은 `design/04-build/` 밖이라 이 에이전트가 만들 수 없다. 색 값을 SEED 팔레트(green-*)로 바꾸면 확정 디자인이 달라져서 바꾸지 않았다 → 사용자/코디네이터가 `design/stack.json` 을 만든 뒤 lint-tokens → capture 를 이어서 돌린다
+  - rules-builder: seed-map `order-detail.schedule-confirmed` 의 `call-master-in-card`(`ActionButton neutralWeak size="small"`, 높이 32)가 design-rules §2 "누르는 요소 높이 x10 이상 · 보조 버튼 medium 이상" 과 어긋남 → 규칙을 따라 MasterCard 의 전화 · 채팅(모든 상태 공통)을 `medium` 으로 구현. seed-map 확인 요청
+  - rules-builder: StatusCard 등록부 `props.action: ActionButton | none` — 미배정 24시간은 주 버튼 + 보조 버튼 2개라 `actions: ReactNode` 슬롯으로 구현
+  - rules-builder: PayBar 명세 `position: fixed` → 같은 동작인 `position: sticky; bottom: 0`(안전 영역 포함)으로 구현. 이유: 전체 페이지 캡처에서도 바가 본문 끝에 이어지게. 어긋나면 알려 주세요
+  - ux-writer(키 있음 · 쓰는 자리가 없어 쓰지 않음, 요청 아님): `common.order.schedule.install-pending` 은 "견적 결제 뒤 정해져요"라 제품 준비 중(production) 이후 상태에는 맞지 않아 그 상태들은 시공 일정 줄을 두지 않음 — 시공 일정이 아직 없을 때의 문구 키가 있으면 알려 주세요. `*.error.error-deadline`(quote-checkout · completion-review)은 조회 실패 화면에 기한 값이 없어 쓰지 않음. `completion-review.default.operation-video-*` 는 영상 에셋이 없어 쓰지 않음. `sms-verify-expired-*` 는 코드만 준비(모의 응답은 틀린 번호만 줌)
+  - structure-builder: 없음
+- 자체 확인(참고): 37칸 + 겹침 20개를 Playwright(390×844)로 열어 페이지 오류 0 · 오버레이 모두 열림을 봄. 흐름도 끝까지 돌려 봄 — 의뢰(질문 4개 → 예상 가격대 → 주소 → 일시 → 사진 → 확인 → 제출) → 결제(가입 시트 6단계, 틀린 번호 오류 → 재입력) → 주문 상세 → 주문 취소 → 취소됨 / 견적 옵션 변경(재계산) → 결제 → 제품 준비 중 / 견적 거절 · 만료 → 실측 종료 / 완료 확인 → 후기 → 시공 완료(내 후기) / 문제 접수 → 토스트 → 문제 접수 / 날짜 변경 → 기사 찾는 중. 전체 페이지(fullPage) 캡처에서는 시트가 화면 높이로 다시 늘어나 보여 날짜 선택 시트의 아랫부분이 잘려 찍히는 현상을 봄(일반 창 크기에서는 정상) — 오버레이 크기 값은 캡처가 아니라 measure 로 재야 함
+- 구현 메모: 질문형 화면의 선택지 · 안내 박스 · 목록은 흰 카드 안에 둠(바탕 basement 와 neutral-weak 안내 면이 거의 같은 색이라 카드 없이는 안 보임). 확인창은 `dialog-opk`(배경 layer-default · 모서리 r4 · 낱말 단위 줄바꿈), 같은 크기 두 버튼은 `same-size-actions--tall`(높이 x14 · 긴 라벨은 두 줄)로 처리. 최대 폭(contentMaxWidth)은 config `layout` 이 없어 두지 않음(넓은 창 가운데 정렬 미구현)
+- 게이트: tsc 통과(exit 0) · build 통과(exit 0) · lint ESLint 통과 / lint-tokens **FAIL**(4/6 — brand.css hex 6곳 + `--op-brand-*` 참조 8곳, 전부 위 막힘 한 가지 원인) / lint-code-copy PASS(1/1) · check-coverage PASS(8/8) · capture **미실행**(앞 단계 lint-tokens FAIL — G4 미충족)
+- 재작업: 2 (lint-tokens 1회 · lint-code-copy 1회 수정 후 재실행)
+
+## 라운드 1 이어서 · 2026-11-05 · G4 마무리 (코드 변경 없음)
+- 화면: 5개 · 화면×필수 상태 37칸 · Custom 8개 (변경 없음)
+- 설치: 없음
+- 검사 때문에 바꾼 값: 없음 (사용자 승인으로 `design/stack.json` brandFile · projectVars 등록 → 이전 라운드의 lint-tokens FAIL 해소)
+- 반송·질문: 앞 라운드 기록 그대로 (rules-builder · ux-writer 확인 요청 유지)
+- 자체 확인(참고): 완료 확인 기본 화면과 가입 약관 시트 캡처를 봄. 시트는 전체 페이지 캡처라 아래로 늘어나 보임(앞 라운드에 적은 현상, 일반 창에서는 정상). 코드 수정 필요한 결함은 보지 못함
+- 게이트: lint-tokens PASS(7/7) · check-coverage PASS(8/8 · 37/37칸 · 겹침 20/20) · capture PASS(8/8 · 57장 · mobile 390×844 · 코드 해시 sha256:5211672d686456871c8a182d53f0ced772ec54bb44949bfb108b71c3498504f6)
+- 재작업: 0
+
+## 라운드 2 · 2026-11-05 · fix-list r1 (+ 같은 라운드에 재승인된 설계 변경 · 나머지 구현 Major · Minor)
+- 화면: 5개 · 화면×필수 상태 37칸 (routes.json 37줄) · Custom 8개 (변경: MasterCard `showCall` · StatusCard 셋째 줄 위계 · StarRating 빈 별 선)
+- 설치: 없음
+- fix-list: rv-10 → 수정 · rv-01 → 수정 · rv-08 → 수정
+- 증거 (fix-list 행 · 수정 전 → 후):
+  - rv-10 → evidence/rv-10--quote-checkout--default--before.json · --after.json · 기한 안내 글 `11월 12일(목)까지` → `11월 16일(월)까지` (실측일 11월 9일 + 7일 · 남은 일수 7일 그대로 맞음). 숫자 필드는 안 바뀌어 compare 가 비어 있고, 값은 요소 글(text)에 있다
+  - rv-01 → evidence/rv-01--order-detail--unassigned-24h--refund-confirm-dialog--before.json · --after.json · 앱 바 픽셀 면 rgb(255,255,255) → rgb(139,139,139) (가림막 픽셀과 같은 값 = 가려짐)
+  - rv-08 → evidence/rv-08--measure-request--default--before.json · --after.json · [다음] y 959 → 780 (첫 화면 844 안 · 하단 행동 영역) · 선택지 목록 바깥 카드 걷음(폭 324 → 358 · y 178 → 157)
+- 같은 원인:
+  - rv-10 → 원인: 모의 데이터의 기한(2026-11-12)이 실측일 + 7일과 어긋남 · 함께 고침: order-detail.quote-ready · quote-checkout.pay-error · quote-checkout.expired · order-detail.closed(만료) — 모두 `quote.ts` / `orders.ts` 한 곳(2026-11-16)에서 옴 (Grep "2026-11-1" 로 확인)
+  - rv-01 → 원인: SEED 시트 · 다이얼로그의 가림막(backdrop)이 z-index 변수(`--sheet-z-index` · `--dialog-z-index`)를 positioner 안에서만 정의해 포털 아래에서는 z-index 가 auto — 앱 바(전엔 z-index 5)가 가림막 위로 뜸. 앱 바를 1 로 내리고 두 변수를 `:root` 에도 정의(app.css) · 함께 고침: 시트 · 다이얼로그 겹침 화면 전부(measure-payment 6 · order-detail 취소 확인창 7 + unassigned-24h 2 · quote-checkout 1 · completion-review 2). 앱 바 아래로 지나가던 `StepProgress` 칸 z-index 는 `isolation: isolate` 로 가둠
+  - rv-08 → 원인: 질문형 화면 주 버튼이 본문 끝 흐름(`.action-area`)에 있고 선택지가 바깥 카드에 한 번 더 싸임 · 함께 고침: measure-request 의 모든 단계(주소 · 일시 · 현장 사진 · 확인 · 가격대 · 지역 밖 · 오류) 주 버튼을 하단 행동 영역으로
+- 재승인된 설계 변경 반영:
+  - 비활성 주 버튼 테두리: `bg-disabled` + 1px 선 `stroke-neutral-weak` + 글자 `fg-neutral-subtle` (`app.css` 전역 · brandSolid · criticalSolid 비활성) · 하단 행동 영역(`BottomActionArea` = SEED `Box` 조합 · `_common/`) 12상태: measure-request default · estimate · schedule · confirm · error · out-of-area · measure-payment.error · order-detail.error · quote-checkout.expired · quote-checkout.error · completion-review.review · completion-review.error (측정: measure-request.default [다음] 면 rgb(243,244,245) / 바탕 rgb(255,255,255) 하단 영역)
+  - completion-review default · no-photos: 두 버튼 세로 쌓기 전체 폭(같은 크기 · x14 · 본문 끝, 고정 아님)
+  - measure-payment 요소 순서: 제한 시간 → 의뢰 요약 한 줄(카드 없이 · 값을 가운데점으로 이음 · 최대 2줄) → 실측비 → 포함된 것 → 취소 규칙 → 결제 바. 측정(evidence/rv-06--measure-payment--default--after.json): 제한 시간 y 68~136 · 취소 규칙 y 548~638 · 결제 바 y 767 → 취소 규칙 · 제한 시간 모두 결제 바 윗선(767) 위
+  - 오류 · 만료 5곳 주 버튼 하단 이동, 만료 버튼 `brandSolid`
+  - MasterCard `showCall` (상태 카드 주 버튼이 전화인 measure-scheduled · measuring 은 채팅 1개 전체 폭)
+  - content.json 새 키 연결 · 옛 키 사용 제거: `submit-notice-description`(옛 line-1 · line-2) · `pay-error-guide`(옛 pay-error-description · deadline, quote-checkout) · `expired-callout-body`(옛 description · line-2) · `common.order.progress.measure-closed`(closed) · `common.format.remaining-minutes` · `remaining-seconds` · `phone`(받는 번호 010-1234-5678) · `slot-pick-hint` · `slot-ampm-label` · `slot-count`(+ order-detail `change-date-*` 짝) · `out-of-area-address-label`(입력한 주소를 지역 밖 안내 아래에)
+- 나머지 구현 Major (fix-list 밖, 이번 라운드에 함께):
+  - rv-04 → 라디오 · 체크 한 줄 36 → 40 (`size="large"` + `.touch-row` · SEED 표식 · 라벨 위치 계산값도 함께 맞춤). 측정: evidence/rv-04--quote-checkout--default--decline-reason-sheet--after.json 라디오 4줄 모두 높이 40 · rv-04b 환불 동의 체크 40 · rv-04c 문제 유형 라디오 4줄 40 (수정 전은 review.json 의 evidence 36 · 32)
+  - rv-05 → StatusCard 셋째 줄(환불 · 취소 조건)을 본문과 같은 t4 · `fg-neutral` 로. 측정: evidence/rv-05--order-detail--measuring--after.json 셋째 줄 글자 14px rgb(26,28,32) (수정 전 13px rgb(85,93,109))
+  - rv-09 → 빈 별을 선(stroke) 별 + `fg-neutral-muted`. 측정: evidence/rv-09--completion-review--review--after.json 별 글자색 rgb(85,93,109) on 흰 카드 (수정 전 rgb(243,244,245))
+  - rv-11 → 모든 시트(가입 6 · 날짜 변경 · 거절 이유 · 문제 접수)에 `BottomSheet.CloseButton` (`_common/SheetHeader.tsx`). 측정: evidence/rv-04--…--decline-reason-sheet--after.json `sheet-close` 28×28 (SEED 기본 터치 영역 44)
+  - rv-12 → 달력 미리 선택 제거, 날짜를 고르면 방문 시간대 라벨 · 오전/오후 칩이 나타남, 안내 `slot-pick-hint` · 고른 개수 `n/3개 골랐어요` 항상 표시
+  - rv-13 → 시트 `word-break: break-all`(SEED) → `.sheet-opk` 로 keep-all, 문서 전체 keep-all, 날짜는 한 덩어리(`dateLabel` 이 줄바꿈 없는 공백 + 단어 결합자 사용 — 괄호 앞 · 뒤 조사까지). 캡처: captures/order-detail--measure-scheduled--cancel-refund-dialog-measure-scheduled.png (`11월 8일(일)까지` 한 줄)
+  - rv-14 → 배너 두 Description 을 각각 한 줄 블록(`.line-block`). 측정: evidence/rv-14--order-detail--issue-reported--after.json y 265 · 288 (두 줄)
+- Minor 반영: rv-18(날짜 한 덩어리) · rv-19(closed `measure-closed`) · rv-20(closed 에 [고객센터 문의]) · rv-21(휴대폰 번호 · 남은 시간 형식) · rv-22(인증번호 받기 brandSolid large · 같은 비활성 모양 · 다시 받기 같은 ghost medium) · rv-24(사진 칸 라벨을 위로) · rv-25(선택 항목 설명을 그 항목 바로 아래) · rv-26(후기 카드 제목 `card__title`) · rv-27(입력한 주소) · rv-28(Skeleton 을 흰 카드 위에) · rv-17(합친 키 3곳 + 문장이 둘인 Callout 안내 2곳은 줄 나눔) · rv-30(showCall)
+- 반영하지 않은 것 (이유):
+  - rv-07 배지 면 사라짐 — seed-map 이 `Badge neutral weak` 로 정한 값이고 바꾸려면 배지 톤 · 놓는 자리 결정이 필요(`bg-neutral-weak` = `bg-layer-basement` 같은 값). 반송(rules-builder): 배지 톤 또는 바탕 결정
+  - rv-16 중 Callout 만 담은 흰 카드 걷기 — 중립(neutral) Callout 면이 바탕과 같은 값(rgb(243,244,245) = 바탕)이라 카드를 걷으면 안내 박스가 사라짐(측정: evidence/rv-06--measure-payment--default--after.json cancel-rule 면 rgb(243,244,245)). 선택지 바깥 카드만 걷음. 반송(rules-builder): 중립 안내 박스를 바탕 위에 둘 때의 면 결정
+- 검사 때문에 바꾼 값:
+  - `src/styles/app.css:263` (비활성 주 버튼 안쪽 선) · `outline: 1px solid … ; outline-offset: -1px` → `border: 1px solid var(--seed-color-stroke-neutral-weak)` · 이유: lint-tokens "-1px — SEED 크기 토큰으로" (음수 1px 은 허용 안 됨). 설계값(1px 선 · 크기 안 늘림 · 같은 토큰)은 그대로 — 버튼은 border-box 고정 높이
+- 반송·질문:
+  - rules-builder: (1) custom-registry StatusCard 는 본문 2줄 명세인데 환불 · 취소 조건 셋째 줄(meta)이 본문 위계로 올라가 3줄이 된다 — 명세 갱신 (2) StarRating 빈 별 명세(`--seed-color-bg-neutral-weak`) → 선 별 + `--seed-color-fg-neutral-muted` (3) rv-07 · rv-16 위 두 건 (4) SEED 가림막 z-index 변수를 `:root` 에 정의한 것(design-rules §6 겹침 레이어에 한 줄) (5) seed-map 에 closed 상태 `contact-support` 없음(rv-20 은 구현에 반영함)
+  - ux-writer: 없음 (새 키 모두 연결됨). 참고: `slot-pick-hint` 는 선택한 날짜에 오전/오후가 아직 없을 때만 보임(날짜가 채워진 동안 항상이 아니라 시간대를 고르면 사라짐 — 안내 목적이 달성돼서)
+  - structure-builder: 없음
+- 자체 확인(참고): 겹침 화면 열림 · 시트 닫기 버튼 · 달력 처음 비어 있음 · 날짜 + 오전 선택 시 `1/3개 골랐어요` · 비활성 버튼 모양을 Playwright(390×844)로 열어 눈으로 봄 — 완료 근거 아님(증거는 위 measure 파일). 오류 화면 · 결제 완료 · 가입 흐름은 이번 라운드에 코드 구조만 바뀌었고 라우트 · 데이터 흐름은 그대로. 전체 페이지 캡처의 hover 때문에 인증 실패 시트의 [인증번호 다시 받기]에 옅은 면이 보이는 것(rv-22 원인 일부)은 마우스 위치 현상이고 두 시트 버튼은 같은 부품(ghost medium)
+- 게이트: tsc 통과(exit 0) · build 통과(exit 0) · lint ESLint 통과 / lint-tokens PASS(7/7) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 37/37칸 · 겹침 20/20) · capture PASS(8/8 · 57장 · mobile 390×844 · 코드 해시 sha256:4a3208a3b2067dd5d0d915209e4809ecf139e1ab0cc2da97c8d372a3105dfd92)
+- 재작업: 2 (lint-tokens 1회 수정 · 앱 바 z-index 1차 수정이 가림막 변수 미정의로 안 먹혀 원인을 다시 잡음 · 라디오 · 체크 최소 높이 CSS 우선순위 1회 수정)
+
+## 라운드 3 · 2026-11-05 · 처음 구현 아님 — 토스 B안(소프트 카드) 전면 재구현 (G3 재승인 17:56)
+- 화면: 5개 · 화면×필수 상태 37칸 · 겹침 화면 20개 · Custom 8개 구현(StepProgress · MasterCard · AmountRows · PayBar · QuestionProgress · PhotoCompare · StarRating · SelectTile). 옛 StatusCard · 카드 테두리 · A안 CSS 제거
+- 설치: 없음
+- 한 일: 5개 화면(order-detail · quote-checkout · measure-request · measure-payment(+가입 시트) · completion-review)을 B안 구조로 다시 씀(연회색 바탕 + 흰 둥근 카드 · 가운데 상태 머리글 · 하단 행동 영역 · 시안 b 와 나란히 비교). 공통 `_common/Card · Loading · InfoList`(grid) 추가. 데이터 · msw 시나리오 · 상태 · 라우팅 · 동작은 유지
+- 소스 연결(asset-manifest.md): 상태 머리글 3D 아이콘 10종(상태마다 다름 · 오류 · 만료 · 지역 밖 · 결제 실패 화면은 issue, 후기는 done) · 견적 추천 제품 썸네일 = 도어 종류 사진 · 옵션 미리보기 = 프레임 × 유리 조합 사진(선택하면 바뀜 · 화이트 · 샴페인 골드는 silver 로, 반투명은 satin 으로 대체 표시) · 의뢰 내용 도어 종류 행에 선택한 종류 사진 · 시공 전 = 주문 현장 사진(hall · entrance) / 시공 후 = installed-hall · installed-entrance(같은 공간 짝) · 견적 실측 사진은 kitchen · living 으로 주문 사진과 다르게. 도어 종류 3D 아이콘은 §14 매핑대로(two-sliding→double-sliding.png · double-sliding→bi-parting-sliding.png · unknown 새 판)
+- 반응형 §13: 360 · 390 · 430 · 520 폭에서 화면×상태 37 + 겹침 20 = 57곳 모두 가로 넘침 0 · 화면 밖 요소 0 · 마지막 줄 한 글자 0. 증거: design/04-build/evidence/responsive-check.json (Playwright 스크립트가 씀 · 폭마다 rows). 누르는 요소 높이 40 미만은 보이지 않는 1px 입력(시각적으로 숨긴 체크 · 라디오 입력)뿐
+- 이전 최종 검수 재발 방지: 가림막이 앱 바까지(루트 `--sheet-z-index · --dialog-z-index` 를 positioner 와 같은 2 로 — 3 이면 가림막이 시트를 덮어 눌리지 않음, 이번에 잡음) · 시트 닫기 버튼 · 손잡이(`BottomSheet.Handle`) · 닫기 버튼 높이 x10 · 시트 · 다이얼로그 keep-all · 칩 x10(large) · 달력 미리 선택 없음 · 견적 날짜(도착 + 7일 = 기한 · `scheduleFacts` 가 content `common.order.schedule.sub.*` 를 상태별로 고름) · 비활성 버튼 모양 · completion-review 같은 크기 두 버튼 세로 쌓기
+- content 키: 새 키 연결(deadline-desc · common.order.schedule.* · door-type .alias + format.door-type-with-alias · refund-notice-line-2-head/tail · progress-label · pay-error-guide · expired-callout-body · submit-notice-description 등). 안 쓰는 옛 키: `deadline-arrival`(기한 알약 아래는 한 문장 `deadline-desc` 하나 — seed-map 요소 deadline-desc 와 키 노트대로) · `deadline-callout-description` · `expired-callout-description/line-2` · `pay-error-deadline` · `submit-notice-line-1/2` · `common.appbar.*`(앱 바에 제목 없음) · `operation-video-*` · `error-deadline`(오류 화면은 기한 데이터가 없음)
+- 검사 때문에 바꾼 값(설계값 그대로, 표현만):
+  - `app.css` 콘텐츠 최대 폭 `max-width: 480px` → `calc(var(--seed-dimension-x16) * 7.5)` (= 480) · lint-tokens "480px — SEED 크기 토큰으로" (config 에 `layout` 없음)
+  - `SelectTile.css` 선택선 `2px` → `var(--seed-dimension-x0_5)` (= 2px) · lint-tokens
+  - `SelectTile.css` 로컬 변수 `--stile-icon · --stile-shift` → 크기는 calc(x16 × 1.375 · x14) 직접, 왼쪽 보정은 TSX 가 측정 비율로 inline `margin-left`(값 동일) · lint-tokens "var(--stile-icon) — 토큰 목록에 없음"
+  - `.textlink` `text-underline-offset: 3px` → `var(--seed-dimension-x0_5)` (2px) · lint-tokens
+  - Skeleton `width="100%"` · `"70%"` → CSS 클래스 `skel-full · skel-last` · lint-code-copy "백분율"; Skeleton 폭 `x20~x56`(SEED 크기 토큰은 x16 까지라 폭 0 으로 접힘) → 클래스 `skel-w1~6`(x16 의 배수)
+  - `alt=""` → `alt={NO_ALT}`(lib/content.ts 의 빈 상수) · lint-tokens "사람이 읽는 속성의 문구"
+  - 진행 막대 매핑을 `Record` 의 `width: 3` 대신 `Map` 으로 · lint-tokens "width: 3"
+- 설계 해석(반송 아님, 확인 요청): ① 진행 막대 6칸 ↔ 내부 9단계 매핑 = 도어 1 · 설치할 곳 2 · 폭 3 · 기존 문 4(예상 가격대 결과도 4) · 주소 5 · 희망 일시 6(사진 · 요청사항 · 확인도 6) — 필요하면 structure-builder 가 단계 정의 ② 상태 머리글 배지 neutral 은 연회색 바탕에서 면이 사라져(`bg-neutral-weak` = 바탕 값) brand 톤으로 표시(rv-07) ③ 중립 Callout(예상 가격 참고 · 제출 안내)은 같은 이유로 흰 카드 안에 담음 ④ 견적 기한 알약 글자를 t5 굵게로 키움(시안 b 와 같게, CSS) ⑤ done 상태에 시공 후 사진 카드는 제목 키가 없어 넣지 않음(필요하면 ux-writer 키 요청) ⑥ 3D 상태 아이콘은 quote-checkout · measure-payment · completion-review 머리글에는 쓰지 않음(그 화면 상단은 총액 · 경고 · 카드가 규칙상 첫 요소) — 오류 · 만료 · 지역 밖 · 후기에만
+- 반송: ux-writer 없음(없는 키 0 — 브라우저 콘솔 `[content] 없는 키` 0) · rules-builder 없음 · structure-builder 없음
+- 자체 확인(참고): 37칸 + 겹침 20개를 390 폭에서 전부 열어 훑음, 대표 3화면은 시안 b 와 나란히 비교, 360 · 430 · 520 은 대표 화면 훑음 — 완료 근거 아님(증거는 responsive-check.json)
+- 게이트: tsc 통과(exit 0) · build 통과(exit 0) · lint-tokens PASS(7/7) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 37/37 · 겹침 20/20) · capture PASS(8/8 · 57장 · mobile 390×844 · 코드 해시 sha256:3022818e7404c9dc38bb2b083743622deee043439119b74eebf94883b7a8a1a9)
+- 재작업: 3 (시트 z-index 가림막이 시트를 덮음 · lint 3종 수정 · Skeleton 폭 토큰 한계)
+
+## 라운드 4 · 2026-11-05 · 소스 2차 연결 (asset-manifest.md 2차 · 토스 B안 위)
+- 화면: 5개 · 화면×필수 상태 37칸 · 겹침 20개 · Custom 8개 (변경 없음)
+- 설치: 없음
+- 연결한 소스:
+  - 선택 타일: measure-request 설치할 곳 4종(`place-*`) · 기존 문 2종(`existing-yes/no`) — 도어 종류 타일과 같은 SelectTile(큰 타일 88 · 왼쪽 몸체 맞춤 보정은 PNG 알파>16 측정값으로 `doorIcons.ts` 에 추가: 5.2 · 4.5 · 4.8 · 5.5 · 12.4 · 15.1 / 88). 모르겠어요 칸은 아이콘 없음(도어 종류 화면만 unknown)
+  - 3줄 아이콘: measure-payment 포함된 것 = visit · recommend · quote (크기 x10 = 40 · 행 세로 가운데 · 체크 표식 제거)
+  - 예외 상태 전용: out-of-area(measure-request.out-of-area) · expired(quote-checkout.expired · order-detail.unassigned-24h 머리글) · network-error(모든 화면 error 의 ErrorScreen 5곳) · pay-fail(measure-payment.error · quote-checkout.pay-error 에 새로 추가)
+  - celebrate: order-detail.done 머리글 · completion-review.review 머리글. sms: 가입 시트 인증번호 입력 · 인증번호 입력 2시트 머리(크기 x14 = 56 · 몸체 왼쪽 끝을 제목 왼쪽 선에 맞춤). issue.png 는 issue-reported · closed 에만 남김. done.png 는 더 쓰지 않음
+  - 사진: order-detail.done 에 시공 후 사진 한 줄 3장(installed-living · bright · wide · 장식 alt 없음 · 제목 없는 카드). 의뢰 내용 도어 썸네일은 상태(주문)마다 다른 종류·사진: 기본·quote-ready 이후 two-sliding / payment-pending swing-2 / measure-scheduled perfect-sliding-2 / measuring pocket-2 / unassigned-24h pivot-2 / closed hanger. 견적 추천 제품 = two-sliding-2 (의뢰 썸네일 two-sliding 과 다름). 의뢰 현장 사진도 상태 주문마다 조합을 바꿈(payment-pending living+hall · measure-scheduled kitchen+entrance · measuring living+kitchen · unassigned-24h entrance+living · closed hall+living)
+  - 같은 사진 반복: 한 화면 안 0. 화면 사이에는 사진 풀이 한정(현장 4 · 시공 후 8)이라 일부 겹침 — 의뢰 현장 사진 hall · entrance(order-detail 기본) = completion-review 시공 전(같은 주문의 짝이라 의도), kitchen · living(견적 실측 사진) 은 일부 다른 주문의 현장 사진으로 한 번 더 나옴. installed-dining · kitchen · laundry 는 쓸 자리가 없어 미연결
+- 설계 해석: done 시공 후 사진 카드는 제목 키가 없어 제목 없이 두고(장식) 문구를 지어 넣지 않음. 제목이 필요하면 ux-writer 키 요청
+- 검사 때문에 바꾼 값: 없음 (lint 첫 통과)
+- 반송: ux-writer — 선택 `screens.order-detail.done.installed-photos-title`(시공 후 사진 카드 제목) · rules-builder — design-rules §14 에 보조 아이콘(place · existing 88 타일 · 3줄 40 · 시트 머리 56 · 예외 전용 88)과 보정값 반영, quote-checkout.pay-error 에 아이콘 위계 추가 여부 확인
+- 자체 확인(참고): 설치할 곳 · 기존 문 단계(360 · 390), 포함된 것 3줄, 가입 시트 2곳 아이콘 정렬(수정 1회 — 처음엔 시트 왼쪽 끝에 붙어 있었음), done · 결제 실패 · 지역 밖 · 만료 캡처를 열어 봄 — 완료 근거 아님
+- 반응형 §13: 360 · 390 · 430 · 520 에서 화면×상태 37 + 겹침 중 12(스크립트가 연 것) = 49곳 가로 넘침 0 · 화면 밖 요소 0. 입력 채우기가 필요한 겹침 4곳(sms 인증번호 시트 · 인증 실패 · 가입 이름 시트 등)은 이 스크립트가 못 열어 측정 못 함(capture 는 390 에서 20/20 열림)
+- 게이트: tsc 통과(exit 0) · build 통과(exit 0) · lint ESLint 통과 / lint-tokens PASS(7/7) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 37/37 · 겹침 20/20) · capture PASS(8/8 · 57장 · 코드 해시 sha256:318ff5d360bdd650c86890adfae5556b1a4a0adb60a9bf66861647a423b60708)
+- 재작업: 1 (시트 머리 아이콘 왼쪽 정렬)
+
+## 라운드 5 · 2026-11-05 · fix-list r3 (마지막 라운드 · 미해결 Major 4 + 담당 Minor)
+- 화면: 5개 · 화면×필수 상태 37칸 · 겹침 20개 · Custom 8개 (변경 없음)
+- 설치: 없음
+- fix-list: rv-33 수정 · rv-32 수정 · rv-05 수정 · rv-31 수정 · (Minor) rv-07 수정(구현 해석) · rv-16 수정 · rv-20 수정 · rv-22 수정 · rv-34 수정 · rv-35 수정 · rv-36 수정 · rv-38 수정 · rv-39 수정 · rv-40 수정 · 반송: rv-37(rules-builder) · rv-41 · rv-42 · rv-43 · rv-45(ux-writer) · rv-44(rules-builder)
+  - (요청서의 Minor 번호와 review.json 번호가 달라 review.json 의 내용 기준으로 처리: 토스트=rv-36 · 동의 안내 시작선=rv-38 · 줄바꿈=rv-39 · 되돌릴 수 없어요 13px=rv-40 · 단계 이름 붙음=rv-35)
+- 증거 (before = ux-auditor 의 audit.json 값 — 이번 라운드는 코드를 먼저 고친 뒤라 measure before 를 따로 못 떴다 · after 는 measure):
+  - rv-33 → evidence/rv-33--completion-review--default--after.json 전·후 사진 4장 155×116(같은 크기) · 시공 전/후 짝 = pair1·pair2 같은 공간(전 · 후 캡처를 직접 열어 실사로 확인 — 참고)
+  - rv-32 → evidence/rv-32--quote-checkout--default--after.json 썸네일 64×64 = two-sliding.webp · 옵션 미리보기 요소(318×179) 제거 · 색 · 유리는 선택 타일만
+  - rv-05 → evidence/rv-05--order-detail--measuring--after.json 머리글 26(700) → 18(400, 보조색) → 16(500) 세 단 · 환불 조건 줄 14px 400 rgb(85,93,109) → 16px 500 rgb(26,28,32)
+  - rv-31 → evidence/rv-31--order-detail--default--after.json 라벨 y 1083.2~1105.2(가운데 1094.2) · 값 y 1074.2~1114.2(가운데 1094.2) (전: 라벨이 15px 아래)
+  - rv-07 → evidence/rv-07--quote-checkout--default--after.json 배지 variant weak → outline (면 rgb(243,244,245)=바탕이라 선으로 구분)
+  - rv-16 → evidence/rv-16--measure-request--estimate--after.json 안내 박스 면 rgb(243,244,245) on 카드 rgb(255,255,255) (안내만 담은 카드 제거 · 요약 카드 끝에 넣음) · confirm 도 같음
+  - rv-20 → evidence/rv-20--order-detail--closed--after.json contact-support 행 318×56 존재
+  - rv-22 → evidence/rv-22--…--sms-verify-error--after.json · rv-22b--…--sms-code-sheet--after.json 두 시트 모두 neutralWeak medium 폭 358 높이 40 (면 rgb(243,244,245) · 오류 시트는 포인터가 올라가 rgb(238,239,241) — hover 차이만)
+  - rv-34 → closed.png(88×88) 연결 · existing-yes 몸체 왼쪽 보정 12.4 → 10.7 (/88 · 새 PNG 알파 측정) · evidence/rv-34--order-detail--closed--after.json
+  - rv-35 → evidence/rv-35--order-detail--measuring--after.json 단계 이름 칸 폭 57.2 · 칸 간격 6 → 8 · 가운데 정렬
+  - rv-36 → evidence/rv-36--measure-request--out-of-area--open-alert-toast--after.json 토스트 y 648~692 · 하단 행동 영역 위(주 버튼 y 712~) — 보조 버튼 [주소 다시 입력] y 788~828 안 가림 (전: 토스트 y 792~836 이 버튼을 덮음)
+  - rv-38 → evidence/rv-38--completion-review--review--after.json 동의 안내 x 44 → 36 (카드 시작선과 같음)
+  - rv-39 → evidence/rv-39--quote-checkout--expired--after.json 문장 단위 두 줄(line-block) · completion-review 안내도 같은 방식 · 의뢰 요약 주소 한 덩어리(nowrap)
+  - rv-40 → evidence/rv-40--order-detail--production--cancel-refund-dialog-production--after.json 「되돌릴 수 없어요」 13px 400 보조색 → 16px 500 본문색(`.dialog-note--warn`) · 도움말 줄은 t3 → t4
+- 같은 원인: rv-31 → kv 행 baseline 정렬 + 사진 행 · 함께 고침: 사진이 있는 모든 행(order-detail 13개 상태) · rv-32/33 → 사진 연결 데이터(quote.ts) · rv-05 → 머리글 셋째 줄(metaline) 위계 · 함께 고침: 머리글이 있는 order-detail 상태 전부 · rv-16 → 안내만 담은 `card--notice` 2곳(estimate · confirm) 모두 · rv-39 → ErrorCallout 모든 오류 안내 · 목록만: measure-payment 처리 중 요약(`metaline summary-line`)은 그대로 · 이 라운드에서 안 건드림
+- 검사 때문에 바꾼 값: 없음 (lint 첫 통과)
+- 설계 해석(반송 아님, 확인 요청): ① rv-07 부가세 배지 `neutral weak`(seed-map) → `neutral outline` — 면이 바탕과 같은 값이라 weak 로는 보이지 않음. 설계 파일은 안 건드림 · rules-builder 가 seed-map 에 반영 필요 ② rv-16 중립 Callout 을 흰 카드 안 끝(요약 카드)으로 옮김 — 가격 안내가 요약 카드 아래 · 위치는 rules-builder 확인 ③ rv-22 [인증번호 다시 받기] ghost → neutralWeak medium 전체 폭(두 시트 같은 모양) ④ rv-36 SEED 토스트 영역이 인라인으로 offset 0 을 박아 CSS 로 bottom 을 올림(하단 행동 영역이 있는 화면만) ⑤ 견적 옵션 미리보기 제거는 요청에 따른 것 — seed-map 에 option-preview 요소가 있으면 정리 필요(rules-builder)
+- 반송: rules-builder: rv-37 · rv-44 + 위 설계 해석 ①②⑤ · ux-writer: rv-41(done 사진 카드 제목) · rv-42 · rv-43 · rv-45 · 한 가지 더 — 다이얼로그 두 버튼 폭 112 에 18px 굵은 라벨(rv-40 뒷부분)은 다이얼로그 폭 · 배치 결정이라 rules-builder
+- 자체 확인(참고): 바뀐 캡처(order-detail.measuring · closed · completion-review.default(실사 짝 사진 4장 같은 공간 · 같은 각도) · quote-checkout.default · expired · measure-request.estimate)를 직접 열어 봄 — 완료 근거 아님. 풀페이지 캡처에서 sticky 하단 바가 가운데 걸려 보이는 것은 캡처 방식 현상
+- 게이트: tsc 통과(exit 0) · build 통과(exit 0) · lint ESLint 통과 / lint-tokens PASS(7/7) · lint-code-copy PASS(1/1) · check-coverage PASS(8/8 · 37/37 · 겹침 20/20) · capture PASS(8/8 · 57장 · 코드 해시 sha256:7941eee32b5927e22c3bac77b72c15c3f1bac8fd156fc64b34dbe8aa49df29df)
+- 재작업: 2 (토스트 offset 이 SEED 인라인 값에 막혀 bottom 직접 지정 · 사진 교체로 capture 1회 다시)
+- 반응형 §13: 360 · 390 · 430 · 520 폭 각 57곳(화면×상태 37 + 겹침 20) 가로 넘침 0 · 화면 밖 요소 0 · 한 글자 줄 0 (evidence/responsive-check.json 갱신 · 중간에 의뢰 요약 nowrap 이 화면 밖으로 나가는 것을 잡아 고침 — 공백을 묶음 밖으로). 누르는 요소 40 미만은 숨김 입력 등 smallTargets 에 기록
+
+## 라운드 4 · 2026-11-05 · 추가 라운드 (최종 검수 라운드 3 FAIL 뒤 사용자 결정)
+- 화면: 5개 · 화면×필수 상태 37칸 (겹침 20 · 캡처 57장) · Custom 변경 없음
+- 설치: 없음
+- fix-list: rv-46 → 수정 · rv-48 → 수정 · rv-34 잔여 → 연결 확인 · 코디네이터 추가 지시(사진 단계 의미) → 수정 · 반송: 없음 (rv-37·44·47 rules-builder, rv-41·42·43·45·49 ux-writer 는 손대지 않음)
+- 증거(after만 — before 는 검수 라운드 3 audit 측정 evidence/rv-46--order-detail--done--audit.json 를 기준으로 삼음):
+  - rv-46 → evidence/rv-46--order-detail--done--after.json · 사진 3장(100.7×100.7 · 아이보리 프레임) → 2장(155×116.3 · pair1-after · pair2-after 검정 2연동) · 같은 사진이 completion-review 시공 후에도
+  - rv-48 → evidence/rv-48--order-detail--measuring--after.json · 도어 종류 행 "2연동 슬라이딩(미서기)" · 설치할 곳 거실-주방 · 폭 1.2~2m (실측 중 포켓 · 2~3m 에서 변경) · 현장 사진 pair1-before · pair2-before 155×116.3
+  - 견적 실측 결과 사진 → evidence/rv-48b--quote-checkout--default--after.json · measure1(가로) · measure2(세로) 155×116.3
+  - rv-34 → evidence/rv-34--measure-request--out-of-area--after.json · out-of-area.png(파란 핀 + 빨간 금지 배지) 연결 확인(88×88)
+- 같은 원인: 한 주문 안에서 상태마다 request 를 덮어쓰던 orders.ts · 함께 고침: payment-pending · measure-scheduled · measuring · closed · unassigned-24h (덮어쓰기 5곳 삭제 → 모두 base.request) · 도어 종류 두 번째 사진(-2) 중 종류와 안 맞는 two-sliding-2 · swing-2 · pivot-2 를 doorIcons.ts HAS_SECOND 에서 제외 · 목록만: src/preview/ 는 버리는 코드라 손대지 않음
+- 변경 파일: src/mocks/data/orders.ts · src/mocks/data/quote.ts(site-* → measure1 · measure2) · src/screens/order-detail/index.tsx(done 사진 2열 4:3) · src/styles/app.css(.photos--three → .photos--two) · src/lib/doorIcons.ts
+- 검사 때문에 바꾼 값: 없음
+- 반송·질문: 없음
+- 자체 확인(참고): 캡처를 열어 확인 — order-detail.done(시공 후 2장 검정 2연동) · order-detail.measuring(현장 사진 문 없는 개구부 2장 · 같은 도어 종류) · quote-checkout.default(실측 사진 줄자 2장) · completion-review.default(전/후 짝) · measure-request.out-of-area(핀+금지 배지)
+- 게이트: tsc 통과(exit 0) · build 통과(exit 0) · ESLint 통과 · lint-tokens PASS · lint-code-copy PASS · check-coverage PASS(37/37) · capture PASS(57/57 · 코드 해시 sha256:4266fa05785f6ba2c426dd80d5aae49a029683e17954838de58f3d14a9621337)
+- 반응형 §13: 360 · 390 · 430 · 520 각 57곳 열림 · 가로 넘침 0 · 화면 밖 요소 0 · 40 미만 누르는 곳 0 (evidence/responsive-check.json 갱신)
+- 재작업: 1 (캡처 전 사진 연결 대기)

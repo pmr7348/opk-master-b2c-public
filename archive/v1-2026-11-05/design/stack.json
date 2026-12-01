@@ -1,0 +1,11 @@
+{
+  "brandFile": "src/styles/brand.css",
+  "projectVars": {
+    "--op-brand-solid": "src/styles/brand.css",
+    "--op-brand-solid-pressed": "src/styles/brand.css",
+    "--op-brand-fg-contrast": "src/styles/brand.css",
+    "--op-brand-weak": "src/styles/brand.css",
+    "--op-brand-weak-pressed": "src/styles/brand.css",
+    "--op-brand-stroke-weak": "src/styles/brand.css"
+  }
+}

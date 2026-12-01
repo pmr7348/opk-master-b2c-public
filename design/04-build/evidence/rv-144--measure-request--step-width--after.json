@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-144",
+  "phase": "after",
+  "screen": "measure-request",
+  "state": "step-width",
+  "overlay": null,
+  "url": "/measure-request?state=step-width",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:ab40cbb5c041ba6f1a8e5de862302d3ada6871b859a508e4b3719c60e24b1f7e",
+  "measuredAt": "2026-11-11T06:00:35.185Z",
+  "screenshot": "design/04-build/evidence/rv-144--measure-request--step-width--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"question-head\"]",
+      "index": 0,
+      "tag": "header.qhead",
+      "text": "6단계 중 3단계 문이 들어갈 폭은 어느 정도예요? 대략이면 충분해요 정",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 70,
+        "width": 390,
+        "height": 221
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(31, 106, 46)",
+      "textFrom": "p.qhead__step",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 180.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 180.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.04,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

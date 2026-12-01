@@ -1,0 +1,200 @@
+{
+  "tool": "measure",
+  "tag": "rv-54",
+  "phase": "audit",
+  "screen": "chat",
+  "state": "default",
+  "overlay": null,
+  "url": "/chat?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bda52803c6645ed3bacd7ab7664d0373557f0f57ae1bb0cc3a63371df2288a18",
+  "measuredAt": "2026-11-05T17:48:20.065Z",
+  "screenshot": "design/04-build/evidence/rv-54--chat--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=chat-input]",
+      "index": 0,
+      "tag": "input.inputbar__input",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 68,
+        "y": 784,
+        "width": 207.7,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "input.inputbar__input",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.inputbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 74,
+            "y": 808
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 64,
+            "y": 808
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=send-message]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "보내기",
+      "disabled": true,
+      "rect": {
+        "x": 283.7,
+        "y": 788,
+        "width": 90.3,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.inputbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 289.7,
+            "y": 808
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 279.7,
+            "y": 808
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.36,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=call-masked]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "안심번호로 전화",
+      "disabled": false,
+      "rect": {
+        "x": 240.1,
+        "y": 8,
+        "width": 141.9,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "header.appbar.appbar--chat"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 246.1,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 236.1,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 185)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": "[data-testid=go-order-link]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "주문 상세",
+      "disabled": false,
+      "rect": {
+        "x": 270.4,
+        "y": 94.1,
+        "width": 83.6,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 276.4,
+            "y": 114.1
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 266.4,
+            "y": 114.1
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

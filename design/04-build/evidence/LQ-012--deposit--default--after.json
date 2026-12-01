@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "LQ-012",
+  "phase": "after",
+  "screen": "deposit",
+  "state": "default",
+  "overlay": null,
+  "url": "/deposit?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ccf37a19be1a12611ef7519e8e3fe877953ca6fe0df8647d8f3544a92ef2e325",
+  "measuredAt": "2026-11-24T07:17:53.366Z",
+  "screenshot": "design/04-build/evidence/LQ-012--deposit--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=deposit-total]",
+      "index": 0,
+      "tag": "span.walletbal__amount",
+      "text": "302,000원",
+      "disabled": false,
+      "rect": {
+        "x": 88,
+        "y": 109,
+        "width": 266,
+        "height": 30
+      },
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.walletbal__amount",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card.walletbal"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 94,
+            "y": 124
+          },
+          "rgb": "rgb(52, 54, 58)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 84,
+            "y": 124
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 12.11
+      }
+    }
+  ]
+}

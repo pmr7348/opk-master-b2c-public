@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-187",
+  "phase": "audit",
+  "screen": "door-detail",
+  "state": "default",
+  "overlay": null,
+  "url": "/door-detail?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:c0b22176ec60835344edebcbde83f9e569ecc9de46ae975ff8ae6ed482ee82e1",
+  "measuredAt": "2026-11-16T01:12:42.984Z",
+  "screenshot": "design/04-build/evidence/rv-187--door-detail--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=door-price] .dd-text",
+      "index": 0,
+      "tag": "p.dd-text",
+      "text": "질문에 답하면 집 구조에 맞는 가격대를 알려 드려요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1081,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.dd-text",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card.dd-card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1103
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1103
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=door-features] li",
+      "index": 0,
+      "tag": "li.dd-text",
+      "text": "이음 없이 한 장이라 닫으면 면이 반듯하게 이어져요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 2325,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "li.dd-text",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card.dd-card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 2347
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 2347
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

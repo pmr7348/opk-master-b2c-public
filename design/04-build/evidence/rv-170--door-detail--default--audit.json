@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-170",
+  "phase": "audit",
+  "screen": "door-detail",
+  "state": "default",
+  "overlay": null,
+  "url": "/door-detail?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:0bfd4afb8201598bcf34dfda5776fa85e5b40447ae34c873abae338b05273975",
+  "measuredAt": "2026-11-13T06:17:19.366Z",
+  "screenshot": "design/04-build/evidence/rv-170--door-detail--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"door-cases\"]",
+      "index": 0,
+      "tag": "section.card",
+      "text": "이 문 시공 사례 예시 원슬라이딩 강동구 · 현관-거실",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 1754,
+        "width": 358,
+        "height": 462
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.dd-title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 1985
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 1985
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=\"door-case-single\"]",
+      "index": 0,
+      "tag": "div.dd-case-single",
+      "text": "예시 원슬라이딩 강동구 · 현관-거실",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1817,
+        "width": 318,
+        "height": 375
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 2004.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 2004.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

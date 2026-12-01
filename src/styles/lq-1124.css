@@ -1,0 +1,562 @@
+/* 시각 QA 최신판 2026-11-24 수정 — LQ 번호별 (design-rules §30 · findings.md). 값은 SEED 토큰만. */
+
+/* LQ-001 토스트(Snackbar) 글꼴 — 포털이라 .page 밖이라 body 에 건다(어절 단위 줄바꿈은 html · body 에 이미 있음) */
+body {
+  font-family: var(--seed-font-family);
+}
+
+/* LQ-002 비활성 주 버튼 글자색 — SEED CSS(뒤에 불림)가 같은 우선순위로 덮던 것을 :root 로 이긴다 (§4) */
+:root .seed-action-button--variant_brandSolid:is(:disabled, [disabled], [data-disabled]),
+:root .seed-action-button--variant_criticalSolid:is(:disabled, [disabled], [data-disabled]),
+:root [data-testid="withdraw-refund"].seed-action-button--variant_neutralWeak:is(:disabled, [disabled], [data-disabled]) {
+  color: var(--seed-color-fg-neutral-subtle);
+  --seed-prefix-icon-color: var(--seed-color-fg-neutral-subtle);
+  --seed-suffix-icon-color: var(--seed-color-fg-neutral-subtle);
+  --seed-icon-color: var(--seed-color-fg-neutral-subtle);
+}
+:root [data-testid="withdraw-refund"].seed-action-button--variant_neutralWeak:is(:disabled, [disabled], [data-disabled]) {
+  border: 1px solid var(--seed-color-stroke-neutral-weak);
+}
+
+/* LQ-020 흰 소셜 버튼 테두리 — §19.3 지정값(입력칸과 같은 단계) */
+:root .slb:not([data-provider="kakao"]) {
+  border-color: var(--seed-color-stroke-neutral-weak);
+}
+
+/* LQ-044 문장 단위 렌더(시트 설명) — 문장마다 자기 줄, 줄 사이 x1 (§29.3). 문장이 칸 폭을 다 쓰게 pretty */
+.sent--block {
+  display: block;
+}
+.sent--block + .sent--block {
+  margin-top: var(--seed-dimension-x1);
+}
+:root .sheet-opk .seed-bottom-sheet__description .sent {
+  text-wrap: pretty;
+}
+/* LQ-044 Callout 설명에 balance 금지 — 로그인 오류 Callout 2곳 */
+:root .login__error,
+:root .login__error *,
+:root [data-testid="login-error"] [class*="seed-callout__description"],
+:root [data-testid="name-save-error"] [class*="seed-callout__description"] {
+  text-wrap: pretty;
+}
+
+/* LQ-043 시공 사례 시트 정보 행 — 설치 조건(.dd-kv__row)과 같은 라벨 t5 medium · 열 96 · 간격 x3 (§29.2 · §29.8) */
+.casedetail__fact {
+  gap: var(--seed-dimension-x3);
+}
+.casedetail__fact dt {
+  width: calc(var(--seed-dimension-x16) * 1.5);
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+}
+
+/* LQ-051 시트 제목 오른쪽 — 닫기 버튼(x10)을 키운 만큼 비운다(SEED 56 → x16 = 버튼 x10 + 오른쪽 x4 + 간격 x2) */
+:root .sheet-header .seed-bottom-sheet__title[data-show-close-button] {
+  padding-right: var(--seed-dimension-x16);
+}
+
+/* LQ-054 시트 · 확인창 안 배지 글자 — 시트 공통 text-wrap: wrap 이 SEED nowrap 을 덮던 것을 되돌림 */
+:root .sheet-opk .seed-badge__label,
+:root .dialog-opk .seed-badge__label {
+  text-wrap: nowrap;
+  white-space: nowrap;
+}
+
+/* LQ-016 연회색 바탕 위 섹션 제목 뼈대 — 흰 막대(카드 뼈대 면과 같은 단계, 바탕과 같은 색이던 것) */
+:root .section-title--skel .seed-skeleton {
+  background: var(--seed-color-bg-layer-default);
+}
+
+/* LQ-056 첫 카드 안 한 줄 안내 — t4 보조색 · 제목 아래 (제목 ↔ 안내 x3, 안내 ↔ 첫 내용은 제목 간격 단계 그대로) */
+.card__note {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: pretty;
+}
+.card__note--x3 {
+  margin-bottom: var(--seed-dimension-x3);
+}
+.card__note--x4 {
+  margin-bottom: var(--seed-dimension-x4);
+}
+.card__note--x5 {
+  margin-bottom: var(--seed-dimension-x5);
+}
+
+/* LQ-030 후기 카드 [공개 그만하기] — 글자가 카드 시작선에 맞게(안쪽 여백만큼 왼쪽으로 · 누르는 영역은 그대로) */
+:root .myreview__foot .myreview__unpublish {
+  margin-inline-start: calc(var(--seed-dimension-x3_5) * -1);
+}
+
+/* LQ-031 문제 접수 · 일정 변경 배너 — seed-map 지정 모서리(r3 · r4) */
+:root [data-testid="dispute-banner"] {
+  border-radius: var(--seed-radius-r3);
+}
+:root [data-testid="change-request-banner"] {
+  border-radius: var(--seed-radius-r4);
+}
+/* LQ-032 배너 안 버튼 — 설명 줄과 x2 (SEED 기본 margin 을 우선순위로 이김) */
+:root .dispute-banner__btn {
+  margin-top: var(--seed-dimension-x2);
+}
+
+/* LQ-034 A/S 단계 문장 ↔ 막대 x3_5 */
+.card__text[data-testid="as-stage-sentence"] {
+  margin-bottom: var(--seed-dimension-x3_5);
+}
+
+/* LQ-057 A/S 일정 — 일시 묶음 ↔ 기사님 묶음 x3 (묶음 안 x1 은 그대로) */
+.as-visit__datetime + .as-visit__master {
+  margin-top: var(--seed-dimension-x2);
+}
+
+/* LQ-036 취소 · 환불 확인창 회색 금액 상자 — 위아래 모두 x4(상자) + x3(안쪽) = 16 */
+.dialog-amount .refundinfo__amount .ar__row {
+  padding-block-start: 0;
+}
+.dialog-amount .refundinfo__none {
+  padding-block: var(--seed-dimension-x3);
+}
+/* LQ-052 확인창 금액 줄 — 금액이 가장 먼저(bold) · 라벨은 regular (§20.7b 756행) */
+.refundinfo__amount .ar__value {
+  font-weight: var(--seed-font-weight-bold);
+}
+.refundinfo__amount .ar__label {
+  font-weight: var(--seed-font-weight-regular);
+}
+
+/* LQ-037 카드 안 AmountRows — 카드 첫/끝 줄은 줄 패딩 0(카드 안쪽 여백 x6 하나만 남김) */
+.card > .ar:first-child .ar__row:first-child {
+  padding-block-start: 0;
+}
+.card > .ar:last-child .ar__row:last-child {
+  padding-block-end: 0;
+}
+
+/* LQ-038 결제 내역 — 금액 + 상태 한 쌍과 다음 쌍 사이 묶음 간격 x4 (쌍 안 간격 x3_5 그대로) */
+[data-testid="payment-list"] .ar__row:nth-child(3) {
+  margin-top: var(--seed-dimension-x4);
+}
+
+/* LQ-055 설치 일정 변경 시트 — 「원하는 날짜 직접 고르기」는 달력 묶음의 머리 (타일 → 라벨 x6, 라벨 → 달력 x2_5) */
+.install-change-own {
+  margin-top: var(--seed-dimension-x2);
+}
+
+/* LQ-014 보증금 시트 금액 · 날짜 두 행 — 왼쪽 라벨(보조색) · 오른쪽 값(굵게 · 오른쪽 끝). 행 위아래 x3_5 (AmountRows 와 같은 단계) */
+.dialog-amount--lines:has(.depamt) {
+  gap: 0;
+  padding-block: var(--seed-dimension-x1);
+}
+.depamt {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--seed-dimension-x3);
+  padding-block: var(--seed-dimension-x3_5);
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+}
+.depamt__label {
+  min-width: 0;
+  color: var(--seed-color-fg-neutral-muted);
+}
+.depamt__value {
+  flex: none;
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* LQ-039 문제 접수 시트 사유 라디오 — 행 높이 x10 · 행 사이 x1 (§2 「선택 행 x14」 예외 · 본문이 360 에서 넘치지 않게) */
+.touch-row.touch-row--tight.seed-radio__root.seed-radio__root--size_large {
+  min-height: var(--seed-dimension-x10);
+  --radiomark-margin-top: calc((var(--seed-dimension-x10) - var(--seed-dimension-x6)) / 2);
+}
+.touch-row.touch-row--tight.seed-radio__root--size_large .seed-radio__label {
+  margin-top: calc(var(--seed-dimension-x10) / 2 - var(--seed-line-height-t5) / 2);
+}
+
+/* LQ-026 결제 수단 카드 지갑 줄 — SEED 라디오(고른 모양) · 누르는 곳이 아니므로 입력은 막고, 글자는 이웃 줄과 같은 t5 중간 굵기 */
+.paymethod__group {
+  flex: 1;
+  min-width: 0;
+  pointer-events: none;
+}
+.paymethod__item {
+  align-items: center;
+}
+.paymethod__item .seed-radio__label {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+}
+
+/* LQ-025 as-request 입력칸 라벨이 카드 제목 역할 — 다른 카드 제목과 같은 t7 굵게 · 제목 아래 x3 합계(Field 기본 gap x2 + 라벨 x1, 이중 간격 방지 · 예전판 VQ-062 교훈) */
+[data-testid="detail-card"] .seed-field-label__root {
+  display: block;
+  margin-bottom: var(--seed-dimension-x1);
+  font-size: var(--seed-font-size-t7);
+  line-height: var(--seed-line-height-t7);
+  font-weight: var(--seed-font-weight-bold);
+}
+
+/* LQ-029 버튼 밖 단독 ProgressCircle 4곳 — range 그린 · track 옅은 그린 (tone="brand" 는 주황 면 + SEED 당근 track 이라 쓰지 않는다 · §20.21.3 「진행은 그린」). 버튼 안(tone inherit)은 그대로 */
+:root .spin-positive {
+  --range-color: var(--seed-color-fg-positive);
+  --track-color: var(--seed-color-bg-positive-weak);
+}
+
+/* LQ-027 단계 카드 머리 — 배지는 제목 아래 줄 */
+.card__head.card__head--stack {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--seed-dimension-x2);
+}
+
+/* LQ-058 채팅 번호 경고 띠 — [내용 고치기] 는 SEED Callout 링크. 보이는 글자는 그대로 t4 한 줄 · 누르는 영역은 세로 x10 (위아래 안쪽 여백 + 같은 크기 음수 바깥 여백으로 배치는 그대로) */
+.callout__edit.seed-callout__link {
+  display: block;
+  width: fit-content;
+  padding-block: calc((var(--seed-dimension-x10) - var(--seed-line-height-t4)) / 2);
+  margin: calc(var(--seed-dimension-x1) - (var(--seed-dimension-x10) - var(--seed-line-height-t4)) / 2) 0 calc((var(--seed-dimension-x10) - var(--seed-line-height-t4)) / -2);
+}
+
+/* LQ-002 고객센터 시트 시간 밖 전화 줄(.support-call) — 같은 비활성 글자 우선순위 */
+:root .support-call:is(:disabled, [disabled], [data-disabled]) {
+  color: var(--seed-color-fg-neutral-subtle);
+}
+
+/* LQ-005 profile-edit 칸 아래 안내(Field.Description) — 판단에 쓰는 글이라 보조색(6.62:1) · 이 화면만 */
+:root [data-testid="profile-form"] .seed-field__description {
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* LQ-023 주소 칸 — seed-map address-input(TextField outline large)과 같은 모양: 흰 면 · 1px stroke-neutral-weak · r3 · 높이 x14 · 값 있을 때 화살표만 */
+.addressfield {
+  padding-block: var(--seed-dimension-x2);
+  border: 1px solid var(--seed-color-stroke-neutral-weak);
+  background: var(--seed-color-bg-layer-default);
+}
+.addressfield__placeholder {
+  color: var(--seed-color-fg-placeholder);
+}
+.addressfield .menurow__chev {
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* LQ-007 환불 계좌 — 계좌번호 · 예금주 TextField 도 은행 칸과 같은 높이 x14 (SEED large 기본 x13) */
+:root .form--refund .seed-text-input__root {
+  min-height: var(--seed-dimension-x14);
+}
+/* LQ-008 빈 은행 칸 — 다른 칸의 안내 글(placeholder)과 같은 색 */
+:root .selectfield[data-empty] {
+  color: var(--seed-color-fg-placeholder);
+}
+/* LQ-009 잠긴 은행 칸 — 다른 두 칸(읽기 전용)처럼 테두리 투명 */
+:root .selectfield--outline:disabled {
+  border-color: transparent;
+}
+
+/* LQ-010 충전 시트 — 칩 → 라벨 x6 · 라벨 → 입력칸 x2 (라벨 자체 아래 여백 x2 만 남김 · 이중 간격 방지) */
+.sheet-field.sheet-field--charge {
+  gap: 0;
+  margin-top: var(--seed-dimension-x2);
+}
+
+/* LQ-060 환불 신청 안내 카드 제목 — <p> 기본 margin 제거 → 위아래 x6 */
+.notice-card__head {
+  margin: 0;
+}
+
+/* LQ-061 지갑 잔액 카드 — 충전금 · 환불금 금액 오른쪽 끝이 세로로 맞게 3칸 grid(이름 · 금액 · 버튼 자리 96) */
+.walletbal__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto calc(var(--seed-dimension-x16) * 1.5);
+  column-gap: var(--seed-dimension-x3);
+}
+.walletbal__row > :nth-child(2) {
+  grid-column: 2;
+  text-align: right;
+}
+.walletbal__row > :nth-child(3) {
+  grid-column: 3;
+  justify-self: end;
+}
+
+/* LQ-012 deposit 합계 카드 — 지갑 잔액 카드 아래에 이어지는 안내 · 버튼 (구분선 없이 위 x3) */
+.walletbal__below {
+  display: flex;
+  flex-direction: column;
+  margin-top: var(--seed-dimension-x3);
+}
+
+/* LQ-046 door-fit-hard — 바탕 위 묶음 제목은 카드 글자와 같은 x5 안쪽 (§29.6 · 이 줄만 수정자) */
+.optlabel.optlabel--bare {
+  padding-inline: var(--seed-dimension-x5);
+}
+/* LQ-047 step-address 「주거 형태」 라벨 — 같은 카드 「상세 주소」 라벨과 같은 본문색 */
+.optlabel.optlabel--ink {
+  color: var(--seed-color-fg-neutral);
+}
+/* LQ-049 도어 종류 질문 타일 — 360 근처에서 이름이 두 줄이 되는 칸이 있어도 모든 칸 이름 자리를 두 줄로 고정(§20.11 8칸 같은 높이 · 같은 위치) */
+@media (max-width: 375px) {
+  .tile-grid--door .stile--choice .stile__titlerow {
+    min-height: calc(var(--seed-line-height-t5) * 2);
+  }
+}
+
+/* LQ-062 결제 카드 라벨 — §29.2 「라벨 = t5 중간 굵기 보조색」: 결제 수단(.pmrow__label) · 희망 일시 · 예상 가격대(.pay-summary dt) */
+.pmrow__label,
+.pay-summary dt {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* ───────── LQ-015 로딩 뼈대 — 실제 배치 그대로 (design-rules §20.3 ui-13) ───────── */
+/* 글 한 줄 막대 — 부모가 flex 중앙정렬이어도 폭 0 이 되지 않게 기본 폭 100%, 폭 수정자(skel-w1~6 · last)가 있으면 그 폭 */
+.seed-skeleton.skel-bar {
+  display: block;
+}
+.seed-skeleton.skel-bar:not([class*="skel-w"]):not(.skel-last) {
+  width: 100%;
+}
+.seed-skeleton.skel-full {
+  display: block;
+  width: 100%;
+}
+.seed-skeleton.skel-last {
+  display: block;
+  width: 70%;
+}
+/* 연회색 바탕 위 뼈대 — 바탕과 같은 색이던 것을 흰 면으로 (카드 위 뼈대는 SEED 기본 회색 그대로) */
+:root .skel-on-gray .seed-skeleton,
+:root .skel-tabs .seed-skeleton,
+:root .seed-skeleton.skel-on-gray {
+  background: var(--seed-color-bg-layer-default);
+}
+/* 글 줄 묶음 — 실제 .metaline 줄 사이와 같은 x1 */
+.skel-lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+  min-width: 0;
+}
+.skel-row {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x3);
+}
+.skel-row > .skel-grow {
+  flex: 1;
+  min-width: 0;
+}
+.skel-split {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--seed-dimension-x4);
+}
+.skel-gap-x5 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x5);
+}
+.skel-gap-x3 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x3);
+}
+/* 줄 높이를 직접 정해야 하는 큰 면 — SEED 크기 토큰은 x16(64)까지라 그 배수로 */
+.seed-skeleton.skel-h-x20 {
+  height: calc(var(--seed-dimension-x16) * 1.25);
+}
+.seed-skeleton.skel-h-x24 {
+  height: calc(var(--seed-dimension-x16) * 1.5);
+}
+.seed-skeleton.skel-h-x32 {
+  height: calc(var(--seed-dimension-x16) * 2);
+}
+.seed-skeleton.skel-h-x40 {
+  height: calc(var(--seed-dimension-x16) * 2.5);
+}
+.seed-skeleton.skel-ratio-43 {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+}
+.seed-skeleton.skel-ratio-32 {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+}
+.seed-skeleton.skel-square {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+}
+.seed-skeleton.skel-grow {
+  flex: 1;
+  min-width: 0;
+}
+.section-title--skel {
+  display: flex;
+  height: auto;
+}
+.seed-skeleton.facts-skel-check {
+  flex: none;
+  margin-top: calc((var(--seed-line-height-t5) - var(--seed-dimension-x5)) / 2);
+}
+/* my-orders.loading 탭 줄 자리 — 실제 탭(높이 x13 + 아래 선)과 같은 칸 */
+.skel-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  box-sizing: border-box;
+  min-height: calc(var(--seed-dimension-x13) + var(--seed-dimension-x0_5));
+  padding-inline: var(--seed-dimension-x4);
+  gap: var(--seed-dimension-x4);
+}
+.skel-row--touch {
+  min-height: var(--seed-dimension-x14);
+}
+.card > .skel-gap-x3 > .card__title {
+  margin: 0;
+}
+/* my.loading 메뉴 줄 — 실제 MenuRow(높이 x14 · 아이콘 칸 x10 + x3)와 같은 칸 */
+.skel-menurow {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x3);
+  min-height: var(--seed-dimension-x14);
+}
+/* 라벨 + 입력칸 한 묶음 뼈대 — 실제 Field(라벨 ↔ 칸 x2)와 같은 간격 */
+.skel-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+}
+.skel-setrow {
+  min-height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x1));
+}
+.skel-split > .skel-grow {
+  flex: 1;
+  min-width: 0;
+}
+/* 단계 카드 뼈대 — 실제 StageProgress(막대 4칸 + 이름 칸 두 줄 자리) */
+.skel-stagebars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--seed-dimension-x1_5);
+}
+.skel-stagenames {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--seed-dimension-x1_5);
+  align-items: start;
+  min-height: calc(var(--seed-line-height-t4) * 2);
+}
+.skel-stagenames > .seed-skeleton {
+  justify-self: center;
+  width: 70%;
+}
+.seed-skeleton.skel-h-x16 {
+  height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x0_5));
+}
+/* chat.loading — 연회색 바탕 위 말풍선 뼈대는 흰 면(바탕과 같은 색이라 안 보이던 것) · 입력 바(흰 면) 안 뼈대는 SEED 기본 회색 */
+:root .chat-skel .seed-skeleton,
+:root .appbar--chat .seed-skeleton {
+  background: var(--seed-color-bg-layer-default);
+}
+.appbar__title > .seed-skeleton,
+.appbar__right > .seed-skeleton {
+  display: block;
+}
+/* order-detail.loading — 진행 카드 막대 5칸 · 이름 칸 두 줄 자리 / 일정 2×2 칸 / 금액 줄 */
+.skel-stepbars {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--seed-dimension-x1_5);
+}
+.skel-stepnames {
+  align-items: start;
+  min-height: calc(var(--seed-line-height-t4) * 2);
+}
+.skel-stepnames > .seed-skeleton {
+  justify-self: center;
+  width: 70%;
+}
+.skel-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--seed-dimension-x3);
+}
+.skel-amountrow {
+  padding-block: var(--seed-dimension-x3_5);
+}
+/* wallet.loading — 충전금 · 환불금 줄 / 칩 5개 / 내역 줄 */
+.skel-setrow--s {
+  min-height: var(--seed-dimension-x12);
+  padding-top: var(--seed-dimension-x2);
+}
+.skel-chips {
+  display: flex;
+  gap: var(--seed-dimension-x1_5);
+}
+.skel-histrow {
+  padding-block: var(--seed-dimension-x2);
+}
+/* deposit.loading — 안내 아래 글자 버튼 자리 / 행(두 줄 + 금액 · 배지) */
+.skel-link {
+  margin-top: var(--seed-dimension-x3);
+}
+.skel-deprow {
+  min-height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x2));
+}
+.skel-deprow__right {
+  align-items: flex-end;
+}
+/* measure-request.loading — 예상 가격 큰 줄 · 요약 행 */
+.skel-kvrow {
+  align-items: baseline;
+}
+.seed-skeleton.skel-price {
+  align-self: center;
+}
+.skel-tiles.skel-tiles--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+/* door-detail.loading — 그림 면(연회색) 위 아이콘 뼈대는 흰 면 · 칩 높이 */
+:root .dd-head__media--skel .seed-skeleton {
+  background: var(--seed-color-bg-layer-default);
+}
+.seed-skeleton.skel-chip {
+  height: var(--seed-dimension-x8);
+}
+.dd-bare > .dd-title--bare.seed-skeleton {
+  width: calc(var(--seed-dimension-x16) * 2);
+  margin-inline: var(--seed-dimension-x5);
+}
+.dd-bare .dd-cases .casecell-skel-wrap {
+  padding: var(--seed-dimension-x5);
+}
+.dd-options > .seed-skeleton {
+  width: 100%;
+}
+
+/* home.loading 카드 안 간격 — 실제 홈 카드와 같은 x5(묶음 사이) · 머리 ↔ 첫 내용 x3 (§29.6, round51 의 testid 규칙을 뼈대 카드에도) */
+[data-testid="order-skeleton"],
+[data-testid="price-skeleton"],
+[data-testid="trust-skeleton"] {
+  gap: var(--seed-dimension-x5);
+}

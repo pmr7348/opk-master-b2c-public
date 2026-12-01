@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "R2-10",
+  "phase": "after",
+  "screen": "measure-payment",
+  "state": "wallet-insufficient",
+  "overlay": null,
+  "url": "/measure-payment?state=wallet-insufficient",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:4a6bc62bf9243e8160290a26ab9ccacb8702707bf47b50e2909054051bd7e590",
+  "measuredAt": "2026-11-24T08:30:34.928Z",
+  "screenshot": "design/04-build/evidence/R2-10--measure-payment--wallet-insufficient--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=pay-method-card]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "결제 수단 지갑 변경 지갑 잔액 12,000원 부족 −18,000원",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 163,
+        "width": 358,
+        "height": 229
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.card__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 277.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 277.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=shortfall-row]",
+      "index": 0,
+      "tag": "div.ar__row.ar__row--shortfall",
+      "text": "부족 −18,000원",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 332,
+        "width": 318,
+        "height": 36
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(190, 18, 60)",
+      "textFrom": "span.ar__label",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 350
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 350
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.29,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

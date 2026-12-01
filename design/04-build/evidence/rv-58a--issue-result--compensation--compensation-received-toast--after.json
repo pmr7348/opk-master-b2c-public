@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-58a",
+  "phase": "after",
+  "screen": "issue-result",
+  "state": "compensation",
+  "overlay": "compensation-received-toast",
+  "url": "/issue-result?state=compensation",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:12.914Z",
+  "screenshot": "design/04-build/evidence/rv-58a--issue-result--compensation--compensation-received-toast--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=state-title]",
+      "index": 0,
+      "tag": "h1.h1",
+      "text": "보상을 받았어요",
+      "disabled": false,
+      "rect": {
+        "x": 113.3,
+        "y": 144,
+        "width": 163.3,
+        "height": 35
+      },
+      "fontSize": "26px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.h1",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 119.3,
+            "y": 161.5
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 109.3,
+            "y": 161.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 15.49
+      }
+    },
+    {
+      "selector": "[data-testid=stage-card]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "지금은 결과 단계예요 접수 확인 중 결과 완료",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 430,
+        "width": 358,
+        "height": 122.6
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.card__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 491.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 491.3
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

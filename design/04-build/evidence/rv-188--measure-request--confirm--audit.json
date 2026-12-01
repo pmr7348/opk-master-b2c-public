@@ -1,0 +1,560 @@
+{
+  "tool": "measure",
+  "tag": "rv-188",
+  "phase": "audit",
+  "screen": "measure-request",
+  "state": "confirm",
+  "overlay": null,
+  "url": "/measure-request?state=confirm",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:e25391ef7aeeb7654786c42a2f4c0bf7e613902b7e1fded8a890429a4ccc4122",
+  "measuredAt": "2026-11-16T00:24:21.832Z",
+  "screenshot": "design/04-build/evidence/rv-188--measure-request--confirm--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=submit-notice]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_neutral",
+      "text": "제출하면 실측비 결제로 이어져요 다음 화면에서 로그인하고 실측비 30,0",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 551,
+        "width": 318,
+        "height": 87
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_neutral",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 594.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 594.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=submit-notice] *",
+      "index": 0,
+      "tag": "div.seed-callout__content.seed-callout__content--tone_neutral",
+      "text": "제출하면 실측비 결제로 이어져요 다음 화면에서 로그인하고 실측비 30,0",
+      "disabled": false,
+      "rect": {
+        "x": 50,
+        "y": 565,
+        "width": 290,
+        "height": 59
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_neutral",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_neutral"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 56,
+            "y": 594.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 46,
+            "y": 594.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=submit-notice] *",
+      "index": 1,
+      "tag": "span.seed-callout__title.seed-callout__title--tone_neutral",
+      "text": "제출하면 실측비 결제로 이어져요",
+      "disabled": false,
+      "rect": {
+        "x": 50,
+        "y": 565,
+        "width": 290,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_neutral",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_neutral"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 56,
+            "y": 574.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 46,
+            "y": 574.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=submit-notice] *",
+      "index": 2,
+      "tag": "span.seed-callout__description.seed-callout__description--tone_neutral",
+      "text": "다음 화면에서 로그인하고 실측비 30,000원을 결제해요",
+      "disabled": false,
+      "rect": {
+        "x": 50,
+        "y": 586,
+        "width": 179.9,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__description.seed-callout__description--tone_neutral",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_neutral"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 56,
+            "y": 604
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 46,
+            "y": 604
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "dl > div, .sumrow, [class*=row]",
+      "index": 0,
+      "tag": "div.kv__row",
+      "text": "도어 종류 2연동 슬라이딩(미서기)",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 163,
+        "width": 318,
+        "height": 34
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 180
+          },
+          "rgb": "rgb(228, 179, 127)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 180
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.9
+      }
+    },
+    {
+      "selector": "dl > div, .sumrow, [class*=row]",
+      "index": 1,
+      "tag": "div.kv__row",
+      "text": "설치할 곳 거실-주방",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 197,
+        "width": 318,
+        "height": 34
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 214
+          },
+          "rgb": "rgb(196, 199, 200)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 214
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.7
+      }
+    },
+    {
+      "selector": "dl > div, .sumrow, [class*=row]",
+      "index": 2,
+      "tag": "div.kv__row",
+      "text": "대략 폭 1.2~2m",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 231,
+        "width": 318,
+        "height": 34
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 248
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 248
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "dl > div, .sumrow, [class*=row]",
+      "index": 3,
+      "tag": "div.kv__row",
+      "text": "기존 문 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 265,
+        "width": 318,
+        "height": 34
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 282
+          },
+          "rgb": "rgb(244, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 282
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.02
+      }
+    },
+    {
+      "selector": "dl > div, .sumrow, [class*=row]",
+      "index": 4,
+      "tag": "div.kv__row.kv__row--wide",
+      "text": "주소 서울 성동구 성수이로 118 성수 하이츠 101동 1204호",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 299,
+        "width": 318,
+        "height": 82
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 340
+          },
+          "rgb": "rgb(197, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 340
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "dl > div, .sumrow, [class*=row]",
+      "index": 5,
+      "tag": "div.kv__row.kv__row--wide",
+      "text": "희망 일시 11월 13일⁠(금)⁠ 오전, 11월 14일⁠(토)⁠ 오후",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 381,
+        "width": 318,
+        "height": 60
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 411
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 411
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "dl > div, .sumrow, [class*=row]",
+      "index": 6,
+      "tag": "div.kv__row",
+      "text": "현장 사진 없음",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 441,
+        "width": 318,
+        "height": 34
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 458
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 458
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "dl > div, .sumrow, [class*=row]",
+      "index": 7,
+      "tag": "div.kv__row.kv__row--wide",
+      "text": "요청사항 문틀 아래 레일을 걷어내야 해요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 475,
+        "width": 318,
+        "height": 60
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 505
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 505
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+/* design-rules §23 — 작은 화면(높이 640 이하) 규칙 · 23.1 만 높이와 무관 */
+
+/* 23.1 메뉴 줄 라벨은 줄바꿈 금지 · 값 칸이 줄어든다 · 값은 두 덩어리(금액 / 상태) */
+.menurow__title {
+  flex: 1 0 auto;
+  min-width: 0;
+  white-space: nowrap;
+  word-break: keep-all;
+}
+.menurow:has(.menurow__value) .menurow__title {
+  flex: 0 0 auto;
+}
+.menurow__value {
+  flex: 1 1 0;
+  min-width: 0;
+  white-space: normal;
+  text-align: right;
+  word-break: keep-all;
+}
+.menurow__chunk {
+  display: inline-block;
+  white-space: nowrap;
+}
+.menurow__title + .menurow__value {
+  margin-inline-start: var(--seed-dimension-x3);
+}
+
+/* 23.5 비활성 결제 버튼 힌트 — 누를 수 있는 한 줄 */
+.pb .pb__hint--press.seed-action-button {
+  align-self: center;
+  min-height: var(--seed-dimension-x10);
+  height: auto;
+  max-width: 100%;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* 23.6 결제 수단 카드 맨 아래 비활성 결제 버튼 (높이 640 이하) */
+.paymethod__pay {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+  margin-top: var(--seed-dimension-x3);
+  padding-top: var(--seed-dimension-x3);
+  border-top: 1px solid var(--seed-color-stroke-neutral-weak);
+}
+.paymethod__pay-hint {
+  margin: 0;
+  text-align: center;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: balance;
+}
+
+/* 23.8 sticky 안 한 줄 요약 — 높이 641 이상에서는 렌더하지 않는다 */
+.complete-effect-short {
+  margin: 0;
+  text-align: center;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral);
+  word-break: keep-all;
+}
+.bottom-action-area > .stacked-actions {
+  margin-top: 0;
+}
+
+@media (max-height: 700px) {
+  /* 23.2 login-start 히어로 — error 와 같은 작은 그래픽 */
+  .login__gfx {
+    width: calc(var(--seed-dimension-x16) * 2);
+    height: calc(var(--seed-dimension-x16) * 2);
+  }
+  .login__hero {
+    width: calc(var(--seed-dimension-x16) * 1.75);
+    height: calc(var(--seed-dimension-x16) * 1.75);
+  }
+}
+
+@media (max-height: 640px) {
+  /* 26.1 step-width 그림 높이 최대 96(폭 144 = 3:2) · 카드 안쪽 위아래 x4 */
+  .cards--figure > .card {
+    padding-top: var(--seed-dimension-x4);
+  }
+  .wg__img {
+    width: 100%;
+    max-width: calc(var(--seed-dimension-x16) * 2.25);
+    margin-inline: auto;
+  }
+  /* 26.3 그림 칸 80 */
+  .tile-grid--install .stile--wide {
+    min-height: calc(var(--seed-dimension-x16) * 1.25 * 7 / 9 + var(--seed-dimension-x4));
+  }
+  .tile-grid--install .stile--wide .stile__figure {
+    width: calc(var(--seed-dimension-x16) * 1.25);
+  }
+  :root .tile-grid--install .stile--wide .stile__icon {
+    width: calc(var(--seed-dimension-x16) * 1.25);
+  }
+
+  /* 23.4 schedule 달력 압축 */
+  .qhead--schedule {
+    padding-top: var(--seed-dimension-x4);
+    padding-bottom: var(--seed-dimension-x4);
+  }
+  .cards--schedule > .card {
+    padding-block: var(--seed-dimension-x4);
+  }
+  /* 달력 한 행 40 — 날짜 칸 · 안쪽 · 선택 원(36)을 같이 줄인다. 글자 크기 · 칸 폭은 그대로 */
+  :root .cards--schedule .seed-date-picker__dateCell,
+  :root .cards--schedule .seed-date-picker__dateButton,
+  :root .cards--schedule .seed-date-picker__dateContent {
+    min-height: var(--seed-dimension-x10);
+  }
+  :root .cards--schedule .seed-date-picker__dateContent {
+    gap: 0;
+    padding-top: 0;
+  }
+  :root .cards--schedule .seed-date-picker__dateContent > [data-date-picker-day] {
+    min-height: var(--seed-dimension-x9);
+  }
+  :root .cards--schedule .seed-date-picker__dateButton::before,
+  :root .cards--schedule .seed-date-picker__dateButton::after {
+    top: var(--seed-dimension-x0_5);
+    width: var(--seed-dimension-x9);
+    height: var(--seed-dimension-x9);
+  }
+  :root .cards--schedule .seed-date-picker__dateButton[data-today] .seed-date-picker__dateContent::after {
+    top: calc(var(--seed-dimension-x1) * 7.5);
+  }
+
+  /* 23.7 order-detail.done 카드 안쪽 */
+  [data-testid="review-prompt-card"] {
+    padding-block: var(--seed-dimension-x5);
+  }
+
+  /* 23.8 사진 가로 스크롤 한 줄 */
+  :root .pc {
+    flex-direction: row;
+    gap: var(--seed-dimension-x2);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+  :root .pc::-webkit-scrollbar {
+    display: none;
+  }
+  :root .pc__row {
+    display: contents;
+  }
+  :root .pc__col {
+    flex: 0 0 44%;
+    scroll-snap-align: start;
+  }
+}

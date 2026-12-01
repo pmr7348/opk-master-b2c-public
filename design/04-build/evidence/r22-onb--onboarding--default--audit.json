@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "r22-onb",
+  "phase": "audit",
+  "screen": "onboarding",
+  "state": "default",
+  "overlay": null,
+  "url": "/onboarding?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:38f05ef259e2b057f95b07e297ef5f23c27f4982b2fd42059f6cdc17b2e00e33",
+  "measuredAt": "2026-11-10T05:38:47.065Z",
+  "screenshot": "design/04-build/evidence/r22-onb--onboarding--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=onboarding-group]",
+      "index": 0,
+      "tag": "section.onb__group",
+      "text": "로그인 없이 예상 가격 확인 몇 가지만 고르면 예상 가격대를 바로 알려 ",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 189,
+        "width": 342,
+        "height": 434
+      },
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.onb__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 406
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 406
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=onboarding-graphic]",
+      "index": 0,
+      "tag": "img.gfx",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 75,
+        "y": 189,
+        "width": 240,
+        "height": 240
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.gfx",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 81,
+            "y": 309
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 71,
+            "y": 309
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=onboarding-title]",
+      "index": 0,
+      "tag": "h1.onb__title",
+      "text": "로그인 없이 예상 가격 확인",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 453,
+        "width": 342,
+        "height": 38
+      },
+      "fontSize": "28px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.onb__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 472
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 472
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=onboarding-sub]",
+      "index": 0,
+      "tag": "p.onb__sub",
+      "text": "몇 가지만 고르면 예상 가격대를 바로 알려 드려요",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 507,
+        "width": 342,
+        "height": 54
+      },
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.onb__sub",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 534
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 534
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".onb__bar",
+      "index": 0,
+      "tag": "header.onb__bar",
+      "text": "건너뛰기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.onb"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 24
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 24
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

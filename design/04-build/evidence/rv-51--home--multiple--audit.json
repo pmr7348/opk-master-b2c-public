@@ -1,0 +1,200 @@
+{
+  "tool": "measure",
+  "tag": "rv-51",
+  "phase": "audit",
+  "screen": "home",
+  "state": "multiple",
+  "overlay": null,
+  "url": "/home?state=multiple",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:9a0a6b860fdec707179975f76224263047ad5d341ea1339b82db3925437137d5",
+  "measuredAt": "2026-11-05T22:08:22.624Z",
+  "screenshot": "design/04-build/evidence/rv-51--home--multiple--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=order-carousel]",
+      "index": 0,
+      "tag": "div.carousel",
+      "text": "견적이 도착했어요 11월 17일⁠(화)⁠까지 확인해 주세요 김도현 기사님",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 64,
+        "width": 390,
+        "height": 187.2
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.ordercard__status",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 157.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 157.6
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=order-card]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "견적이 도착했어요 11월 17일⁠(화)⁠까지 확인해 주세요 김도현 기사님",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "width": 326,
+        "height": 187.2
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.ordercard__status",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 157.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 157.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=order-card]",
+      "index": 1,
+      "tag": "section.seed-box.card",
+      "text": "결제를 기다리고 있어요 25분 안에 결제해 주세요 결제하기",
+      "disabled": false,
+      "rect": {
+        "x": 354,
+        "y": 64,
+        "width": 326,
+        "height": 187.2
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.ordercard__status",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 360,
+            "y": 157.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 350,
+            "y": 157.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=order-card]",
+      "index": 2,
+      "tag": "section.seed-box.card",
+      "text": "시공이 끝났어요 12월 8일⁠(화)⁠까지 확인해 주세요 박성호 기사님 완",
+      "disabled": false,
+      "rect": {
+        "x": 692,
+        "y": 64,
+        "width": 326,
+        "height": 187.2
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.ordercard__status",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 698,
+            "y": 157.6
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 688,
+            "y": 157.6
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

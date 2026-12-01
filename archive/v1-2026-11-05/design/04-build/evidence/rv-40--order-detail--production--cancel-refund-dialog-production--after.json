@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-40",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "production",
+  "overlay": "cancel-refund-dialog-production",
+  "url": "/order-detail?state=production",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:81438a21e6dfc2b0d5632709be12c930857adeb305a9e7b604808f11522d4898",
+  "measuredAt": "2026-11-05T13:49:26.114Z",
+  "screenshot": "design/04-build/evidence/rv-40--order-detail--production--cancel-refund-dialog-production--after.png",
+  "elements": [
+    {
+      "selector": ".dialog-note--warn",
+      "index": 0,
+      "tag": "p.dialog-note.dialog-note--warn",
+      "text": "취소하면 주문을 되돌릴 수 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 79,
+        "y": 1991.5,
+        "width": 232,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.dialog-note.dialog-note--warn",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 85,
+            "y": 2002.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 75,
+            "y": 2002.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

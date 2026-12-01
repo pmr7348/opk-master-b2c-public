@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "ui-04",
+  "phase": "after",
+  "screen": "home",
+  "state": "default",
+  "overlay": null,
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:99ee1ee57b9f86ba14a4d7c168bf7ba880854acddf1178fc3fbcc2add032f7d5",
+  "measuredAt": "2026-11-06T07:02:29.289Z",
+  "screenshot": "design/04-build/evidence/ui-04--home--default--after.png",
+  "elements": [
+    {
+      "selector": ".ordercard__due",
+      "index": 0,
+      "tag": "span.metaline.ordercard__due",
+      "text": "11월 17일⁠(화)⁠까지 견적을 확인해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 100,
+        "y": 117.2,
+        "width": 254,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.metaline.ordercard__due",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 106,
+            "y": 126.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 96,
+            "y": 126.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 10.29,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

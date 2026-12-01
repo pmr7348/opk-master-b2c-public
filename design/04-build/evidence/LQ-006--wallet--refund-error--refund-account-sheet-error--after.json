@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "LQ-006",
+  "phase": "after",
+  "screen": "wallet",
+  "state": "refund-error",
+  "overlay": "refund-account-sheet-error",
+  "url": "/wallet?state=refund-error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ccf37a19be1a12611ef7519e8e3fe877953ca6fe0df8647d8f3544a92ef2e325",
+  "measuredAt": "2026-11-24T07:17:40.989Z",
+  "screenshot": "design/04-build/evidence/LQ-006--wallet--refund-error--refund-account-sheet-error--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=retry-refund]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "다시 시도",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 760,
+        "width": 358,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(168, 65, 15)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(168, 65, 15)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 786
+          },
+          "rgb": "rgb(168, 65, 15)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 786
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.13,
+        "surfaceOnBackdrop": 6.13,
+        "pixelSurfaceOnBackdrop": 6.13
+      }
+    }
+  ]
+}

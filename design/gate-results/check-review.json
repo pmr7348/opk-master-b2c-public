@@ -1,0 +1,13 @@
+{
+  "script": "check-review",
+  "gate": "G5",
+  "verdict": "PASS",
+  "exitCode": 0,
+  "passed": 11,
+  "total": 11,
+  "failed": [],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-24T17:41:18+09:00"
+}

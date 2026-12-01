@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-152",
+  "phase": "before",
+  "screen": "profile-edit",
+  "state": "default",
+  "overlay": null,
+  "url": "/profile-edit?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:ba57cc2d9581b56dd9217d643a505b0c9d2729f056ae686002a98b8747b45b67",
+  "measuredAt": "2026-11-12T03:38:05.506Z",
+  "screenshot": "design/04-build/evidence/rv-152--profile-edit--default--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"phone-input\"]",
+      "index": 0,
+      "tag": "input#field:_r_2_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 367,
+        "width": 318,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "input#field:_r_2_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 393
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 393
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

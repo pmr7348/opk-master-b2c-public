@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "measure-payment",
+  "phase": "after",
+  "screen": "measure-payment",
+  "state": "default",
+  "overlay": null,
+  "url": "/measure-payment?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:f30f15e23bca3bceffe7a5a10a3eae16e7d84cd13a16597a71c1ed8e1e61b981",
+  "measuredAt": "2026-11-05T17:25:51.055Z",
+  "screenshot": "design/04-build/evidence/measure-payment--measure-payment--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=cancel-rule]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "취소 규칙 방문 전날까지 취소하면 전액 환불해요 방문 당일에 취소하면 환",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 613,
+        "width": 358,
+        "height": 139
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.card__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 682.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 682.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=pay-bar]",
+      "index": 0,
+      "tag": "div.pb",
+      "text": "30,000원 결제하고 기사님 찾기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 760,
+        "width": 390,
+        "height": 84
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 802
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 802
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "ui-tap",
+  "phase": "audit",
+  "screen": "completion-review",
+  "state": "default",
+  "overlay": null,
+  "url": "/completion-review?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:47:50.337Z",
+  "screenshot": "design/04-build/evidence/ui-tap--completion-review--default--audit.png",
+  "elements": [
+    {
+      "selector": "button:has-text('자세히 보기')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "자세히 보기",
+      "disabled": false,
+      "rect": {
+        "x": 151.4,
+        "y": 1058,
+        "width": 87.2,
+        "height": 40
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(31, 106, 26)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 157.4,
+            "y": 1078
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 147.4,
+            "y": 1078
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.7,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ":text('7일 남음')",
+      "index": 0,
+      "tag": "span.seed-badge__label.seed-badge__label--size_medium",
+      "text": "7일 남음",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 82,
+        "width": 37.4,
+        "height": 15
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgba(0, 0, 0, 0.816)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(251, 220, 101)",
+        "from": "span.seed-badge__root.seed-badge__root--size_medium"
+      },
+      "surface": "rgb(251, 220, 101)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 89.5
+          },
+          "rgb": "rgb(251, 220, 101)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 89.5
+          },
+          "rgb": "rgb(251, 220, 101)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 10.81,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

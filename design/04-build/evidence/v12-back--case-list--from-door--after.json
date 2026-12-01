@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "v12-back",
+  "phase": "after",
+  "screen": "case-list",
+  "state": "from-door",
+  "overlay": null,
+  "url": "/case-list?state=from-door",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7c37236b1b2718ed757574fb1025b209c36a1c112a15f3631abda1477833998a",
+  "measuredAt": "2026-11-13T07:37:31.834Z",
+  "screenshot": "design/04-build/evidence/v12-back--case-list--from-door--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"case-list-back\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "원슬라이딩 상세로",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 4,
+        "width": 166.5,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "header.appbar.cl-appbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"case-list-title\"]",
+      "index": 0,
+      "tag": "h1.cl-appbar__title",
+      "text": "시공 사례",
+      "disabled": false,
+      "rect": {
+        "x": 161.7,
+        "y": 16,
+        "width": 66.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.cl-appbar__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "header.appbar.cl-appbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 167.7,
+            "y": 28
+          },
+          "rgb": "rgb(215, 149, 71)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 157.7,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.3
+      }
+    }
+  ]
+}

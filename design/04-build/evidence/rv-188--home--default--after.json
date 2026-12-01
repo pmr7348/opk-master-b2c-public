@@ -1,0 +1,317 @@
+{
+  "tool": "measure",
+  "tag": "rv-188",
+  "phase": "after",
+  "screen": "home",
+  "state": "default",
+  "overlay": null,
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:c0b22176ec60835344edebcbde83f9e569ecc9de46ae975ff8ae6ed482ee82e1",
+  "measuredAt": "2026-11-16T01:10:51.710Z",
+  "screenshot": "design/04-build/evidence/rv-188--home--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=trust-card] .facts-list li",
+      "index": 0,
+      "tag": "li",
+      "text": "문제가 생기면 품질보증금으로 먼저 보상해요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1675,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1686
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1686
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "[data-testid=trust-card] .facts-list li",
+      "index": 1,
+      "tag": "li",
+      "text": "실측비는 시공 대금에서 빼 드려요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1709,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1720
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1720
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "[data-testid=trust-card] .facts-list li",
+      "index": 2,
+      "tag": "li",
+      "text": "시공 뒤 1년 동안 A/S를 무료로 받을 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1743,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1754
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1754
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "[data-testid=price-entry-card]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "우리 집 중문, 얼마일까요? 로그인 없이 예상 가격대를 바로 알려 드려요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 301,
+        "width": 358,
+        "height": 210
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.hd-row__title.hd-row__title--1",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 406
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 406
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=order-card]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "견적이 도착했어요 11월 18일⁠(수)⁠까지 견적을 확인해 주세요 김도현",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "width": 358,
+        "height": 225
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.hd-row__title.hd-row__title--1",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 176.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 176.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/rv-188--home--default--before.json",
+    "beforeCodeHash": "sha256:56608a97564da3eb13bf1969bfaed33ade8729c465d95b8ddff69ec4e4eeedeb",
+    "changes": [
+      {
+        "element": "[data-testid=trust-card] .facts-list li[0]",
+        "field": "rect.y",
+        "before": 1729.2,
+        "after": 1675
+      },
+      {
+        "element": "[data-testid=trust-card] .facts-list li[0]",
+        "field": "pixel.surface",
+        "before": "rgb(31, 106, 46)",
+        "after": "rgb(26, 28, 32)"
+      },
+      {
+        "element": "[data-testid=trust-card] .facts-list li[1]",
+        "field": "rect.y",
+        "before": 1765.2,
+        "after": 1709
+      },
+      {
+        "element": "[data-testid=trust-card] .facts-list li[1]",
+        "field": "pixel.surface",
+        "before": "rgb(31, 106, 46)",
+        "after": "rgb(26, 28, 32)"
+      },
+      {
+        "element": "[data-testid=trust-card] .facts-list li[2]",
+        "field": "rect.y",
+        "before": 1801.2,
+        "after": 1743
+      },
+      {
+        "element": "[data-testid=trust-card] .facts-list li[2]",
+        "field": "pixel.surface",
+        "before": "rgb(31, 106, 46)",
+        "after": "rgb(26, 28, 32)"
+      },
+      {
+        "element": "[data-testid=price-entry-card][0]",
+        "field": "rect.height",
+        "before": 242,
+        "after": 210
+      },
+      {
+        "element": "[data-testid=price-entry-card][0]",
+        "field": "rect.y",
+        "before": 263.2,
+        "after": 301
+      },
+      {
+        "element": "[data-testid=price-entry-card][0]",
+        "field": "fontSize",
+        "before": "20px",
+        "after": "22px"
+      },
+      {
+        "element": "[data-testid=order-card][0]",
+        "field": "rect.height",
+        "before": 187.2,
+        "after": 225
+      },
+      {
+        "element": "[data-testid=order-card][0]",
+        "field": "fontSize",
+        "before": "18px",
+        "after": "22px"
+      }
+    ]
+  }
+}

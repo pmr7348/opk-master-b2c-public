@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "ui-10",
+  "phase": "after",
+  "screen": "completion-review",
+  "state": "default",
+  "overlay": null,
+  "url": "/completion-review?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:99ee1ee57b9f86ba14a4d7c168bf7ba880854acddf1178fc3fbcc2add032f7d5",
+  "measuredAt": "2026-11-06T07:02:36.239Z",
+  "screenshot": "design/04-build/evidence/ui-10--completion-review--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=auto-confirm-remaining]",
+      "index": 0,
+      "tag": "span.seed-box.white-pill",
+      "text": "7일 남음",
+      "disabled": false,
+      "rect": {
+        "x": 30,
+        "y": 78,
+        "width": 67.6,
+        "height": 23
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-box.white-pill",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_warning"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36,
+            "y": 89.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 26,
+            "y": 89.5
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 10.29,
+        "surfaceOnBackdrop": 1.07,
+        "pixelSurfaceOnBackdrop": 1.07
+      }
+    }
+  ]
+}

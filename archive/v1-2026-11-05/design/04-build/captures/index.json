@@ -1,0 +1,452 @@
+{
+  "codeHash": "sha256:4266fa05785f6ba2c426dd80d5aae49a029683e17954838de58f3d14a9621337",
+  "capturedAt": "2026-11-05T14:26:44.521Z",
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "baseUrl": "http://localhost:5412",
+  "captures": [
+    {
+      "screen": "measure-request",
+      "state": "default",
+      "url": "/measure-request?state=default",
+      "file": "design/04-build/captures/measure-request--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "loading",
+      "url": "/measure-request?state=loading",
+      "file": "design/04-build/captures/measure-request--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "estimate",
+      "url": "/measure-request?state=estimate",
+      "file": "design/04-build/captures/measure-request--estimate.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "schedule",
+      "url": "/measure-request?state=schedule",
+      "file": "design/04-build/captures/measure-request--schedule.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "confirm",
+      "url": "/measure-request?state=confirm",
+      "file": "design/04-build/captures/measure-request--confirm.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "error",
+      "url": "/measure-request?state=error",
+      "file": "design/04-build/captures/measure-request--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "out-of-area",
+      "url": "/measure-request?state=out-of-area",
+      "file": "design/04-build/captures/measure-request--out-of-area.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "out-of-area",
+      "overlay": "open-alert-toast",
+      "kind": "toast",
+      "url": "/measure-request?state=out-of-area",
+      "file": "design/04-build/captures/measure-request--out-of-area--open-alert-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "signup-method-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--signup-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "signup-terms-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--signup-terms-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "sms-verify-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--sms-verify-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "sms-code-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--sms-code-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "sms-verify-error",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--sms-verify-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "signup-name-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--signup-name-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "loading",
+      "url": "/measure-payment?state=loading",
+      "file": "design/04-build/captures/measure-payment--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "error",
+      "url": "/measure-payment?state=error",
+      "file": "design/04-build/captures/measure-payment--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "default",
+      "url": "/order-detail?state=default",
+      "file": "design/04-build/captures/order-detail--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "default",
+      "overlay": "cancel-refund-dialog",
+      "kind": "dialog",
+      "url": "/order-detail?state=default",
+      "file": "design/04-build/captures/order-detail--default--cancel-refund-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "payment-pending",
+      "url": "/order-detail?state=payment-pending",
+      "file": "design/04-build/captures/order-detail--payment-pending.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "payment-pending",
+      "overlay": "cancel-refund-dialog-payment-pending",
+      "kind": "dialog",
+      "url": "/order-detail?state=payment-pending",
+      "file": "design/04-build/captures/order-detail--payment-pending--cancel-refund-dialog-payment-pending.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "measure-scheduled",
+      "url": "/order-detail?state=measure-scheduled",
+      "file": "design/04-build/captures/order-detail--measure-scheduled.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "measure-scheduled",
+      "overlay": "cancel-refund-dialog-measure-scheduled",
+      "kind": "dialog",
+      "url": "/order-detail?state=measure-scheduled",
+      "file": "design/04-build/captures/order-detail--measure-scheduled--cancel-refund-dialog-measure-scheduled.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "quote-ready",
+      "url": "/order-detail?state=quote-ready",
+      "file": "design/04-build/captures/order-detail--quote-ready.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "quote-ready",
+      "overlay": "cancel-refund-dialog-quote-ready",
+      "kind": "dialog",
+      "url": "/order-detail?state=quote-ready",
+      "file": "design/04-build/captures/order-detail--quote-ready--cancel-refund-dialog-quote-ready.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "production",
+      "url": "/order-detail?state=production",
+      "file": "design/04-build/captures/order-detail--production.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "production",
+      "overlay": "cancel-refund-dialog-production",
+      "kind": "dialog",
+      "url": "/order-detail?state=production",
+      "file": "design/04-build/captures/order-detail--production--cancel-refund-dialog-production.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "measuring",
+      "url": "/order-detail?state=measuring",
+      "file": "design/04-build/captures/order-detail--measuring.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "measuring",
+      "overlay": "cancel-refund-dialog-measuring",
+      "kind": "dialog",
+      "url": "/order-detail?state=measuring",
+      "file": "design/04-build/captures/order-detail--measuring--cancel-refund-dialog-measuring.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-confirmed",
+      "url": "/order-detail?state=schedule-confirmed",
+      "file": "design/04-build/captures/order-detail--schedule-confirmed.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-confirmed",
+      "overlay": "cancel-refund-dialog-schedule-confirmed",
+      "kind": "dialog",
+      "url": "/order-detail?state=schedule-confirmed",
+      "file": "design/04-build/captures/order-detail--schedule-confirmed--cancel-refund-dialog-schedule-confirmed.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "in-progress",
+      "url": "/order-detail?state=in-progress",
+      "file": "design/04-build/captures/order-detail--in-progress.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "confirm-pending",
+      "url": "/order-detail?state=confirm-pending",
+      "file": "design/04-build/captures/order-detail--confirm-pending.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done",
+      "url": "/order-detail?state=done",
+      "file": "design/04-build/captures/order-detail--done.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "closed",
+      "url": "/order-detail?state=closed",
+      "file": "design/04-build/captures/order-detail--closed.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "unassigned-24h",
+      "url": "/order-detail?state=unassigned-24h",
+      "file": "design/04-build/captures/order-detail--unassigned-24h.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "unassigned-24h",
+      "overlay": "change-date-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=unassigned-24h",
+      "file": "design/04-build/captures/order-detail--unassigned-24h--change-date-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "unassigned-24h",
+      "overlay": "refund-confirm-dialog",
+      "kind": "dialog",
+      "url": "/order-detail?state=unassigned-24h",
+      "file": "design/04-build/captures/order-detail--unassigned-24h--refund-confirm-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "issue-reported",
+      "url": "/order-detail?state=issue-reported",
+      "file": "design/04-build/captures/order-detail--issue-reported.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "loading",
+      "url": "/order-detail?state=loading",
+      "file": "design/04-build/captures/order-detail--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "error",
+      "url": "/order-detail?state=error",
+      "file": "design/04-build/captures/order-detail--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "default",
+      "url": "/quote-checkout?state=default",
+      "file": "design/04-build/captures/quote-checkout--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "default",
+      "overlay": "decline-reason-sheet",
+      "kind": "sheet",
+      "url": "/quote-checkout?state=default",
+      "file": "design/04-build/captures/quote-checkout--default--decline-reason-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "recalculating",
+      "url": "/quote-checkout?state=recalculating",
+      "file": "design/04-build/captures/quote-checkout--recalculating.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "loading",
+      "url": "/quote-checkout?state=loading",
+      "file": "design/04-build/captures/quote-checkout--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "paying",
+      "url": "/quote-checkout?state=paying",
+      "file": "design/04-build/captures/quote-checkout--paying.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "pay-error",
+      "url": "/quote-checkout?state=pay-error",
+      "file": "design/04-build/captures/quote-checkout--pay-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "expired",
+      "url": "/quote-checkout?state=expired",
+      "file": "design/04-build/captures/quote-checkout--expired.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "error",
+      "url": "/quote-checkout?state=error",
+      "file": "design/04-build/captures/quote-checkout--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "default",
+      "url": "/completion-review?state=default",
+      "file": "design/04-build/captures/completion-review--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "default",
+      "overlay": "issue-report-sheet",
+      "kind": "sheet",
+      "url": "/completion-review?state=default",
+      "file": "design/04-build/captures/completion-review--default--issue-report-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "default",
+      "overlay": "issue-reported-toast",
+      "kind": "toast",
+      "url": "/completion-review?state=default",
+      "file": "design/04-build/captures/completion-review--default--issue-reported-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "no-photos",
+      "url": "/completion-review?state=no-photos",
+      "file": "design/04-build/captures/completion-review--no-photos.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "no-photos",
+      "overlay": "issue-report-sheet-no-photos",
+      "kind": "sheet",
+      "url": "/completion-review?state=no-photos",
+      "file": "design/04-build/captures/completion-review--no-photos--issue-report-sheet-no-photos.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "review",
+      "url": "/completion-review?state=review",
+      "file": "design/04-build/captures/completion-review--review.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "loading",
+      "url": "/completion-review?state=loading",
+      "file": "design/04-build/captures/completion-review--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "error",
+      "url": "/completion-review?state=error",
+      "file": "design/04-build/captures/completion-review--error.png",
+      "viewport": "mobile"
+    }
+  ]
+}

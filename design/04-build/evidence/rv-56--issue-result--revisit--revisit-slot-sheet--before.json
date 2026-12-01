@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-56",
+  "phase": "before",
+  "screen": "issue-result",
+  "state": "revisit",
+  "overlay": "revisit-slot-sheet",
+  "url": "/issue-result?state=revisit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:abb9364c71bc0ce9645517fb121d323ac557a3b9f02a4301f4473d6b6a0ce784",
+  "measuredAt": "2026-11-05T22:16:04.139Z",
+  "screenshot": "design/04-build/evidence/rv-56--issue-result--revisit--revisit-slot-sheet--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"revisit-slot-option-first\"]",
+      "index": 0,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "12월 14일⁠(월)⁠ 오전",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 572.8,
+        "width": 175,
+        "height": 75.6
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.stile__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 610.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 610.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

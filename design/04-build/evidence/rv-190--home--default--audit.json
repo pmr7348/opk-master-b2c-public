@@ -1,0 +1,470 @@
+{
+  "tool": "measure",
+  "tag": "rv-190",
+  "phase": "audit",
+  "screen": "home",
+  "state": "default",
+  "overlay": null,
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:e25391ef7aeeb7654786c42a2f4c0bf7e613902b7e1fded8a890429a4ccc4122",
+  "measuredAt": "2026-11-16T00:25:01.425Z",
+  "screenshot": "design/04-build/evidence/rv-190--home--default--audit.png",
+  "elements": [
+    {
+      "selector": ".section-title",
+      "index": 0,
+      "tag": "h2.section-title",
+      "text": "도어 종류",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 561.2,
+        "width": 390,
+        "height": 27
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.section-title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 574.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 574.7
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": ".section-title",
+      "index": 1,
+      "tag": "h2.section-title",
+      "text": "시공 사례",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 1054.7,
+        "width": 113.8,
+        "height": 27
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.section-title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 1068.2
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 117.8,
+            "y": 1068.2
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".card__title",
+      "index": 0,
+      "tag": "h2.card__title.card__title--lg",
+      "text": "우리 집 중문, 얼마일까요?",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 363.2,
+        "width": 318,
+        "height": 27
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.card__title.card__title--lg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 376.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 376.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".card__title",
+      "index": 1,
+      "tag": "h2.card__title.card__title--lg",
+      "text": "안심하고 맡길 수 있는 이유",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1682.2,
+        "width": 318,
+        "height": 27
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.card__title.card__title--lg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1695.7
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1695.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".card__cap",
+      "index": 0,
+      "tag": "p.card__cap.card__cap--flush",
+      "text": "로그인 없이 예상 가격대를 바로 알려 드려요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 394.2,
+        "width": 318,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.card__cap.card__cap--flush",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 403.7
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 403.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "main > *",
+      "index": 0,
+      "tag": "div.cards.cards--tight-top",
+      "text": "견적이 도착했어요 11월 18일⁠(수)⁠까지 견적을 확인해 주세요 김도현",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 56,
+        "width": 390,
+        "height": 473.2
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.ordercard__status",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 292.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 292.6
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "main > *",
+      "index": 1,
+      "tag": "h2.section-title",
+      "text": "도어 종류",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 561.2,
+        "width": 390,
+        "height": 27
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.section-title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 574.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 574.7
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "main > *",
+      "index": 2,
+      "tag": "div.cards",
+      "text": "원슬라이딩 3·4연동 2연동 슬라이딩 양개 슬라이딩 포켓 히든 폴딩 피벗",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 600.2,
+        "width": 390,
+        "height": 418
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.doorcell__name",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 809.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 809.2
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "main > *",
+      "index": 3,
+      "tag": "div.section-row",
+      "text": "시공 사례 전체 보기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 1050.2,
+        "width": 390,
+        "height": 36
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.section-title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 1068.2
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 1068.2
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "main > *",
+      "index": 4,
+      "tag": "div.cards",
+      "text": "3·4연동 마포구 · 거실-다이닝 예시 2연동 슬라이딩 성동구 · 거실-",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 1098.2,
+        "width": 390,
+        "height": 773
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.casecell__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 1484.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 1484.7
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

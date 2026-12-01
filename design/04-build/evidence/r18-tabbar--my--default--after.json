@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "r18-tabbar",
+  "phase": "after",
+  "screen": "my",
+  "state": "default",
+  "overlay": null,
+  "url": "/my?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:4c714136cb6eb1d5d083f431a9f63858a096a657f2d5b8b246c893355371d53c",
+  "measuredAt": "2026-11-09T04:39:46.916Z",
+  "screenshot": "design/04-build/evidence/r18-tabbar--my--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"app-bar\"]",
+      "index": 0,
+      "tag": "header.appbar.appbar--tab",
+      "text": "마이",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.appbar__tab-title",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 28
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"app-bar\"] > *",
+      "index": 0,
+      "tag": "h1.appbar__tab-title",
+      "text": "마이",
+      "disabled": false,
+      "rect": {
+        "x": 179.4,
+        "y": 16,
+        "width": 31.1,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.appbar__tab-title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "header.appbar.appbar--tab"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 185.4,
+            "y": 28
+          },
+          "rgb": "rgb(243, 217, 151)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 175.4,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.26
+      }
+    }
+  ]
+}

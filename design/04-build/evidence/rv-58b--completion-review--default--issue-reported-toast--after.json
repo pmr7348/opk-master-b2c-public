@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-58b",
+  "phase": "after",
+  "screen": "completion-review",
+  "state": "default",
+  "overlay": "issue-reported-toast",
+  "url": "/completion-review?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:16.516Z",
+  "screenshot": "design/04-build/evidence/rv-58b--completion-review--default--issue-reported-toast--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=issue-reported-callout]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_informative",
+      "text": "문제를 접수해서 자동 완료 기한이 멈췄어요 결과가 나오면 알림으로 알려 ",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "width": 358,
+        "height": 67
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(11, 69, 150)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_informative",
+      "backgroundColor": "rgb(239, 246, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(239, 246, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 97.5
+          },
+          "rgb": "rgb(239, 246, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 97.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.37,
+        "surfaceOnBackdrop": 1.01,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    }
+  ]
+}

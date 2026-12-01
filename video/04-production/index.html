@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>OPK MASTER 소개 영상</title>
+<style>
+  @font-face {
+    font-family: "Pretendard Variable";
+    font-weight: 45 920;
+    font-style: normal;
+    src: url("assets/PretendardVariable.woff2") format("woff2-variations");
+  }
+  :root {
+    --orange: #f57231;
+    --orange-deep: #c8501a;
+    --green: #51b95e;
+    --green-deep: #2a7f3a;
+    --ink: #1b1b1e;
+    --ink-2: #3d3d42;
+    --ink-3: #8b8b92;
+    --paper: #fff8f3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 100%; height: 100%; background: #111; overflow: hidden; }
+  body { font-family: "Pretendard Variable", sans-serif; -webkit-font-smoothing: antialiased; }
+  #stage {
+    position: absolute; left: 0; top: 0; width: 1080px; height: 1920px;
+    overflow: hidden; background: var(--paper); transform-origin: 0 0;
+  }
+  #stage * { position: absolute; will-change: transform, opacity; }
+  img { display: block; user-select: none; }
+
+  /* 바탕 */
+  .bg { inset: 0; background: var(--paper); }
+  .blob { border-radius: 50%; }
+  .blob.o { width: 1100px; height: 1100px; left: -380px; top: -260px;
+    background: radial-gradient(closest-side, rgba(245,114,49,.20), rgba(245,114,49,0)); }
+  .blob.g { width: 1200px; height: 1200px; left: 320px; top: 980px;
+    background: radial-gradient(closest-side, rgba(81,185,94,.18), rgba(81,185,94,0)); }
+
+  /* 자막 */
+  .cap { left: 0; top: 270px; width: 1080px; height: 210px; }
+  .cap .ln { left: 0; width: 1080px; text-align: center; white-space: nowrap; letter-spacing: -0.02em; }
+  .cap .l1 { top: 0; font-size: 58px; line-height: 76px; font-weight: 700; color: var(--ink-2); transform-origin: 50% 50%; }
+  .cap .l2 { top: 88px; font-size: 78px; line-height: 104px; font-weight: 800; color: var(--ink); }
+  .cap .w { position: relative !important; display: inline-block; white-space: pre; }
+  .cap em { position: relative !important; font-style: normal; color: var(--orange); }
+  .cap.white .l1, .cap.white .l2 { color: #fff; }
+  .cap.white em { color: #fff; box-shadow: inset 0 -0.34em 0 rgba(255,255,255,.28); }
+
+  /* 장면 1 */
+  .hero { left: 290px; top: 590px; width: 500px; height: 500px; }
+  .side { width: 250px; height: 250px; }
+  .chip { height: 108px; padding: 0 40px 0 26px; border-radius: 54px; background: #fff;
+    box-shadow: 0 18px 44px rgba(60,30,10,.14), 0 2px 6px rgba(60,30,10,.08);
+    display: flex; align-items: center; gap: 18px; font-size: 46px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .chip i { position: relative !important; width: 60px; height: 60px; border-radius: 50%; background: var(--orange);
+    color: #fff; font-style: normal; font-weight: 800; font-size: 40px; display: grid; place-items: center; flex: none; }
+  .chip span { position: relative !important; }
+
+  /* 휴대폰 */
+  #phone { left: 224px; top: 580px; width: 632px; height: 1330px; transform-origin: 50% 0; }
+  .body { inset: 0; border-radius: 76px; background: #17171a;
+    box-shadow: 0 60px 120px rgba(50,25,10,.28), 0 12px 30px rgba(50,25,10,.18), inset 0 0 0 2px #3a3a40; }
+  .screen { left: 16px; top: 16px; width: 600px; height: 1298px; border-radius: 60px; overflow: hidden; background: #f3f4f5; }
+  .ui { left: 0; top: 0; width: 390px; height: 844px; transform: scale(1.53846); transform-origin: 0 0; }
+  .ui img.shot { left: 0; top: 0; width: 390px; height: 844px; }
+  .island { left: 241px; top: 30px; width: 150px; height: 40px; border-radius: 20px; background: #0c0c0e; }
+  .tap { width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%;
+    background: rgba(245,114,49,.38); box-shadow: 0 0 0 3px rgba(245,114,49,.55); }
+  .ring { left: 36px; top: 108px; width: 318px; height: 46px; border-radius: 14px; box-shadow: 0 0 0 3px var(--orange), 0 0 0 9px rgba(245,114,49,.18); }
+  .noti { left: 10px; top: 44px; width: 370px; height: 72px; border-radius: 20px; background: rgba(255,255,255,.97);
+    box-shadow: 0 14px 34px rgba(0,0,0,.18), 0 1px 3px rgba(0,0,0,.10); }
+  .noti img { left: 12px; top: 12px; width: 48px; height: 48px; }
+  .noti b { left: 70px; top: 14px; font-size: 15px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .noti span { left: 70px; top: 38px; font-size: 13px; font-weight: 500; color: #6b6b72; white-space: nowrap; }
+  .paid-dim { inset: 0; background: rgba(255,255,255,.72); }
+  .paid { left: 85px; top: 372px; width: 220px; height: 64px; border-radius: 32px; background: var(--green);
+    box-shadow: 0 14px 30px rgba(42,127,58,.35); color: #fff; font-size: 20px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap; }
+  .paid svg, .paid span { position: relative !important; }
+  .eg { left: 0; top: 520px; width: 1080px; text-align: center; font-size: 27px; font-weight: 600; color: var(--ink-3); }
+  .float { width: 240px; height: 240px; }
+  .float img { inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 22px 26px rgba(60,30,10,.22)); }
+
+  /* 장면 6 */
+  .care { left: 320px; top: 500px; width: 440px; height: 440px; filter: drop-shadow(0 30px 36px rgba(40,90,50,.20)); }
+  .row { left: 150px; width: 780px; height: 112px; border-radius: 32px; background: #fff;
+    box-shadow: 0 16px 40px rgba(60,30,10,.10), 0 2px 5px rgba(60,30,10,.06); }
+  .row .ck { left: 28px; top: 26px; width: 60px; height: 60px; border-radius: 50%; background: var(--green); }
+  .row .ck svg { left: 12px; top: 12px; }
+  .row b { left: 112px; top: 0; line-height: 112px; font-size: 44px; font-weight: 700; color: var(--ink); white-space: nowrap; letter-spacing: -0.02em; }
+  .row.key { background: #eaf7ec; box-shadow: 0 16px 40px rgba(42,127,58,.16), inset 0 0 0 3px var(--green); }
+  .row.key b { color: #1f6a2e; font-weight: 800; }
+
+  /* 브랜드 장면 (2 · 7) */
+  .brand { inset: 0; background: var(--orange); overflow: hidden; }
+  .brand .glow { left: -160px; top: 180px; width: 1400px; height: 1400px; border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(255,214,170,.45), rgba(255,214,170,0)); }
+  .tile { left: 200px; width: 680px; height: 280px; border-radius: 72px; background: #fff;
+    box-shadow: 0 40px 90px rgba(120,40,0,.30), 0 6px 16px rgba(120,40,0,.16); }
+  .tile img { left: 100px; top: 71px; width: 480px; height: 137px; }
+  .sub { left: 0; width: 1080px; text-align: center; font-size: 46px; font-weight: 600; color: rgba(255,255,255,.92); letter-spacing: -0.01em; }
+  .btn { left: 250px; top: 1250px; width: 580px; height: 132px; border-radius: 66px; background: #fff;
+    box-shadow: 0 26px 60px rgba(120,40,0,.30); color: var(--orange-deep); font-size: 50px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; gap: 14px; letter-spacing: -0.02em; white-space: nowrap; }
+  .btn span, .btn svg { position: relative !important; }
+  .mini { width: 210px; height: 210px; filter: drop-shadow(0 20px 24px rgba(120,40,0,.25)); }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="bg"></div>
+  <div class="blob o" id="blobO"></div>
+  <div class="blob g" id="blobG"></div>
+
+  <!-- 장면 1 · 고민 -->
+  <div id="s1" style="inset:0">
+    <img class="side" id="d1" src="assets/door-swing.png" style="left:60px;top:800px" />
+    <img class="side" id="d2" src="assets/door-folding.png" style="left:780px;top:690px" />
+    <img class="hero" id="hero" src="assets/login-hero.png" />
+    <div class="chip" id="c1" style="left:70px;top:590px"><i>?</i><span>얼마일까</span></div>
+    <div class="chip" id="c2" style="left:520px;top:1090px"><i>?</i><span>누구한테 맡기지</span></div>
+    <div class="chip" id="c3" style="left:190px;top:1250px"><i>?</i><span>믿어도 될까</span></div>
+  </div>
+
+  <!-- 장면 3~6 · 휴대폰 -->
+  <div class="eg" id="eg">예시 화면이에요</div>
+  <div id="phone">
+    <div class="body"></div>
+    <div class="screen">
+      <div class="ui" id="ui">
+        <div class="ring" id="ring"></div>
+        <div class="paid-dim" id="paidDim"></div>
+        <div class="paid" id="paid">
+          <svg width="26" height="26" viewBox="0 0 26 26"><path d="M5 13.5l5.2 5.2L21 8" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>결제가 끝났어요</span>
+        </div>
+        <div class="noti" id="noti"><img src="assets/st-quote.png" /><b>견적이 도착했어요</b><span>금액과 실측 결과를 확인해 보세요</span></div>
+        <div class="tap" id="tap"></div>
+      </div>
+    </div>
+  </div>
+  <div class="float" id="f-price" style="left:760px;top:600px"><img src="assets/onboard-price.png" /></div>
+  <div class="float" id="f-master" style="left:740px;top:880px;width:320px;height:320px"><img src="assets/onboard-master.png" /></div>
+  <div class="float" id="f-quote" style="left:790px;top:610px"><img src="assets/st-quote.png" /></div>
+  <div class="float" id="f-prod" style="left:790px;top:610px"><img src="assets/st-production.png" /></div>
+  <div class="float" id="f-cal" style="left:790px;top:610px"><img src="assets/st-calendar.png" /></div>
+
+  <!-- 장면 6 · 안심 -->
+  <img class="care" id="care" src="assets/onboard-care.png" />
+  <div class="row" id="r1" style="top:1000px"><div class="ck"><svg width="36" height="36" viewBox="0 0 36 36"><path d="M7 18.5l7.4 7.4L29 11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></svg></div><b>시공 완료는 직접 확인</b></div>
+  <div class="row" id="r2" style="top:1136px"><div class="ck"><svg width="36" height="36" viewBox="0 0 36 36"><path d="M7 18.5l7.4 7.4L29 11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></svg></div><b>품질보증금 보관</b></div>
+  <div class="row key" id="r3" style="top:1272px"><div class="ck"><svg width="36" height="36" viewBox="0 0 36 36"><path d="M7 18.5l7.4 7.4L29 11" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1"/></svg></div><b>1년 무료 A/S 보증</b></div>
+
+  <!-- 자막 (어두운 글자) -->
+  <div id="caps"></div>
+
+  <!-- 장면 2 · 소개 -->
+  <div class="brand" id="b2">
+    <div class="glow"></div>
+    <div class="tile" id="t2" style="top:640px"><img src="assets/logo.svg" /></div>
+    <div class="cap white" id="cap2" style="top:1010px"></div>
+    <div class="sub" id="sub2" style="top:1140px">가격 확인부터 시공 · A/S까지</div>
+  </div>
+
+  <!-- 장면 7 · 마무리 -->
+  <div class="brand" id="b7">
+    <div class="glow"></div>
+    <img class="mini" id="m1" src="assets/door-swing.png" style="left:120px;top:330px" />
+    <img class="mini" id="m2" src="assets/door-double-sliding.png" style="left:435px;top:290px" />
+    <img class="mini" id="m3" src="assets/door-folding.png" style="left:750px;top:330px" />
+    <div class="tile" id="t7" style="top:600px"><img src="assets/logo.svg" /></div>
+    <div class="cap white" id="cap7" style="top:960px"></div>
+    <div class="btn" id="btn"><span>예상 가격 보기</span>
+      <svg width="40" height="40" viewBox="0 0 40 40"><path d="M14 8l12 12-12 12" fill="none" stroke="#c8501a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+  </div>
+</div>
+
+<script>
+const DURATION = 58, FPS = 30;
+const $ = (id) => document.getElementById(id);
+
+/* ── 움직임 도구 ── */
+const c01 = (x) => Math.max(0, Math.min(1, x));
+const p = (t, a, b) => c01((t - a) / (b - a));
+const E = {
+  out: (x) => 1 - Math.pow(1 - x, 3),
+  out5: (x) => 1 - Math.pow(1 - x, 5),
+  io: (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2),
+  in: (x) => x * x * x,
+  back: (x) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); },
+};
+const mix = (a, b, k) => a + (b - a) * k;
+const set = (el, o, tf) => { el.style.opacity = o; el.style.transform = tf; el.style.visibility = o <= 0.001 ? "hidden" : "inherit"; };
+const bob = (t, ph, amp = 9) => Math.sin(t * 1.5 + ph) * amp;
+/* 튀어나오기: 작게 → 살짝 넘침 → 제자리, 끝날 때는 줄어들며 사라짐 */
+const pop = (el, t, tin, tout, extra = "") => {
+  const a = E.back(p(t, tin, tin + 0.55)), z = E.in(p(t, tout, tout + 0.3));
+  const o = p(t, tin, tin + 0.18) * (1 - z);
+  set(el, o, `${extra} scale(${Math.max(0.001, a * (1 - z * 0.3))})`);
+};
+
+/* ── 자막 ── */
+const CAPS = [
+  { host: "caps", out: 5.45, lines: [[0.35, "중문 달고 싶은데"], [2.9, "*얼마인지* 막막하죠?"]] },
+  { host: "caps", out: 21.65, lines: [[10.5, "질문 *4개*만 답하면"], [16.3, "*로그인 없이* 예상 가격을 바로"]] },
+  { host: "caps", out: 31.7, lines: [[22.5, "전문 기사님이 *직접 방문*해"], [26.5, "정확하게 재고 견적을 보내드려요"]] },
+  { host: "caps", out: 42.7, lines: [[32.5, "견적 확인부터 시공 일정까지"], [37.0, "진행 상황을 *앱에서 한눈에*"]] },
+  { host: "caps", out: 51.45, lines: [[43.4, "시공이 끝난 뒤에도"], [46.0, "*1년 무료 A/S*로 안심"]] },
+  { host: "cap2", out: 99, single: true, lines: [[7.0, "중문 시공, *앱 하나로*"]] },
+  { host: "cap7", out: 99, lines: [[52.7, "중문 가격,"], [53.3, "*지금 확인해 보세요*"]] },
+];
+function buildCaps() {
+  for (const c of CAPS) {
+    const host = $(c.host);
+    const box = c.host === "caps" ? Object.assign(document.createElement("div"), { className: "cap" }) : host;
+    if (box !== host) host.appendChild(box);
+    c.el = box;
+    c.rows = c.lines.map(([t0, text], i) => {
+      const ln = document.createElement("div");
+      ln.className = "ln " + (c.single ? "l2" : i === 0 ? "l1" : "l2");
+      if (c.single) ln.style.top = "0px";
+      const words = [];
+      // *강조* 구간을 낱말 단위로 쪼갠다
+      text.split(/(\*[^*]+\*)/).filter(Boolean).forEach((seg) => {
+        const em = seg.startsWith("*");
+        (em ? seg.slice(1, -1) : seg).split(/(\s+)/).filter(Boolean).forEach((wd) => {
+          const s = document.createElement("span");
+          s.className = "w";
+          if (em) { const e = document.createElement("em"); e.textContent = wd; s.appendChild(e); } else s.textContent = wd;
+          ln.appendChild(s);
+          if (wd.trim()) words.push(s); else if (em && words.length) s.dataset.follow = "1";
+        });
+      });
+      box.appendChild(ln);
+      [...ln.children].forEach((sp, k, all) => { if (sp.dataset.follow) sp._lead = all[k - 1]; });
+      return { t0, ln, words, gaps: [...ln.children].filter((sp) => sp._lead) };
+    });
+  }
+}
+function fitCaps() {
+  for (const c of CAPS) for (const [i, r] of c.rows.entries()) {
+    const max = !c.single && i === 0 && c.rows.length > 1 ? 900 / 1.28 : 900;
+    const range = document.createRange(); range.selectNodeContents(r.ln);
+    const w = range.getBoundingClientRect().width / stageScale;
+    if (w > max) r.ln.style.fontSize = Math.floor(parseFloat(getComputedStyle(r.ln).fontSize) * max / w) + "px";
+  }
+}
+function drawCaps(t) {
+  for (const c of CAPS) {
+    const z = E.in(p(t, c.out, c.out + 0.3));
+    const alive = t >= c.rows[0].t0 - 0.05 && z < 1;
+    c.el.style.visibility = alive ? "inherit" : "hidden";
+    if (!alive) continue;
+    if (c.host === "caps") { c.el.style.opacity = 1 - z; c.el.style.transform = `translateY(${-30 * z}px)`; }
+    c.rows.forEach((r, i) => {
+      r.words.forEach((w, k) => {
+        const a = p(t, r.t0 + k * 0.085, r.t0 + k * 0.085 + 0.42);
+        w.style.opacity = E.out(a);
+        w.style.transform = `translateY(${mix(46, 0, E.out5(a))}px)`;
+      });
+      r.gaps.forEach((g) => { g.style.opacity = g._lead.style.opacity; });
+      // 첫 줄은 혼자 있을 때 크게 가운데 → 둘째 줄이 오면 작게 위로
+      if (!c.single && i === 0 && c.rows[1]) {
+        const k = E.io(p(t, c.rows[1].t0 - 0.15, c.rows[1].t0 + 0.3));
+        r.ln.style.transform = `translateY(${mix(52, 0, k)}px) scale(${mix(1.28, 1, k)})`;
+      }
+    });
+  }
+}
+
+/* ── 휴대폰 화면 순서 ── */
+// [시각, 화면, 넘김 방식]  slide = 옆으로 · cut = 그 자리에서 바뀜 · up = 위로
+const CUES = [
+  [0, "q-door-0", "cut"],
+  [11.55, "q-door", "cut"], [12.55, "q-place", "slide"], [13.65, "q-place-1", "cut"],
+  [14.6, "q-width", "slide"], [15.6, "q-width-1", "cut"], [16.55, "estimate", "slide"],
+  [22.15, "schedule", "slide"], [23.75, "schedule-1", "cut"], [24.75, "schedule-2", "cut"],
+  [25.8, "measure-scheduled", "slide"],
+  [32.0, "quote", "up"], [34.2, "quote-2", "up"], [36.5, "production", "slide"], [39.7, "schedule-confirmed", "slide"],
+  [43.0, "done", "slide"],
+];
+// [시각, x, y] — 앱 화면 좌표(390×844)
+const TAPS = [
+  [11.3, 286, 351], [12.3, 195, 803], [13.4, 286, 286], [14.35, 195, 803], [15.35, 195, 615], [16.3, 195, 803],
+  [21.9, 195, 803], [23.5, 286, 519], [24.5, 64, 739], [25.55, 195, 803], [31.7, 195, 46],
+];
+function buildPhone() {
+  const ui = $("ui"), first = ui.firstChild;
+  CUES.forEach((c) => {
+    const im = new Image(); im.className = "shot"; im.src = `shots/${c[1]}.png`;
+    ui.insertBefore(im, first); c.el = im;
+  });
+  const isl = document.createElement("div"); isl.className = "island"; ui.appendChild(isl);
+  isl.style.cssText = "left:150px;top:11px;width:90px;height:25px;border-radius:13px;background:#0c0c0e;";
+}
+function drawPhone(t) {
+  const on = t >= 9.9 && t < 46.5;
+  $("phone").style.visibility = on ? "visible" : "hidden";
+  $("eg").style.visibility = on ? "visible" : "hidden";
+  if (!on) return;
+  // 들어오기 · 가격 확대 · 나가기
+  const enter = E.out5(p(t, 10.0, 10.9));
+  const zoom = E.io(p(t, 17.3, 18.1)) - E.io(p(t, 21.5, 22.2));
+  const leave = E.in(p(t, 45.6, 46.4));
+  const ty = mix(1500, 0, enter) + leave * 1500;
+  $("phone").style.transform = `translateY(${ty}px) scale(${1 + 0.2 * zoom})`;
+  $("eg").style.opacity = p(t, 10.7, 11.1) * (1 - p(t, 17.2, 17.5) + p(t, 22.0, 22.4)) * (1 - p(t, 45.5, 45.8));
+
+  const D = 0.5;
+  CUES.forEach((c, i) => {
+    const n = CUES[i + 1];
+    const a = c[2] === "cut" ? p(t, c[0], c[0] + 0.16) : E.io(p(t, c[0], c[0] + D));
+    const gone = n && t >= n[0] + (n[2] === "cut" ? 0.16 : D);
+    if (a <= 0 || gone) { c.el.style.visibility = "hidden"; return; }
+    c.el.style.visibility = "inherit";
+    let tf = "none", o = 1;
+    if (c[2] === "cut") o = a;
+    else if (c[2] === "slide") tf = `translateX(${(1 - a) * 390}px)`;
+    else tf = `translateY(${(1 - a) * 844}px)`;
+    // 다음 화면이 들어오는 동안 지금 화면은 조금 밀려난다
+    if (n && n[2] !== "cut") {
+      const b = E.io(p(t, n[0], n[0] + D));
+      if (b > 0) tf = n[2] === "slide" ? `translateX(${-b * 120}px)` : `translateY(${-b * 844}px)`;
+    }
+    c.el.style.opacity = o; c.el.style.transform = tf;
+  });
+
+  // 터치 표시
+  const tap = $("tap"); let shown = false;
+  for (const [tt, x, y] of TAPS) {
+    const a = p(t, tt, tt + 0.45);
+    if (a > 0 && a < 1) {
+      tap.style.left = x + "px"; tap.style.top = y + "px";
+      set(tap, Math.sin(Math.PI * Math.min(1, a * 1.15)) , `scale(${mix(0.45, 1.25, E.out(a))})`);
+      shown = true;
+    }
+  }
+  if (!shown) tap.style.visibility = "hidden";
+
+  // 가격 강조 테두리
+  const rg = E.back(p(t, 17.7, 18.3)) , rz = p(t, 21.3, 21.6);
+  set($("ring"), p(t, 17.7, 17.95) * (1 - rz), `scale(${mix(1.25, 1, Math.min(rg, 1.08))})`);
+
+  // 견적 도착 알림
+  const na = E.back(p(t, 28.6, 29.25)), nz = E.in(p(t, 31.95, 32.25));
+  set($("noti"), p(t, 28.6, 28.8) * (1 - nz), `translateY(${mix(-110, 0, na) - nz * 40}px)`);
+
+  // 결제 완료
+  const pa = p(t, 35.5, 35.75) * (1 - p(t, 36.5, 36.8));
+  set($("paidDim"), pa, "none");
+  pop($("paid"), t, 35.55, 36.5);
+}
+
+/* ── 장면별 ── */
+function drawS1(t) {
+  const on = t < 6.5; $("s1").style.visibility = on ? "visible" : "hidden"; if (!on) return;
+  const z = E.in(p(t, 5.35, 5.9));
+  const h = E.out5(p(t, 0.15, 1.1));
+  set($("hero"), p(t, 0.15, 0.5) * (1 - z), `translateY(${mix(150, 0, h) + bob(t, 0)}px) scale(${mix(0.86, 1, h) * (1 - z * 0.12)})`);
+  [["d1", 0.5, -9, 1.2], ["d2", 0.7, 8, 2.4]].forEach(([id, t0, rot, ph]) => {
+    const a = E.out5(p(t, t0, t0 + 0.9));
+    set($(id), p(t, t0, t0 + 0.3) * (1 - z), `translateY(${mix(130, 0, a) + bob(t, ph, 12)}px) rotate(${rot}deg) scale(${mix(0.8, 1, a)})`);
+  });
+  [["c1", 1.25, -5, 0.6], ["c2", 1.85, 4, 1.9], ["c3", 2.4, -3, 3.1]].forEach(([id, t0, rot, ph]) =>
+    pop($(id), t, t0, 5.25 + (t0 - 1.25) * 0.08, `translateY(${bob(t, ph, 7)}px) rotate(${rot}deg)`));
+}
+function drawBrand2(t) {
+  const on = t >= 5.6 && t < 10.3; $("b2").style.visibility = on ? "visible" : "hidden"; if (!on) return;
+  const r = E.io(p(t, 5.65, 6.4)) * 1500;
+  const up = E.io(p(t, 9.55, 10.2));
+  $("b2").style.clipPath = `circle(${r}px at 540px 840px)`;
+  $("b2").style.transform = `translateY(${-1920 * up}px)`;
+  const a = E.back(p(t, 6.25, 6.95));
+  set($("t2"), p(t, 6.25, 6.45), `scale(${Math.max(0.001, mix(0.6, 1, a))}) translateY(${bob(t, 0, 5)}px)`);
+  const s = E.out(p(t, 7.55, 8.0));
+  set($("sub2"), s, `translateY(${mix(30, 0, s)}px)`);
+}
+function drawFloats(t) {
+  pop($("f-price"), t, 17.9, 21.4, `translateY(${bob(t, 1)}px) rotate(8deg)`);
+  pop($("f-master"), t, 26.3, 31.6, `translateY(${bob(t, 2)}px) rotate(-4deg)`);
+  pop($("f-quote"), t, 32.7, 36.0, `translateY(${bob(t, 0.5)}px) rotate(8deg)`);
+  pop($("f-prod"), t, 36.9, 39.5, `translateY(${bob(t, 1.5)}px) rotate(8deg)`);
+  pop($("f-cal"), t, 40.1, 42.8, `translateY(${bob(t, 2.5)}px) rotate(8deg)`);
+}
+function drawS6(t) {
+  const z = E.in(p(t, 51.3, 51.7));
+  const a = E.back(p(t, 46.0, 46.75));
+  set($("care"), p(t, 46.0, 46.25) * (1 - z), `translateY(${bob(t, 0, 8)}px) scale(${Math.max(0.001, mix(0.55, 1, a))})`);
+  [["r1", 47.0], ["r2", 47.65], ["r3", 48.3]].forEach(([id, t0]) => {
+    const el = $(id), k = E.out5(p(t, t0, t0 + 0.6));
+    const bump = id === "r3" ? Math.sin(Math.PI * p(t, 49.3, 49.8)) * 0.045 : 0;
+    set(el, p(t, t0, t0 + 0.25) * (1 - z), `translateY(${mix(70, 0, k)}px) scale(${1 + bump})`);
+    el.querySelector("path").style.strokeDashoffset = 1 - E.out(p(t, t0 + 0.3, t0 + 0.7));
+  });
+}
+function drawBrand7(t) {
+  const on = t >= 51.5; $("b7").style.visibility = on ? "visible" : "hidden"; if (!on) return;
+  $("b7").style.clipPath = `circle(${E.io(p(t, 51.55, 52.35)) * 1700}px at 540px 1240px)`;
+  const a = E.back(p(t, 52.1, 52.8));
+  set($("t7"), p(t, 52.1, 52.3), `scale(${Math.max(0.001, mix(0.6, 1, a))})`);
+  [["m1", 52.5, -8, 0.4], ["m2", 52.35, 0, 1.6], ["m3", 52.65, 8, 2.8]].forEach(([id, t0, rot, ph]) => {
+    const k = E.back(p(t, t0, t0 + 0.6));
+    set($(id), p(t, t0, t0 + 0.2), `translateY(${bob(t, ph, 10)}px) rotate(${rot}deg) scale(${Math.max(0.001, k)})`);
+  });
+  const b = E.back(p(t, 54.0, 54.6));
+  const pulse = Math.sin(Math.PI * p(t, 55.4, 55.9)) * 0.06 + Math.sin(Math.PI * p(t, 56.6, 57.1)) * 0.04;
+  set($("btn"), p(t, 54.0, 54.2), `scale(${Math.max(0.001, mix(0.7, 1, b)) + pulse})`);
+}
+
+function renderAt(t) {
+  $("blobO").style.transform = `translate(${Math.sin(t * 0.22) * 70}px, ${Math.cos(t * 0.18) * 60}px)`;
+  $("blobG").style.transform = `translate(${Math.cos(t * 0.2) * 80}px, ${Math.sin(t * 0.16) * 70}px)`;
+  drawS1(t); drawBrand2(t); drawPhone(t); drawFloats(t); drawS6(t); drawBrand7(t); drawCaps(t);
+}
+window.renderAt = renderAt;
+
+/* ── 시작 ── */
+let stageScale = 1;
+const RENDER = new URLSearchParams(location.search).has("render");
+function fit() {
+  stageScale = RENDER ? 1 : Math.min(innerWidth / 1080, innerHeight / 1920);
+  const st = $("stage"); st.style.transform = `scale(${stageScale})`;
+  st.style.left = RENDER ? "0" : (innerWidth - 1080 * stageScale) / 2 + "px";
+}
+buildCaps(); buildPhone(); fit(); addEventListener("resize", fit);
+window.ready = Promise.all([document.fonts.ready, document.fonts.load('800 78px "Pretendard Variable"'),
+  ...[...document.images].map((im) => im.decode().catch(() => {}))]).then(() => { fitCaps(); renderAt(0); return true; });
+
+// 미리 보기: 그냥 열면 재생. 스페이스 = 멈춤 · ← → = 1초 이동
+if (!RENDER) {
+  let t = 0, playing = true, last = performance.now();
+  const loop = (now) => { if (playing) { t = (t + (now - last) / 1000) % DURATION; renderAt(t); } last = now; requestAnimationFrame(loop); };
+  window.ready.then(() => requestAnimationFrame(loop));
+  addEventListener("keydown", (e) => {
+    if (e.code === "Space") playing = !playing;
+    if (e.code === "ArrowRight") { t = Math.min(DURATION, t + 1); renderAt(t); }
+    if (e.code === "ArrowLeft") { t = Math.max(0, t - 1); renderAt(t); }
+  });
+}
+</script>
+</body>
+</html>

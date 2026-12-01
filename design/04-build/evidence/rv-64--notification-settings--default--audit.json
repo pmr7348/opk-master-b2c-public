@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-64",
+  "phase": "audit",
+  "screen": "notification-settings",
+  "state": "default",
+  "overlay": null,
+  "url": "/notification-settings?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bda52803c6645ed3bacd7ab7664d0373557f0f57ae1bb0cc3a63371df2288a18",
+  "measuredAt": "2026-11-05T17:56:04.037Z",
+  "screenshot": "design/04-build/evidence/rv-64--notification-settings--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=toggle-order-notify]",
+      "index": 0,
+      "tag": "label.seed-switch__root.seed-switch__root--size_24",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 316,
+        "y": 301.6,
+        "width": 38,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "label.seed-switch__root.seed-switch__root--size_24",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 322,
+            "y": 313.6
+          },
+          "rgb": "rgb(43, 128, 36)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 312,
+            "y": 313.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.98
+      }
+    }
+  ]
+}

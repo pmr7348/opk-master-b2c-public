@@ -1,0 +1,317 @@
+{
+  "components": [
+    {
+      "name": "StepProgress",
+      "reason": "SEED 에 단계 진행 표시(스텝퍼)가 없다. 실측 5단계 · 시공 5단계를 보여 준다 (레퍼런스 부족 4 — llm-inferred 보강). B안(토스 소프트 카드)에서는 가로 5칸 막대 두 묶음으로 한눈에 전체 위치를 보여 준다.",
+      "spec": {
+        "structure": "한 카드 안에 묶음 둘(실측 · 시공)을 세로로. 묶음 = 제목 줄('실측 단계 · 5단계 중 5단계', t5 굵게, 시작 전 묶음은 보조색 '시공 단계 · 견적 결제 후 시작해요') → 가로 5칸 막대(높이 x2, 칸 사이 x1_5, 완료 · 현재 = 진녹 채움, 대기 = stroke-neutral-muted) → 칸마다 단계 이름(t4, 현재 단계만 본문색 굵게 · 나머지 보조색, 어절 단위 text-wrap balance, 한 줄 고정 nowrap 금지). 두 묶음 사이: 위 구분선 1px(stroke-neutral-subtle) + 위 x5 · 묶음 간 x6. 세로 체크 목록 · 접힘 · 점 5개는 쓰지 않는다(A안 폐기).",
+        "props": {
+          "phase": "measure|build",
+          "steps": "{label,state}[5]",
+          "titleMuted": "boolean (시작 전 묶음 = true)"
+        },
+        "states": [
+          "done",
+          "current",
+          "todo"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-brand-solid",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-color-stroke-neutral-subtle",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-font-size-t4",
+        "--seed-font-size-t5",
+        "--seed-font-weight-bold",
+        "--seed-dimension-x1_5",
+        "--seed-dimension-x2",
+        "--seed-dimension-x3_5",
+        "--seed-dimension-x5",
+        "--seed-dimension-x6",
+        "--seed-radius-full"
+      ],
+      "usedIn": [
+        "order-detail.default",
+        "order-detail.payment-pending",
+        "order-detail.measure-scheduled",
+        "order-detail.quote-ready",
+        "order-detail.production",
+        "order-detail.confirm-pending",
+        "order-detail.done",
+        "order-detail.closed",
+        "order-detail.unassigned-24h",
+        "order-detail.issue-reported",
+        "order-detail.measuring",
+        "order-detail.schedule-confirmed",
+        "order-detail.in-progress"
+      ]
+    },
+    {
+      "name": "MasterCard",
+      "reason": "기사님 신뢰 정보(아바타 · 이름 · OPK 교육 이수 · 별점 · 후기 수 · 소속) + 전화 · 채팅을 한 묶음으로 보여 주는 SEED 부품이 없다. SEED Avatar · Badge · ActionButton 을 조립한 화면 부품이라 한 번만 정의한다 (B안: 카드 안에 들어가는 한 묶음). 아바타는 프로필 사진(원형)이고 사진이 없으면 이니셜 원으로 돌아간다(SEED Avatar.Image + Avatar.Fallback).",
+      "spec": {
+        "structure": "흰 카드(섹션 제목 '담당 기사님') 안 → 윗줄(Avatar 48(프로필 사진, 원형 — 사진이 없거나 못 불러오면 이니셜 원) · 이름 t6 굵게 + Badge(positive weak medium) · 별점 아이콘 + 평점 · 후기 수 · 소속 t4 보조색) → 아랫줄 ActionButton neutralWeak medium(높이 x10) 전화 · 채팅 같은 크기 2열(사이 x2) → 안심번호 안내(t4 보조색 + 방패 아이콘, 위 x4). 상태 주 버튼이 '기사님께 전화'인 상태(measure-scheduled · measuring)에서는 showCall=false 로 채팅 1개(전체 폭)만 둔다(ui-detail:H).",
+        "props": {
+          "name": "string",
+          "company": "string",
+          "rating": "string",
+          "reviews": "number",
+          "showCall": "boolean (기본 true — 상태 주 버튼이 전화이면 false)",
+          "buttonSize": "medium",
+          "photoSrc": "string | undefined — 프로필 사진 주소(가안: Unsplash 사진). 없으면 이니셜 원",
+          "photoAlt": "string — 대체 텍스트 = 문구 키 common.order.master.avatar-alt ({name} 기사님 프로필 사진)"
+        },
+        "states": [
+          "default",
+          "전화 숨김(showCall=false · 채팅만)",
+          "후기 0건(별점 대신 안내 문구)",
+          "사진 없음/불러오기 실패(Avatar.Fallback — 이름 첫 글자 이니셜 원)"
+        ],
+        "avatar": {
+          "component": "SEED Avatar(Avatar.Root · Avatar.Image · Avatar.Fallback)",
+          "size": "48 (Avatar size=48 · 모든 상태 같은 크기)",
+          "shape": "원형 — SEED Avatar 기본 · --seed-radius-full",
+          "image": "정사각 · object-fit cover · 얼굴이 가운데에 오게 잘라 둔다",
+          "alt": "의미 있는 사진이라 alt 를 둔다 — 문구 키 common.order.master.avatar-alt (예: {name} 기사님 프로필 사진). 이름이 옆에 있어도 비우지 않는다",
+          "fallback": "사진 주소가 없거나 로딩에 실패하면 Avatar.Fallback 으로 이름 첫 글자 이니셜을 같은 48 원 안에 보인다(줄 높이 · 이름 위치 불변). 면 · 글자는 SEED Avatar 기본값",
+          "source": "가안 — 실제 기사님 프로필로 교체 전까지 Unsplash 사진. 출처는 asset-manifest.md 에 기록"
+        }
+      },
+      "tokens": [
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-fg-warning",
+        "--seed-font-size-t4",
+        "--seed-font-size-t6",
+        "--seed-font-weight-bold",
+        "--seed-dimension-x1",
+        "--seed-dimension-x1_5",
+        "--seed-dimension-x2",
+        "--seed-dimension-x4",
+        "--seed-dimension-x5",
+        "--seed-radius-full"
+      ],
+      "usedIn": [
+        "order-detail.measure-scheduled",
+        "order-detail.quote-ready",
+        "order-detail.production",
+        "order-detail.confirm-pending",
+        "order-detail.done",
+        "order-detail.issue-reported",
+        "order-detail.measuring",
+        "order-detail.schedule-confirmed",
+        "order-detail.in-progress"
+      ]
+    },
+    {
+      "name": "AmountRows",
+      "reason": "SEED 에 라벨 왼쪽 · 금액 오른쪽 · 차감 색 · 총액 굵게 · 합계 구분선을 가진 금액 목록이 없다 (List 는 제목 + 상세 구조라 오른쪽 정렬 금액과 합계 행을 지원하지 않음). 실측비 · 시공 결제 · 주문 상세 결제 내역에서 재사용.",
+      "spec": {
+        "structure": "테두리 없는 행(라벨 t5 보조색 왼쪽 · 금액 t5 중간 굵기 오른쪽, 숫자 고정폭, 행 위아래 x3_5) × N → 차감 행(진녹 − + 라벨) → 합계 행(같은 t5 에 굵게 · 라벨도 본문색 굵게 · 위 구분선 1px · 위 x1) — 합계 행은 굵기만 키운다(맨 위 큰 총액과 이중 강조 금지). 부가세 포함은 화면 맨 위 큰 총액 옆 Badge 에 한 번만 둔다. 흰 카드 안에 놓인다.",
+        "props": {
+          "lines": "{label,amount,minus?}[]",
+          "total": "{label,amount}",
+          "vatIncluded": "boolean"
+        },
+        "states": [
+          "default",
+          "recalculating(금액 Skeleton)",
+          "환불 금액 1줄(취소 확인창 cancel-refund-amount · 상태별 값)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-brand-contrast",
+        "--seed-color-stroke-neutral-subtle",
+        "--seed-dimension-x1",
+        "--seed-dimension-x3_5",
+        "--seed-dimension-x4",
+        "--seed-font-size-t5",
+        "--seed-font-weight-medium",
+        "--seed-font-weight-bold"
+      ],
+      "usedIn": [
+        "measure-payment.default",
+        "order-detail.default",
+        "order-detail.payment-pending",
+        "order-detail.measure-scheduled",
+        "order-detail.quote-ready",
+        "order-detail.production",
+        "order-detail.confirm-pending",
+        "order-detail.done",
+        "order-detail.closed",
+        "order-detail.unassigned-24h",
+        "order-detail.issue-reported",
+        "order-detail.measuring",
+        "order-detail.schedule-confirmed",
+        "order-detail.in-progress",
+        "quote-checkout.default",
+        "quote-checkout.pay-error"
+      ]
+    },
+    {
+      "name": "PayBar",
+      "reason": "SEED 에 하단 고정 결제 바(안전영역 포함 · 금액이 들어간 전체 폭 버튼)가 없다. 결제 화면에서 재사용 (ref:toss 052 · 038).",
+      "spec": {
+        "structure": "화면 하단 sticky(position: sticky; bottom: 0, 안전 영역 포함) 흰 바 · 위 모서리만 r6 · 위 구분선 없음 → ActionButton brandSolid large 전체 폭 1개 (문구 '{금액} 결제하기'). 좌우 x5 · 위 x4 · 아래 x4 + 안전 영역. 비활성 시 회색 면(bg-disabled) + 안쪽 1px 선(stroke-neutral-weak) + 한 단계 진한 글자(fg-neutral-subtle), 위치 · 크기는 활성과 같음 (design-rules §4). 480 초과 폭에서는 콘텐츠와 같은 폭(480).",
+        "props": {
+          "label": "string",
+          "disabled": "boolean"
+        },
+        "states": [
+          "enabled",
+          "disabled(동의 전 · 재계산 중)",
+          "pending(처리 중)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-color-bg-brand-solid",
+        "--seed-color-bg-disabled",
+        "--seed-color-stroke-neutral-weak",
+        "--seed-color-fg-neutral-subtle",
+        "--seed-radius-r6",
+        "--seed-dimension-x5",
+        "--seed-dimension-x4",
+        "--seed-dimension-spacing-y-screen-bottom"
+      ],
+      "usedIn": [
+        "measure-payment.default",
+        "quote-checkout.default",
+        "quote-checkout.recalculating",
+        "quote-checkout.pay-error"
+      ]
+    },
+    {
+      "name": "QuestionProgress",
+      "reason": "SEED 에 가로 진행 막대(Progress bar)가 없다 (ProgressCircle 만 있음). 실측 의뢰 질문 단계 위에 둔다. B안은 전체 단계 수만큼 칸으로 나뉜 막대다.",
+      "spec": {
+        "structure": "앱 바 바로 아래, 좌우 x4 · 위 x2 · 전체 단계 수(6)만큼 칸 막대 — 칸 높이 x1_5, 칸 사이 x1_5, 현재 단계까지 진녹 채움 · 나머지 stroke-neutral-muted, 둥근 끝. 막대는 장식이 아니라 위치 표시라 role=progressbar + aria-valuenow 를 둔다. '6단계 중 1단계' 글자는 이 부품이 아니라 아래 가운데 정렬 질문 머리글의 SEED Text(t5 굵게 · 진녹 글자)가 맡는다.",
+        "props": {
+          "current": "number",
+          "total": "number"
+        },
+        "states": [
+          "default"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-brand-solid",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-dimension-x1_5",
+        "--seed-dimension-x2",
+        "--seed-dimension-x4",
+        "--seed-radius-full"
+      ],
+      "usedIn": [
+        "measure-request.default",
+        "measure-request.loading",
+        "measure-request.estimate",
+        "measure-request.schedule",
+        "measure-request.confirm"
+      ]
+    },
+    {
+      "name": "PhotoCompare",
+      "reason": "SEED 에 시공 전 · 후 사진을 나란히 비교하는 부품이 없다. 완료 확인의 핵심 증거 영역.",
+      "spec": {
+        "structure": "2열 그리드 — 열마다 ImageFrame(4:3 · r3) + 아래 라벨('시공 전' · '시공 후', t4 굵게 — t3 는 판단 근거 글에 쓰지 않는다). 흰 카드 안에 놓인다. 사진 탭하면 확대(목업). 사진이 없으면 렌더하지 않고 no-photos 안내로 대체.",
+        "props": {
+          "before": "string[]",
+          "after": "string[]"
+        },
+        "states": [
+          "default",
+          "no-photos(렌더 안 함)"
+        ]
+      },
+      "tokens": [
+        "--seed-radius-r3",
+        "--seed-dimension-x2",
+        "--seed-font-size-t4",
+        "--seed-font-weight-bold",
+        "--seed-color-fg-neutral-muted"
+      ],
+      "usedIn": [
+        "completion-review.default"
+      ]
+    },
+    {
+      "name": "StarRating",
+      "reason": "SEED 에 별점 입력(5단계 + 단계 라벨)이 없다 (ReactionButton 은 좋아요용). 후기 등록의 필수 입력이다. 레퍼런스 cmp-11 의 단계 라벨(아쉬워요~최고예요)을 붙인다.",
+      "spec": {
+        "structure": "별 5개(각 x8 · 터치 영역 x10 이상) — 채움 = 브랜드 진녹 · 빈 별 = 회색. 아래 단계 라벨 t4 굵게(가운데 정렬). 흰 카드 안에 놓인다. 별을 누르기 전에는 [후기 등록] 비활성(ux-08).",
+        "props": {
+          "value": "0..5",
+          "onChange": "fn"
+        },
+        "states": [
+          "empty",
+          "selected"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-brand-solid",
+        "--seed-color-bg-neutral-weak",
+        "--seed-dimension-x8",
+        "--seed-dimension-x10",
+        "--seed-font-size-t4"
+      ],
+      "usedIn": [
+        "completion-review.review"
+      ]
+    },
+    {
+      "name": "SelectTile",
+      "reason": "선택된 타일을 '옅은 진녹 면 + 진녹 2px 선 + 체크'로 보여 주는 SEED 부품이 없다. SEED SelectBox(CheckSelectBox · RadioSelectBox)는 선택선이 `stroke-neutral-contrast`(검정)라 앱 전체 '선택됨 = 진녹 한 가지' 규칙(pv-02)과 어긋나고, Chip 은 위 아이콘 · 제목 · 보조 줄 · 설명을 담는 칸 구조가 없다. SEED RadioGroup / Checkbox 의 입력 동작(키보드 · 접근성)은 그대로 쓰고 겉모양만 입힌다 (시안 b.css 의 .t-opts--tiles · .tb-tile 을 정식 부품으로).",
+      "spec": {
+        "structure": "RadioGroup.Item(단일 선택) 또는 Checkbox(복수 선택)를 감싼 한 칸. layout 3종 — choice: 2열 큰 선택 타일(위 3D 아이콘 88 → 제목 t5 중간 굵기 → 보충 줄 t4 보조색(있을 때만) → 설명 t4 보조색, 안쪽 x4, 모서리 r4, 흰 면, 라디오는 오른쪽 위 x4 같은 자리) / wide: 같은 칸이 2열을 모두 차지(아이콘 56 왼쪽 + 제목 한 줄, 가운데 세로 정렬, 라디오 오른쪽 위 같은 자리) / option: 3열 면 타일(높이 x14, 연회색 면 basement, 가운데 라벨 t5 중간 굵기, 모서리 r3). 선택됨 = 면 bg-brand-weak + 안쪽 2px stroke-brand-solid + (option 은 체크 아이콘, 글자 fg-brand-contrast 굵게, choice 는 제목 굵게). 보충 줄이 없는 칸은 빈 줄을 두지 않고 설명을 제목 바로 아래 붙이며 칸 내용은 위쪽 정렬이다(pv-15). 88 아이콘은 PNG 몸체 왼쪽을 제목 왼쪽 선에 맞춘다(design-rules §14 · pv-16).",
+        "props": {
+          "layout": "choice|wide|option",
+          "multiple": "boolean",
+          "checked": "boolean",
+          "iconSrc": "string?",
+          "title": "string",
+          "alias": "string?",
+          "description": "string?"
+        },
+        "states": [
+          "default",
+          "checked",
+          "pressed",
+          "disabled"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-color-bg-layer-basement",
+        "--seed-color-bg-brand-weak",
+        "--seed-color-stroke-brand-solid",
+        "--seed-color-fg-brand-contrast",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-font-size-t4",
+        "--seed-font-size-t5",
+        "--seed-font-weight-medium",
+        "--seed-font-weight-bold",
+        "--seed-dimension-x1",
+        "--seed-dimension-x0_5",
+        "--seed-dimension-x2",
+        "--seed-dimension-x2_5",
+        "--seed-dimension-x3_5",
+        "--seed-dimension-x4",
+        "--seed-dimension-x14",
+        "--seed-radius-r3",
+        "--seed-radius-r4"
+      ],
+      "usedIn": [
+        "measure-request.default",
+        "measure-request.schedule",
+        "quote-checkout.default",
+        "completion-review.review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "tool": "measure",
+  "tag": "r23-empty",
+  "phase": "audit",
+  "screen": "case-list",
+  "state": "empty",
+  "overlay": null,
+  "url": "/case-list?state=empty",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:f4a6db5673ca0e469d1b9e566fecc064f851961d8e487cfeef87e0aa0ddf6418",
+  "measuredAt": "2026-11-10T06:33:05.097Z",
+  "screenshot": "design/04-build/evidence/r23-empty--case-list--empty--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=show-all-cases]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "text": "전체 사례 보기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 543.5,
+        "width": 358,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralOutline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 563.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 563.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=case-filters] button",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "전체",
+      "disabled": false,
+      "rect": {
+        "x": -374,
+        "y": 64,
+        "width": 52.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": -368,
+            "y": 82
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": -317.8,
+            "y": 82
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=case-filters] button",
+      "index": 1,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "퍼펙트 슬라이딩",
+      "disabled": false,
+      "rect": {
+        "x": -313.8,
+        "y": 64,
+        "width": 116.1,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": -307.8,
+            "y": 82
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": -193.7,
+            "y": 82
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=case-filters] button",
+      "index": 2,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "2연동 슬라이딩",
+      "disabled": false,
+      "rect": {
+        "x": -189.7,
+        "y": 64,
+        "width": 112.3,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": -183.7,
+            "y": 82
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": -73.3,
+            "y": 82
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=case-filters] button",
+      "index": 3,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "양개 슬라이딩",
+      "disabled": false,
+      "rect": {
+        "x": -69.3,
+        "y": 64,
+        "width": 104,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": -63.3,
+            "y": 82
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 38.7,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=case-filters] button",
+      "index": 4,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "포켓",
+      "disabled": false,
+      "rect": {
+        "x": 42.7,
+        "y": 64,
+        "width": 52.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 48.7,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 38.7,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=case-filters] button",
+      "index": 5,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "행거",
+      "disabled": false,
+      "rect": {
+        "x": 102.9,
+        "y": 64,
+        "width": 52.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 108.9,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 98.9,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=case-filters] button",
+      "index": 6,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "폴딩",
+      "disabled": false,
+      "rect": {
+        "x": 163.1,
+        "y": 64,
+        "width": 52.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 169.1,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 159.1,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=case-filters] button",
+      "index": 7,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "피벗",
+      "disabled": false,
+      "rect": {
+        "x": 223.3,
+        "y": 64,
+        "width": 74.2,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgb(237, 246, 235)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(237, 246, 235)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 229.3,
+            "y": 82
+          },
+          "rgb": "rgb(237, 246, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 219.3,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.42,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=case-filters] button",
+      "index": 8,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "여닫이",
+      "disabled": false,
+      "rect": {
+        "x": 305.5,
+        "y": 64,
+        "width": 64.3,
+        "height": 36
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 311.5,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 301.5,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

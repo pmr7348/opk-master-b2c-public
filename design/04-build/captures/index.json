@@ -1,0 +1,2295 @@
+{
+  "codeHash": "sha256:4a6bc62bf9243e8160290a26ab9ccacb8702707bf47b50e2909054051bd7e590",
+  "capturedAt": "2026-11-24T08:29:55.779Z",
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "baseUrl": "http://localhost:5412",
+  "captures": [
+    {
+      "screen": "measure-request",
+      "state": "default",
+      "url": "/measure-request?state=default",
+      "file": "design/04-build/captures/measure-request--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "door-preselected",
+      "url": "/measure-request?state=door-preselected",
+      "file": "design/04-build/captures/measure-request--door-preselected.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "step-width",
+      "url": "/measure-request?state=step-width",
+      "file": "design/04-build/captures/measure-request--step-width.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "step-sidewall",
+      "url": "/measure-request?state=step-sidewall",
+      "file": "design/04-build/captures/measure-request--step-sidewall.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "step-sidewall",
+      "overlay": "exit-confirm-dialog",
+      "kind": "dialog",
+      "url": "/measure-request?state=step-sidewall",
+      "file": "design/04-build/captures/measure-request--step-sidewall--exit-confirm-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "step-ceiling",
+      "url": "/measure-request?state=step-ceiling",
+      "file": "design/04-build/captures/measure-request--step-ceiling.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "step-wallwork",
+      "url": "/measure-request?state=step-wallwork",
+      "file": "design/04-build/captures/measure-request--step-wallwork.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "door-recommended",
+      "url": "/measure-request?state=door-recommended",
+      "file": "design/04-build/captures/measure-request--door-recommended.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "door-picked",
+      "url": "/measure-request?state=door-picked",
+      "file": "design/04-build/captures/measure-request--door-picked.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "door-fit-ok",
+      "url": "/measure-request?state=door-fit-ok",
+      "file": "design/04-build/captures/measure-request--door-fit-ok.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "door-fit-hard",
+      "url": "/measure-request?state=door-fit-hard",
+      "file": "design/04-build/captures/measure-request--door-fit-hard.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "door-fit-unsure",
+      "url": "/measure-request?state=door-fit-unsure",
+      "file": "design/04-build/captures/measure-request--door-fit-unsure.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "step-existing",
+      "url": "/measure-request?state=step-existing",
+      "file": "design/04-build/captures/measure-request--step-existing.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "step-address",
+      "url": "/measure-request?state=step-address",
+      "file": "design/04-build/captures/measure-request--step-address.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "step-address",
+      "overlay": "exit-confirm-dialog",
+      "kind": "dialog",
+      "url": "/measure-request?state=step-address",
+      "file": "design/04-build/captures/measure-request--step-address--exit-confirm-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "step-extra",
+      "url": "/measure-request?state=step-extra",
+      "file": "design/04-build/captures/measure-request--step-extra.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "loading",
+      "url": "/measure-request?state=loading",
+      "file": "design/04-build/captures/measure-request--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "estimate",
+      "url": "/measure-request?state=estimate",
+      "file": "design/04-build/captures/measure-request--estimate.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "estimate-unsure",
+      "url": "/measure-request?state=estimate-unsure",
+      "file": "design/04-build/captures/measure-request--estimate-unsure.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "schedule",
+      "url": "/measure-request?state=schedule",
+      "file": "design/04-build/captures/measure-request--schedule.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "confirm",
+      "url": "/measure-request?state=confirm",
+      "file": "design/04-build/captures/measure-request--confirm.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "error",
+      "url": "/measure-request?state=error",
+      "file": "design/04-build/captures/measure-request--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "out-of-area",
+      "url": "/measure-request?state=out-of-area",
+      "file": "design/04-build/captures/measure-request--out-of-area.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "out-of-area",
+      "overlay": "open-alert-toast",
+      "kind": "toast",
+      "url": "/measure-request?state=out-of-area",
+      "file": "design/04-build/captures/measure-request--out-of-area--open-alert-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "out-of-area-applied",
+      "url": "/measure-request?state=out-of-area-applied",
+      "file": "design/04-build/captures/measure-request--out-of-area-applied.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "login-method-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--login-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "sms-verify-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--sms-verify-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "sms-code-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--sms-code-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "sms-verify-error",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--sms-verify-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "signup-terms-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--signup-terms-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "signup-name-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--signup-name-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "kakao-terms-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--kakao-terms-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "payment-method-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--payment-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "overlay": "account-linked-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=default",
+      "file": "design/04-build/captures/measure-payment--default--account-linked-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "wallet-insufficient",
+      "url": "/measure-payment?state=wallet-insufficient",
+      "file": "design/04-build/captures/measure-payment--wallet-insufficient.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "existing-member",
+      "url": "/measure-payment?state=existing-member",
+      "file": "design/04-build/captures/measure-payment--existing-member.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "existing-member",
+      "overlay": "existing-kakao-sms-verify-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=existing-member",
+      "file": "design/04-build/captures/measure-payment--existing-member--existing-kakao-sms-verify-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "existing-member",
+      "overlay": "existing-kakao-sms-code-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=existing-member",
+      "file": "design/04-build/captures/measure-payment--existing-member--existing-kakao-sms-code-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "name-saving",
+      "url": "/measure-payment?state=name-saving",
+      "file": "design/04-build/captures/measure-payment--name-saving.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "name-saving",
+      "overlay": "signup-name-sheet-saving",
+      "kind": "sheet",
+      "url": "/measure-payment?state=name-saving",
+      "file": "design/04-build/captures/measure-payment--name-saving--signup-name-sheet-saving.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "name-save-error",
+      "url": "/measure-payment?state=name-save-error",
+      "file": "design/04-build/captures/measure-payment--name-save-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "name-save-error",
+      "overlay": "signup-name-sheet-error",
+      "kind": "sheet",
+      "url": "/measure-payment?state=name-save-error",
+      "file": "design/04-build/captures/measure-payment--name-save-error--signup-name-sheet-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "loading",
+      "url": "/measure-payment?state=loading",
+      "file": "design/04-build/captures/measure-payment--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "error",
+      "url": "/measure-payment?state=error",
+      "file": "design/04-build/captures/measure-payment--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "error",
+      "overlay": "payment-method-sheet",
+      "kind": "sheet",
+      "url": "/measure-payment?state=error",
+      "file": "design/04-build/captures/measure-payment--error--payment-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "default",
+      "url": "/order-detail?state=default",
+      "file": "design/04-build/captures/order-detail--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "default",
+      "overlay": "cancel-refund-dialog",
+      "kind": "dialog",
+      "url": "/order-detail?state=default",
+      "file": "design/04-build/captures/order-detail--default--cancel-refund-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "default-notif-off",
+      "url": "/order-detail?state=default-notif-off",
+      "file": "design/04-build/captures/order-detail--default-notif-off.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "default-notif-off",
+      "overlay": "cancel-refund-dialog-notif-off",
+      "kind": "dialog",
+      "url": "/order-detail?state=default-notif-off",
+      "file": "design/04-build/captures/order-detail--default-notif-off--cancel-refund-dialog-notif-off.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "payment-pending",
+      "url": "/order-detail?state=payment-pending",
+      "file": "design/04-build/captures/order-detail--payment-pending.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "payment-pending",
+      "overlay": "cancel-refund-dialog-payment-pending",
+      "kind": "dialog",
+      "url": "/order-detail?state=payment-pending",
+      "file": "design/04-build/captures/order-detail--payment-pending--cancel-refund-dialog-payment-pending.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "measure-scheduled",
+      "url": "/order-detail?state=measure-scheduled",
+      "file": "design/04-build/captures/order-detail--measure-scheduled.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "measure-scheduled",
+      "overlay": "cancel-refund-dialog-measure-scheduled",
+      "kind": "dialog",
+      "url": "/order-detail?state=measure-scheduled",
+      "file": "design/04-build/captures/order-detail--measure-scheduled--cancel-refund-dialog-measure-scheduled.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "quote-ready",
+      "url": "/order-detail?state=quote-ready",
+      "file": "design/04-build/captures/order-detail--quote-ready.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "quote-ready",
+      "overlay": "cancel-refund-dialog-quote-ready",
+      "kind": "dialog",
+      "url": "/order-detail?state=quote-ready",
+      "file": "design/04-build/captures/order-detail--quote-ready--cancel-refund-dialog-quote-ready.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "production",
+      "url": "/order-detail?state=production",
+      "file": "design/04-build/captures/order-detail--production.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "production",
+      "overlay": "cancel-refund-dialog-production",
+      "kind": "dialog",
+      "url": "/order-detail?state=production",
+      "file": "design/04-build/captures/order-detail--production--cancel-refund-dialog-production.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-pick",
+      "url": "/order-detail?state=schedule-pick",
+      "file": "design/04-build/captures/order-detail--schedule-pick.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-pick",
+      "overlay": "install-slot-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=schedule-pick",
+      "file": "design/04-build/captures/order-detail--schedule-pick--install-slot-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-pick",
+      "overlay": "install-slot-confirmed-toast",
+      "kind": "toast",
+      "url": "/order-detail?state=schedule-pick",
+      "file": "design/04-build/captures/order-detail--schedule-pick--install-slot-confirmed-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-pick",
+      "overlay": "cancel-refund-dialog-schedule-pick",
+      "kind": "dialog",
+      "url": "/order-detail?state=schedule-pick",
+      "file": "design/04-build/captures/order-detail--schedule-pick--cancel-refund-dialog-schedule-pick.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-pick",
+      "overlay": "install-slot-none-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=schedule-pick",
+      "file": "design/04-build/captures/order-detail--schedule-pick--install-slot-none-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-pick",
+      "overlay": "install-slot-none-requested-toast",
+      "kind": "toast",
+      "url": "/order-detail?state=schedule-pick",
+      "file": "design/04-build/captures/order-detail--schedule-pick--install-slot-none-requested-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "measuring",
+      "url": "/order-detail?state=measuring",
+      "file": "design/04-build/captures/order-detail--measuring.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "measuring",
+      "overlay": "cancel-refund-dialog-measuring",
+      "kind": "dialog",
+      "url": "/order-detail?state=measuring",
+      "file": "design/04-build/captures/order-detail--measuring--cancel-refund-dialog-measuring.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-confirmed",
+      "url": "/order-detail?state=schedule-confirmed",
+      "file": "design/04-build/captures/order-detail--schedule-confirmed.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-confirmed",
+      "overlay": "cancel-refund-dialog-schedule-confirmed",
+      "kind": "dialog",
+      "url": "/order-detail?state=schedule-confirmed",
+      "file": "design/04-build/captures/order-detail--schedule-confirmed--cancel-refund-dialog-schedule-confirmed.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-confirmed",
+      "overlay": "install-change-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=schedule-confirmed",
+      "file": "design/04-build/captures/order-detail--schedule-confirmed--install-change-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-confirmed",
+      "overlay": "install-change-requested-toast",
+      "kind": "toast",
+      "url": "/order-detail?state=schedule-confirmed",
+      "file": "design/04-build/captures/order-detail--schedule-confirmed--install-change-requested-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "in-progress",
+      "url": "/order-detail?state=in-progress",
+      "file": "design/04-build/captures/order-detail--in-progress.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "in-progress",
+      "overlay": "customer-support-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=in-progress",
+      "file": "design/04-build/captures/order-detail--in-progress--customer-support-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "confirm-pending",
+      "url": "/order-detail?state=confirm-pending",
+      "file": "design/04-build/captures/order-detail--confirm-pending.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done",
+      "url": "/order-detail?state=done",
+      "file": "design/04-build/captures/order-detail--done.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done",
+      "overlay": "warranty-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=done",
+      "file": "design/04-build/captures/order-detail--done--warranty-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-pending",
+      "url": "/order-detail?state=done-review-pending",
+      "file": "design/04-build/captures/order-detail--done-review-pending.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-pending",
+      "overlay": "unpublish-confirm-dialog",
+      "kind": "dialog",
+      "url": "/order-detail?state=done-review-pending",
+      "file": "design/04-build/captures/order-detail--done-review-pending--unpublish-confirm-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-pending",
+      "overlay": "unpublished-toast",
+      "kind": "toast",
+      "url": "/order-detail?state=done-review-pending",
+      "file": "design/04-build/captures/order-detail--done-review-pending--unpublished-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-pending",
+      "overlay": "warranty-sheet-review-pending",
+      "kind": "sheet",
+      "url": "/order-detail?state=done-review-pending",
+      "file": "design/04-build/captures/order-detail--done-review-pending--warranty-sheet-review-pending.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-published",
+      "url": "/order-detail?state=done-review-published",
+      "file": "design/04-build/captures/order-detail--done-review-published.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-published",
+      "overlay": "unpublish-confirm-dialog",
+      "kind": "dialog",
+      "url": "/order-detail?state=done-review-published",
+      "file": "design/04-build/captures/order-detail--done-review-published--unpublish-confirm-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-published",
+      "overlay": "unpublished-toast",
+      "kind": "toast",
+      "url": "/order-detail?state=done-review-published",
+      "file": "design/04-build/captures/order-detail--done-review-published--unpublished-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-published",
+      "overlay": "warranty-sheet-review-published",
+      "kind": "sheet",
+      "url": "/order-detail?state=done-review-published",
+      "file": "design/04-build/captures/order-detail--done-review-published--warranty-sheet-review-published.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-private",
+      "url": "/order-detail?state=done-review-private",
+      "file": "design/04-build/captures/order-detail--done-review-private.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done-review-private",
+      "overlay": "warranty-sheet-review-private",
+      "kind": "sheet",
+      "url": "/order-detail?state=done-review-private",
+      "file": "design/04-build/captures/order-detail--done-review-private--warranty-sheet-review-private.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "as-requested",
+      "url": "/order-detail?state=as-requested",
+      "file": "design/04-build/captures/order-detail--as-requested.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "as-requested",
+      "overlay": "warranty-sheet-as-requested",
+      "kind": "sheet",
+      "url": "/order-detail?state=as-requested",
+      "file": "design/04-build/captures/order-detail--as-requested--warranty-sheet-as-requested.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "closed",
+      "url": "/order-detail?state=closed",
+      "file": "design/04-build/captures/order-detail--closed.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "closed",
+      "overlay": "customer-support-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=closed",
+      "file": "design/04-build/captures/order-detail--closed--customer-support-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "cancelled",
+      "url": "/order-detail?state=cancelled",
+      "file": "design/04-build/captures/order-detail--cancelled.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "cancelled",
+      "overlay": "customer-support-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=cancelled",
+      "file": "design/04-build/captures/order-detail--cancelled--customer-support-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "unassigned-24h",
+      "url": "/order-detail?state=unassigned-24h",
+      "file": "design/04-build/captures/order-detail--unassigned-24h.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "unassigned-24h",
+      "overlay": "change-date-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=unassigned-24h",
+      "file": "design/04-build/captures/order-detail--unassigned-24h--change-date-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "unassigned-24h",
+      "overlay": "refund-confirm-dialog",
+      "kind": "dialog",
+      "url": "/order-detail?state=unassigned-24h",
+      "file": "design/04-build/captures/order-detail--unassigned-24h--refund-confirm-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "issue-reported",
+      "url": "/order-detail?state=issue-reported",
+      "file": "design/04-build/captures/order-detail--issue-reported.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "issue-reported",
+      "overlay": "customer-support-sheet",
+      "kind": "sheet",
+      "url": "/order-detail?state=issue-reported",
+      "file": "design/04-build/captures/order-detail--issue-reported--customer-support-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "loading",
+      "url": "/order-detail?state=loading",
+      "file": "design/04-build/captures/order-detail--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-change-requested",
+      "url": "/order-detail?state=schedule-change-requested",
+      "file": "design/04-build/captures/order-detail--schedule-change-requested.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-change-requested",
+      "overlay": "cancel-refund-dialog-schedule-change-requested",
+      "kind": "dialog",
+      "url": "/order-detail?state=schedule-change-requested",
+      "file": "design/04-build/captures/order-detail--schedule-change-requested--cancel-refund-dialog-schedule-change-requested.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "error",
+      "url": "/order-detail?state=error",
+      "file": "design/04-build/captures/order-detail--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "default",
+      "url": "/quote-checkout?state=default",
+      "file": "design/04-build/captures/quote-checkout--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "default",
+      "overlay": "decline-reason-sheet",
+      "kind": "sheet",
+      "url": "/quote-checkout?state=default",
+      "file": "design/04-build/captures/quote-checkout--default--decline-reason-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "default",
+      "overlay": "payment-method-sheet",
+      "kind": "sheet",
+      "url": "/quote-checkout?state=default",
+      "file": "design/04-build/captures/quote-checkout--default--payment-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "recalculating",
+      "url": "/quote-checkout?state=recalculating",
+      "file": "design/04-build/captures/quote-checkout--recalculating.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "loading",
+      "url": "/quote-checkout?state=loading",
+      "file": "design/04-build/captures/quote-checkout--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "paying",
+      "url": "/quote-checkout?state=paying",
+      "file": "design/04-build/captures/quote-checkout--paying.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "pay-error",
+      "url": "/quote-checkout?state=pay-error",
+      "file": "design/04-build/captures/quote-checkout--pay-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "pay-error",
+      "overlay": "payment-method-sheet",
+      "kind": "sheet",
+      "url": "/quote-checkout?state=pay-error",
+      "file": "design/04-build/captures/quote-checkout--pay-error--payment-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "wallet-insufficient",
+      "url": "/quote-checkout?state=wallet-insufficient",
+      "file": "design/04-build/captures/quote-checkout--wallet-insufficient.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "expired",
+      "url": "/quote-checkout?state=expired",
+      "file": "design/04-build/captures/quote-checkout--expired.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "error",
+      "url": "/quote-checkout?state=error",
+      "file": "design/04-build/captures/quote-checkout--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "default",
+      "url": "/completion-review?state=default",
+      "file": "design/04-build/captures/completion-review--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "default",
+      "overlay": "issue-report-sheet",
+      "kind": "sheet",
+      "url": "/completion-review?state=default",
+      "file": "design/04-build/captures/completion-review--default--issue-report-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "default",
+      "overlay": "issue-reported-toast",
+      "kind": "toast",
+      "url": "/completion-review?state=default",
+      "file": "design/04-build/captures/completion-review--default--issue-reported-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "default",
+      "overlay": "deposit-info-sheet",
+      "kind": "sheet",
+      "url": "/completion-review?state=default",
+      "file": "design/04-build/captures/completion-review--default--deposit-info-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "no-photos",
+      "url": "/completion-review?state=no-photos",
+      "file": "design/04-build/captures/completion-review--no-photos.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "no-photos",
+      "overlay": "issue-report-sheet-no-photos",
+      "kind": "sheet",
+      "url": "/completion-review?state=no-photos",
+      "file": "design/04-build/captures/completion-review--no-photos--issue-report-sheet-no-photos.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "no-photos",
+      "overlay": "deposit-info-sheet-no-photos",
+      "kind": "sheet",
+      "url": "/completion-review?state=no-photos",
+      "file": "design/04-build/captures/completion-review--no-photos--deposit-info-sheet-no-photos.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "review",
+      "url": "/completion-review?state=review",
+      "file": "design/04-build/captures/completion-review--review.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "review",
+      "overlay": "privacy-guide-sheet",
+      "kind": "sheet",
+      "url": "/completion-review?state=review",
+      "file": "design/04-build/captures/completion-review--review--privacy-guide-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "review",
+      "overlay": "review-submitted-toast",
+      "kind": "toast",
+      "url": "/completion-review?state=review",
+      "file": "design/04-build/captures/completion-review--review--review-submitted-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "review",
+      "overlay": "review-private-saved-toast",
+      "kind": "toast",
+      "url": "/completion-review?state=review",
+      "file": "design/04-build/captures/completion-review--review--review-private-saved-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "loading",
+      "url": "/completion-review?state=loading",
+      "file": "design/04-build/captures/completion-review--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "error",
+      "url": "/completion-review?state=error",
+      "file": "design/04-build/captures/completion-review--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "default",
+      "url": "/home?state=default",
+      "file": "design/04-build/captures/home--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "default",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/home?state=default",
+      "file": "design/04-build/captures/home--default--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "default",
+      "overlay": "case-detail-sheet-example",
+      "kind": "sheet",
+      "url": "/home?state=default",
+      "file": "design/04-build/captures/home--default--case-detail-sheet-example.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "multiple",
+      "url": "/home?state=multiple",
+      "file": "design/04-build/captures/home--multiple.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "multiple",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/home?state=multiple",
+      "file": "design/04-build/captures/home--multiple--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "no-order",
+      "url": "/home?state=no-order",
+      "file": "design/04-build/captures/home--no-order.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "no-order",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/home?state=no-order",
+      "file": "design/04-build/captures/home--no-order--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "logged-out",
+      "url": "/home?state=logged-out",
+      "file": "design/04-build/captures/home--logged-out.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "logged-out",
+      "overlay": "login-method-sheet",
+      "kind": "sheet",
+      "url": "/home?state=logged-out",
+      "file": "design/04-build/captures/home--logged-out--login-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "logged-out",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/home?state=logged-out",
+      "file": "design/04-build/captures/home--logged-out--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "loading",
+      "url": "/home?state=loading",
+      "file": "design/04-build/captures/home--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "home",
+      "state": "error",
+      "url": "/home?state=error",
+      "file": "design/04-build/captures/home--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "default",
+      "url": "/case-list?state=default",
+      "file": "design/04-build/captures/case-list--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "default",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/case-list?state=default",
+      "file": "design/04-build/captures/case-list--default--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "default",
+      "overlay": "case-detail-sheet-example",
+      "kind": "sheet",
+      "url": "/case-list?state=default",
+      "file": "design/04-build/captures/case-list--default--case-detail-sheet-example.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "filtered",
+      "url": "/case-list?state=filtered",
+      "file": "design/04-build/captures/case-list--filtered.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "filtered",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/case-list?state=filtered",
+      "file": "design/04-build/captures/case-list--filtered--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "from-measure",
+      "url": "/case-list?state=from-measure",
+      "file": "design/04-build/captures/case-list--from-measure.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "from-measure",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/case-list?state=from-measure",
+      "file": "design/04-build/captures/case-list--from-measure--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "from-door",
+      "url": "/case-list?state=from-door",
+      "file": "design/04-build/captures/case-list--from-door.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "from-door",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/case-list?state=from-door",
+      "file": "design/04-build/captures/case-list--from-door--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "loading",
+      "url": "/case-list?state=loading",
+      "file": "design/04-build/captures/case-list--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "empty",
+      "url": "/case-list?state=empty",
+      "file": "design/04-build/captures/case-list--empty.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "case-list",
+      "state": "error",
+      "url": "/case-list?state=error",
+      "file": "design/04-build/captures/case-list--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "door-detail",
+      "state": "default",
+      "url": "/door-detail?state=default",
+      "file": "design/04-build/captures/door-detail--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "door-detail",
+      "state": "default",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/door-detail?state=default",
+      "file": "design/04-build/captures/door-detail--default--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "door-detail",
+      "state": "icon-open",
+      "url": "/door-detail?state=icon-open",
+      "file": "design/04-build/captures/door-detail--icon-open.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "door-detail",
+      "state": "cases-many",
+      "url": "/door-detail?state=cases-many",
+      "file": "design/04-build/captures/door-detail--cases-many.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "door-detail",
+      "state": "cases-many",
+      "overlay": "case-detail-sheet",
+      "kind": "sheet",
+      "url": "/door-detail?state=cases-many",
+      "file": "design/04-build/captures/door-detail--cases-many--case-detail-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "door-detail",
+      "state": "loading",
+      "url": "/door-detail?state=loading",
+      "file": "design/04-build/captures/door-detail--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "door-detail",
+      "state": "error",
+      "url": "/door-detail?state=error",
+      "file": "design/04-build/captures/door-detail--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-orders",
+      "state": "default",
+      "url": "/my-orders?state=default",
+      "file": "design/04-build/captures/my-orders--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-orders",
+      "state": "finished",
+      "url": "/my-orders?state=finished",
+      "file": "design/04-build/captures/my-orders--finished.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-orders",
+      "state": "empty",
+      "url": "/my-orders?state=empty",
+      "file": "design/04-build/captures/my-orders--empty.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-orders",
+      "state": "logged-out",
+      "url": "/my-orders?state=logged-out",
+      "file": "design/04-build/captures/my-orders--logged-out.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-orders",
+      "state": "logged-out",
+      "overlay": "login-method-sheet",
+      "kind": "sheet",
+      "url": "/my-orders?state=logged-out",
+      "file": "design/04-build/captures/my-orders--logged-out--login-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-orders",
+      "state": "loading",
+      "url": "/my-orders?state=loading",
+      "file": "design/04-build/captures/my-orders--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my-orders",
+      "state": "error",
+      "url": "/my-orders?state=error",
+      "file": "design/04-build/captures/my-orders--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "default",
+      "url": "/issue-result?state=default",
+      "file": "design/04-build/captures/issue-result--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "reviewing",
+      "url": "/issue-result?state=reviewing",
+      "file": "design/04-build/captures/issue-result--reviewing.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "revisit",
+      "url": "/issue-result?state=revisit",
+      "file": "design/04-build/captures/issue-result--revisit.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "revisit",
+      "overlay": "revisit-slot-sheet",
+      "kind": "sheet",
+      "url": "/issue-result?state=revisit",
+      "file": "design/04-build/captures/issue-result--revisit--revisit-slot-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "revisit",
+      "overlay": "revisit-confirmed-toast",
+      "kind": "toast",
+      "url": "/issue-result?state=revisit",
+      "file": "design/04-build/captures/issue-result--revisit--revisit-confirmed-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "compensation",
+      "url": "/issue-result?state=compensation",
+      "file": "design/04-build/captures/issue-result--compensation.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "compensation",
+      "overlay": "compensation-method-sheet",
+      "kind": "sheet",
+      "url": "/issue-result?state=compensation",
+      "file": "design/04-build/captures/issue-result--compensation--compensation-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "compensation",
+      "overlay": "compensation-received-toast",
+      "kind": "toast",
+      "url": "/issue-result?state=compensation",
+      "file": "design/04-build/captures/issue-result--compensation--compensation-received-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "compensation-received",
+      "url": "/issue-result?state=compensation-received",
+      "file": "design/04-build/captures/issue-result--compensation-received.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "rejected",
+      "url": "/issue-result?state=rejected",
+      "file": "design/04-build/captures/issue-result--rejected.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "rejected",
+      "overlay": "appeal-sheet",
+      "kind": "sheet",
+      "url": "/issue-result?state=rejected",
+      "file": "design/04-build/captures/issue-result--rejected--appeal-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "rejected",
+      "overlay": "appeal-submitted-toast",
+      "kind": "toast",
+      "url": "/issue-result?state=rejected",
+      "file": "design/04-build/captures/issue-result--rejected--appeal-submitted-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "appeal",
+      "url": "/issue-result?state=appeal",
+      "file": "design/04-build/captures/issue-result--appeal.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "appeal-rejected",
+      "url": "/issue-result?state=appeal-rejected",
+      "file": "design/04-build/captures/issue-result--appeal-rejected.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "appeal-rejected",
+      "overlay": "customer-support-sheet",
+      "kind": "sheet",
+      "url": "/issue-result?state=appeal-rejected",
+      "file": "design/04-build/captures/issue-result--appeal-rejected--customer-support-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "loading",
+      "url": "/issue-result?state=loading",
+      "file": "design/04-build/captures/issue-result--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "issue-result",
+      "state": "error",
+      "url": "/issue-result?state=error",
+      "file": "design/04-build/captures/issue-result--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "default",
+      "url": "/as-request?state=default",
+      "file": "design/04-build/captures/as-request--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "default",
+      "overlay": "as-slot-sheet",
+      "kind": "sheet",
+      "url": "/as-request?state=default",
+      "file": "design/04-build/captures/as-request--default--as-slot-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "default",
+      "overlay": "as-leave-dialog",
+      "kind": "dialog",
+      "url": "/as-request?state=default",
+      "file": "design/04-build/captures/as-request--default--as-leave-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "out-of-warranty",
+      "url": "/as-request?state=out-of-warranty",
+      "file": "design/04-build/captures/as-request--out-of-warranty.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "out-of-warranty",
+      "overlay": "payment-method-sheet",
+      "kind": "sheet",
+      "url": "/as-request?state=out-of-warranty",
+      "file": "design/04-build/captures/as-request--out-of-warranty--payment-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "paying",
+      "url": "/as-request?state=paying",
+      "file": "design/04-build/captures/as-request--paying.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "pay-error",
+      "url": "/as-request?state=pay-error",
+      "file": "design/04-build/captures/as-request--pay-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "wallet-insufficient",
+      "url": "/as-request?state=wallet-insufficient",
+      "file": "design/04-build/captures/as-request--wallet-insufficient.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "submitted",
+      "url": "/as-request?state=submitted",
+      "file": "design/04-build/captures/as-request--submitted.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "submitted-paid",
+      "url": "/as-request?state=submitted-paid",
+      "file": "design/04-build/captures/as-request--submitted-paid.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "status",
+      "url": "/as-request?state=status",
+      "file": "design/04-build/captures/as-request--status.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "loading",
+      "url": "/as-request?state=loading",
+      "file": "design/04-build/captures/as-request--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "as-request",
+      "state": "error",
+      "url": "/as-request?state=error",
+      "file": "design/04-build/captures/as-request--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "default",
+      "url": "/chat?state=default",
+      "file": "design/04-build/captures/chat--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "default",
+      "overlay": "photo-attach-sheet",
+      "kind": "sheet",
+      "url": "/chat?state=default",
+      "file": "design/04-build/captures/chat--default--photo-attach-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "empty",
+      "url": "/chat?state=empty",
+      "file": "design/04-build/captures/chat--empty.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "number-warning",
+      "url": "/chat?state=number-warning",
+      "file": "design/04-build/captures/chat--number-warning.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "number-warning",
+      "overlay": "number-warning-toast",
+      "kind": "toast",
+      "url": "/chat?state=number-warning",
+      "file": "design/04-build/captures/chat--number-warning--number-warning-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "closed",
+      "url": "/chat?state=closed",
+      "file": "design/04-build/captures/chat--closed.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "closed",
+      "overlay": "customer-support-sheet",
+      "kind": "sheet",
+      "url": "/chat?state=closed",
+      "file": "design/04-build/captures/chat--closed--customer-support-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "loading",
+      "url": "/chat?state=loading",
+      "file": "design/04-build/captures/chat--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "chat",
+      "state": "error",
+      "url": "/chat?state=error",
+      "file": "design/04-build/captures/chat--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "masked-call",
+      "state": "default",
+      "url": "/masked-call?state=default",
+      "file": "design/04-build/captures/masked-call--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "masked-call",
+      "state": "connecting",
+      "url": "/masked-call?state=connecting",
+      "file": "design/04-build/captures/masked-call--connecting.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "masked-call",
+      "state": "out-of-hours",
+      "url": "/masked-call?state=out-of-hours",
+      "file": "design/04-build/captures/masked-call--out-of-hours.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "masked-call",
+      "state": "error",
+      "url": "/masked-call?state=error",
+      "file": "design/04-build/captures/masked-call--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "default",
+      "url": "/my?state=default",
+      "file": "design/04-build/captures/my--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "default",
+      "overlay": "logout-dialog",
+      "kind": "dialog",
+      "url": "/my?state=default",
+      "file": "design/04-build/captures/my--default--logout-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "default",
+      "overlay": "customer-support-sheet",
+      "kind": "sheet",
+      "url": "/my?state=default",
+      "file": "design/04-build/captures/my--default--customer-support-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "default",
+      "overlay": "customer-support-sheet-test-notice",
+      "kind": "sheet",
+      "url": "/my?state=default",
+      "file": "design/04-build/captures/my--default--customer-support-sheet-test-notice.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "logged-out",
+      "url": "/my?state=logged-out",
+      "file": "design/04-build/captures/my--logged-out.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "logged-out",
+      "overlay": "login-method-sheet",
+      "kind": "sheet",
+      "url": "/my?state=logged-out",
+      "file": "design/04-build/captures/my--logged-out--login-method-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "logged-out",
+      "overlay": "customer-support-sheet",
+      "kind": "sheet",
+      "url": "/my?state=logged-out",
+      "file": "design/04-build/captures/my--logged-out--customer-support-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "support-after-hours",
+      "url": "/my?state=support-after-hours",
+      "file": "design/04-build/captures/my--support-after-hours.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "support-after-hours",
+      "overlay": "customer-support-sheet-after-hours",
+      "kind": "sheet",
+      "url": "/my?state=support-after-hours",
+      "file": "design/04-build/captures/my--support-after-hours--customer-support-sheet-after-hours.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "loading",
+      "url": "/my?state=loading",
+      "file": "design/04-build/captures/my--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "my",
+      "state": "error",
+      "url": "/my?state=error",
+      "file": "design/04-build/captures/my--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "profile-edit",
+      "state": "default",
+      "url": "/profile-edit?state=default",
+      "file": "design/04-build/captures/profile-edit--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "profile-edit",
+      "state": "default",
+      "overlay": "profile-saved-toast",
+      "kind": "toast",
+      "url": "/profile-edit?state=default",
+      "file": "design/04-build/captures/profile-edit--default--profile-saved-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "profile-edit",
+      "state": "default",
+      "overlay": "profile-leave-dialog",
+      "kind": "dialog",
+      "url": "/profile-edit?state=default",
+      "file": "design/04-build/captures/profile-edit--default--profile-leave-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "profile-edit",
+      "state": "default",
+      "overlay": "address-search-sheet",
+      "kind": "sheet",
+      "url": "/profile-edit?state=default",
+      "file": "design/04-build/captures/profile-edit--default--address-search-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "profile-edit",
+      "state": "reauth",
+      "url": "/profile-edit?state=reauth",
+      "file": "design/04-build/captures/profile-edit--reauth.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "profile-edit",
+      "state": "reauth",
+      "overlay": "reauth-error-toast",
+      "kind": "toast",
+      "url": "/profile-edit?state=reauth",
+      "file": "design/04-build/captures/profile-edit--reauth--reauth-error-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "profile-edit",
+      "state": "loading",
+      "url": "/profile-edit?state=loading",
+      "file": "design/04-build/captures/profile-edit--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "profile-edit",
+      "state": "error",
+      "url": "/profile-edit?state=error",
+      "file": "design/04-build/captures/profile-edit--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notification-settings",
+      "state": "default",
+      "url": "/notification-settings?state=default",
+      "file": "design/04-build/captures/notification-settings--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notification-settings",
+      "state": "default",
+      "overlay": "order-notify-locked-toast",
+      "kind": "toast",
+      "url": "/notification-settings?state=default",
+      "file": "design/04-build/captures/notification-settings--default--order-notify-locked-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notification-settings",
+      "state": "loading",
+      "url": "/notification-settings?state=loading",
+      "file": "design/04-build/captures/notification-settings--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notification-settings",
+      "state": "error",
+      "url": "/notification-settings?state=error",
+      "file": "design/04-build/captures/notification-settings--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notification-settings",
+      "state": "save-error",
+      "url": "/notification-settings?state=save-error",
+      "file": "design/04-build/captures/notification-settings--save-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "notification-settings",
+      "state": "save-error",
+      "overlay": "toggle-save-error-toast",
+      "kind": "toast",
+      "url": "/notification-settings?state=save-error",
+      "file": "design/04-build/captures/notification-settings--save-error--toggle-save-error-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "default",
+      "url": "/wallet?state=default",
+      "file": "design/04-build/captures/wallet--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "default",
+      "overlay": "charge-sheet",
+      "kind": "sheet",
+      "url": "/wallet?state=default",
+      "file": "design/04-build/captures/wallet--default--charge-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "default",
+      "overlay": "charge-done-toast",
+      "kind": "toast",
+      "url": "/wallet?state=default",
+      "file": "design/04-build/captures/wallet--default--charge-done-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "default",
+      "overlay": "refund-account-sheet",
+      "kind": "sheet",
+      "url": "/wallet?state=default",
+      "file": "design/04-build/captures/wallet--default--refund-account-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "default",
+      "overlay": "refund-bank-select-sheet",
+      "kind": "sheet",
+      "url": "/wallet?state=default",
+      "file": "design/04-build/captures/wallet--default--refund-bank-select-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "default",
+      "overlay": "refund-requested-toast",
+      "kind": "toast",
+      "url": "/wallet?state=default",
+      "file": "design/04-build/captures/wallet--default--refund-requested-toast.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "empty",
+      "url": "/wallet?state=empty",
+      "file": "design/04-build/captures/wallet--empty.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "empty",
+      "overlay": "charge-sheet-empty",
+      "kind": "sheet",
+      "url": "/wallet?state=empty",
+      "file": "design/04-build/captures/wallet--empty--charge-sheet-empty.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "charging",
+      "url": "/wallet?state=charging",
+      "file": "design/04-build/captures/wallet--charging.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "charge-error",
+      "url": "/wallet?state=charge-error",
+      "file": "design/04-build/captures/wallet--charge-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "refund-zero",
+      "url": "/wallet?state=refund-zero",
+      "file": "design/04-build/captures/wallet--refund-zero.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "refund-requesting",
+      "url": "/wallet?state=refund-requesting",
+      "file": "design/04-build/captures/wallet--refund-requesting.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "refund-error",
+      "url": "/wallet?state=refund-error",
+      "file": "design/04-build/captures/wallet--refund-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "refund-error",
+      "overlay": "refund-account-sheet-error",
+      "kind": "sheet",
+      "url": "/wallet?state=refund-error",
+      "file": "design/04-build/captures/wallet--refund-error--refund-account-sheet-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "refund-requested",
+      "url": "/wallet?state=refund-requested",
+      "file": "design/04-build/captures/wallet--refund-requested.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "loading",
+      "url": "/wallet?state=loading",
+      "file": "design/04-build/captures/wallet--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "wallet",
+      "state": "error",
+      "url": "/wallet?state=error",
+      "file": "design/04-build/captures/wallet--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "default",
+      "url": "/deposit?state=default",
+      "file": "design/04-build/captures/deposit--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "default",
+      "overlay": "deposit-row-sheet",
+      "kind": "sheet",
+      "url": "/deposit?state=default",
+      "file": "design/04-build/captures/deposit--default--deposit-row-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "default",
+      "overlay": "deposit-info-sheet",
+      "kind": "sheet",
+      "url": "/deposit?state=default",
+      "file": "design/04-build/captures/deposit--default--deposit-info-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "released",
+      "url": "/deposit?state=released",
+      "file": "design/04-build/captures/deposit--released.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "released",
+      "overlay": "deposit-row-sheet-released",
+      "kind": "sheet",
+      "url": "/deposit?state=released",
+      "file": "design/04-build/captures/deposit--released--deposit-row-sheet-released.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "compensated",
+      "url": "/deposit?state=compensated",
+      "file": "design/04-build/captures/deposit--compensated.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "compensated",
+      "overlay": "deposit-row-sheet-compensated",
+      "kind": "sheet",
+      "url": "/deposit?state=compensated",
+      "file": "design/04-build/captures/deposit--compensated--deposit-row-sheet-compensated.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "empty",
+      "url": "/deposit?state=empty",
+      "file": "design/04-build/captures/deposit--empty.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "loading",
+      "url": "/deposit?state=loading",
+      "file": "design/04-build/captures/deposit--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "deposit",
+      "state": "error",
+      "url": "/deposit?state=error",
+      "file": "design/04-build/captures/deposit--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "default",
+      "url": "/withdraw?state=default",
+      "file": "design/04-build/captures/withdraw--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "default",
+      "overlay": "withdraw-confirm-dialog",
+      "kind": "dialog",
+      "url": "/withdraw?state=default",
+      "file": "design/04-build/captures/withdraw--default--withdraw-confirm-dialog.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "blocked",
+      "url": "/withdraw?state=blocked",
+      "file": "design/04-build/captures/withdraw--blocked.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "refund-account",
+      "url": "/withdraw?state=refund-account",
+      "file": "design/04-build/captures/withdraw--refund-account.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "refund-account",
+      "overlay": "bank-select-sheet",
+      "kind": "sheet",
+      "url": "/withdraw?state=refund-account",
+      "file": "design/04-build/captures/withdraw--refund-account--bank-select-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "refund-account",
+      "overlay": "withdraw-confirm-dialog-refund",
+      "kind": "dialog",
+      "url": "/withdraw?state=refund-account",
+      "file": "design/04-build/captures/withdraw--refund-account--withdraw-confirm-dialog-refund.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "loading",
+      "url": "/withdraw?state=loading",
+      "file": "design/04-build/captures/withdraw--loading.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "withdraw",
+      "state": "error",
+      "url": "/withdraw?state=error",
+      "file": "design/04-build/captures/withdraw--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "splash",
+      "state": "default",
+      "url": "/splash?state=default",
+      "file": "design/04-build/captures/splash--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "splash",
+      "state": "error",
+      "url": "/splash?state=error",
+      "file": "design/04-build/captures/splash--error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "onboarding",
+      "state": "default",
+      "url": "/onboarding?state=default",
+      "file": "design/04-build/captures/onboarding--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "onboarding",
+      "state": "page-2",
+      "url": "/onboarding?state=page-2",
+      "file": "design/04-build/captures/onboarding--page-2.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "onboarding",
+      "state": "page-3",
+      "url": "/onboarding?state=page-3",
+      "file": "design/04-build/captures/onboarding--page-3.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "signup-terms-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--signup-terms-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "sms-verify-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--sms-verify-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "sms-code-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--sms-code-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "sms-verify-error",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--sms-verify-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "signup-name-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--signup-name-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "phone-sms-verify-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--phone-sms-verify-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "phone-sms-code-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--phone-sms-code-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "phone-terms-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--phone-terms-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "phone-signup-name-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--phone-signup-name-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "default",
+      "overlay": "account-linked-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=default",
+      "file": "design/04-build/captures/login-start--default--account-linked-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "existing-member",
+      "url": "/login-start?state=existing-member",
+      "file": "design/04-build/captures/login-start--existing-member.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "existing-member",
+      "overlay": "existing-sms-verify-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=existing-member",
+      "file": "design/04-build/captures/login-start--existing-member--existing-sms-verify-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "existing-member",
+      "overlay": "existing-sms-code-sheet",
+      "kind": "sheet",
+      "url": "/login-start?state=existing-member",
+      "file": "design/04-build/captures/login-start--existing-member--existing-sms-code-sheet.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "signing-in",
+      "url": "/login-start?state=signing-in",
+      "file": "design/04-build/captures/login-start--signing-in.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "name-saving",
+      "url": "/login-start?state=name-saving",
+      "file": "design/04-build/captures/login-start--name-saving.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "name-saving",
+      "overlay": "signup-name-sheet-saving",
+      "kind": "sheet",
+      "url": "/login-start?state=name-saving",
+      "file": "design/04-build/captures/login-start--name-saving--signup-name-sheet-saving.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "name-save-error",
+      "url": "/login-start?state=name-save-error",
+      "file": "design/04-build/captures/login-start--name-save-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "name-save-error",
+      "overlay": "signup-name-sheet-error",
+      "kind": "sheet",
+      "url": "/login-start?state=name-save-error",
+      "file": "design/04-build/captures/login-start--name-save-error--signup-name-sheet-error.png",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "login-start",
+      "state": "error",
+      "url": "/login-start?state=error",
+      "file": "design/04-build/captures/login-start--error.png",
+      "viewport": "mobile"
+    }
+  ]
+}

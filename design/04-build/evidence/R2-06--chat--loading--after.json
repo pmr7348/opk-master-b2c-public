@@ -1,0 +1,291 @@
+{
+  "tool": "measure",
+  "tag": "R2-06",
+  "phase": "after",
+  "screen": "chat",
+  "state": "loading",
+  "overlay": null,
+  "url": "/chat?state=loading",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:4a6bc62bf9243e8160290a26ab9ccacb8702707bf47b50e2909054051bd7e590",
+  "measuredAt": "2026-11-24T08:30:22.535Z",
+  "screenshot": "design/04-build/evidence/R2-06--chat--loading--after.png",
+  "elements": [
+    {
+      "selector": ".statuscard .seed-skeleton",
+      "index": 0,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_16",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 84.5,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_16",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.card.statuscard"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 104.5
+          },
+          "rgb": "rgb(246, 247, 248)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 104.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.07
+      }
+    },
+    {
+      "selector": ".statuscard .seed-skeleton",
+      "index": 1,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 88,
+        "y": 72,
+        "width": 160,
+        "height": 19
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.card.statuscard"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 94,
+            "y": 81.5
+          },
+          "rgb": "rgb(244, 245, 246)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 84,
+            "y": 81.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.09
+      }
+    },
+    {
+      "selector": ".statuscard .seed-skeleton",
+      "index": 2,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 88,
+        "y": 97,
+        "width": 128,
+        "height": 18
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.card.statuscard"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 94,
+            "y": 106
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 84,
+            "y": 106
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".statuscard .seed-skeleton",
+      "index": 3,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 88,
+        "y": 121,
+        "width": 96,
+        "height": 16
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.card.statuscard"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 94,
+            "y": 129
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 84,
+            "y": 129
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".statuscard .seed-skeleton",
+      "index": 4,
+      "tag": "div.seed-skeleton.seed-skeleton--radius_8",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 88,
+        "y": 158,
+        "width": 64,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-skeleton.seed-skeleton--radius_8",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.card.statuscard"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 94,
+            "y": 169
+          },
+          "rgb": "rgb(245, 246, 247)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 84,
+            "y": 169
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.08
+      }
+    },
+    {
+      "selector": ".statuscard",
+      "index": 0,
+      "tag": "div.card.statuscard",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 56,
+        "width": 358,
+        "height": 149
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.card.statuscard",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page.page--chat"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 130.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 130.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

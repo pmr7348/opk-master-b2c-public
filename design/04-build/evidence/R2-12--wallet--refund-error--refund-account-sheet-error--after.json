@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "R2-12",
+  "phase": "after",
+  "screen": "wallet",
+  "state": "refund-error",
+  "overlay": "refund-account-sheet-error",
+  "url": "/wallet?state=refund-error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:4a6bc62bf9243e8160290a26ab9ccacb8702707bf47b50e2909054051bd7e590",
+  "measuredAt": "2026-11-24T08:30:43.506Z",
+  "screenshot": "design/04-build/evidence/R2-12--wallet--refund-error--refund-account-sheet-error--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=refund-account-sheet] .seed-bottom-sheet__footer",
+      "index": 0,
+      "tag": "div.seed-bottom-sheet__footer.seed-bottom-sheet__footer--headerAlign_left",
+      "text": "잔액은 그대로예요. 입력한 계좌 정보는 그대로 있으니 다시 시도해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 671,
+        "width": 390,
+        "height": 173
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.seed-callout__description.seed-callout__description--tone_critical",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 757.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 757.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.94,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+.sp + .sp {
+  margin-top: var(--seed-dimension-x6);
+  padding-top: var(--seed-dimension-x5);
+  border-top: 1px solid var(--seed-color-stroke-neutral-subtle);
+}
+.sp__title {
+  margin: 0 0 var(--seed-dimension-x3_5);
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+}
+.sp--locked .sp__title {
+  color: var(--seed-color-fg-neutral-muted);
+}
+.sp__bars {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--seed-dimension-x2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sp__col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+  min-width: 0;
+}
+.sp__bar {
+  height: var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-full);
+  background: var(--seed-color-stroke-neutral-muted);
+}
+.sp__col[data-state="done"] .sp__bar,
+.sp__col[data-state="current"] .sp__bar {
+  background: var(--seed-color-bg-brand-solid);
+}
+/* 이웃 단계 이름이 한 덩어리 말로 읽히지 않게 어절 단위 두 줄까지 · 한 줄 고정 없음 */
+.sp__name {
+  font-size: var(--seed-font-size-t4);
+  line-height: 1.4;
+  color: var(--seed-color-fg-neutral-muted);
+  text-align: center;
+  padding-inline: var(--seed-dimension-x0_5);
+  text-wrap: balance;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.sp__col[data-state="current"] .sp__name {
+  color: var(--seed-color-fg-neutral);
+  font-weight: var(--seed-font-weight-bold);
+}

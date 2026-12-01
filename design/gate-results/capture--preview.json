@@ -1,0 +1,13 @@
+{
+  "script": "capture --preview",
+  "gate": "G3",
+  "verdict": "PASS",
+  "exitCode": 0,
+  "passed": 8,
+  "total": 8,
+  "failed": [],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-16T09:43:34+09:00"
+}

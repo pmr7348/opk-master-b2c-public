@@ -1,0 +1,260 @@
+{
+ "codeNote": "개발 서버 5412 에서 실행",
+ "errors": [],
+ "log": [
+  {
+   "scenario": "I-1 유료 A/S 결제 (카드)",
+   "step": "처음 — 버튼 라벨 · 비활성",
+   "label": "방문비 50,000원 내고 A/S 요청하기",
+   "disabled": true
+  },
+  {
+   "scenario": "I-1 유료 A/S 결제 (카드)",
+   "step": "사유 · 사진 · 글 입력 뒤",
+   "disabled": false
+  },
+  {
+   "scenario": "I-1 유료 A/S 결제 (카드)",
+   "step": "방문비 카드",
+   "text": "방문비 50,000원 결제 수단 신용·체크카드 변경 기사님이 방문하지 못하면 방문비 50,000원을 전액 환불해요 결제한 수단 그대로 환불해요 영업일 기준 3~5일 안에 입금돼요"
+  },
+  {
+   "scenario": "I-1 유료 A/S 결제 (카드)",
+   "step": "결제 수단 카드로 변경",
+   "row": "결제 수단 신용·체크카드 변경"
+  },
+  {
+   "scenario": "I-1 유료 A/S 결제 (카드)",
+   "step": "결제 중 — 같은 자리 진행 표시",
+   "text": "결제하고 있어요",
+   "inputsLocked": true
+  },
+  {
+   "scenario": "I-1 유료 A/S 결제 (카드)",
+   "step": "접수 완료(submitted-paid)",
+   "summary": "결제 수단 신용·체크카드 결제한 방문비 50,000원 기사님이 방문하지 못하면 방문비 50,000원을 전액 환불해요 결제한 수단 그대로 환불해요 영업일 기준 3~5일 안에 입금돼요",
+   "refundSentence": "기사님이 방문하지 못하면 방문비 50,000원을 전액 환불해요"
+  },
+  {
+   "scenario": "I-1 유료 A/S 결제 (카드)",
+   "step": "주문 상세로 돌아감",
+   "url": "http://localhost:5412/order-detail",
+   "title": "시공이 완료됐어요"
+  },
+  {
+   "scenario": "I-2 결제 실패 화면",
+   "step": "pay-error",
+   "title": "결제하지 못했어요",
+   "callout": "카드 한도나 계좌 잔액을 확인하고 다시 시도해 주세요. 작성한 내용은 그대로 있어요",
+   "iconSize": 96
+  },
+  {
+   "scenario": "I-3 지갑 부족 → 충전 → 결제",
+   "step": "부족 상태",
+   "callout": "지갑 잔액이 38,000원 모자라요 충전한 뒤 방문비를 결제하면 접수돼요",
+   "shortfall": "부족 −38,000원",
+   "payDisabled": true
+  },
+  {
+   "scenario": "I-3 지갑 부족 → 충전 → 결제",
+   "step": "충전 시트 — 입력값 형식",
+   "input": "40,000원",
+   "submit": "40,000원 충전하기"
+  },
+  {
+   "scenario": "I-3 지갑 부족 → 충전 → 결제",
+   "step": "충전 뒤 자동 복귀 — 결제 버튼 눌림",
+   "label": "방문비 50,000원 내고 A/S 요청하기",
+   "disabled": false,
+   "method": "결제 수단 지갑 잔액 52,000원 변경"
+  },
+  {
+   "scenario": "I-3 지갑 부족 → 충전 → 결제",
+   "step": "결제 완료",
+   "summary": "결제 수단 지갑 결제한 방문비 50,000원 기사님이 방문하지 못하면 방문비 50,000원을 전액 환불해요 지갑 환불금으로 들어와요 영업일 기준 3~5일 안에 입금돼요"
+  },
+  {
+   "scenario": "II-1 지갑에서 계좌로 받기",
+   "step": "처음",
+   "balance": "지갑 잔액 12,000원 충전금 9,000원 환불금 3,000원 계좌로 받기",
+   "chips": [
+    "전체",
+    "충전",
+    "결제",
+    "환불 입금",
+    "보상"
+   ]
+  },
+  {
+   "scenario": "II-1 지갑에서 계좌로 받기",
+   "step": "시트",
+   "amount": "신청 금액 3,000원",
+   "submitDisabled": true,
+   "timing": "영업일 기준 3~5일 안에 입금돼요"
+  },
+  {
+   "scenario": "II-1 지갑에서 계좌로 받기",
+   "step": "입력 뒤",
+   "submitDisabled": false
+  },
+  {
+   "scenario": "II-1 지갑에서 계좌로 받기",
+   "step": "신청 완료",
+   "notice": "환불을 신청했어요 3,000원을 국민은행 끝자리 0123 계좌로 영업일 기준 3~5일 안에 보내 드려요",
+   "refundRow": "환불금 0원 계좌로 받기",
+   "reason": "신청할 수 있는 환불금이 없어요",
+   "buttonDisabled": true
+  },
+  {
+   "scenario": "II-1 지갑에서 계좌로 받기",
+   "step": "내역에 환불 신청 줄",
+   "rows": [
+    "환불 신청\n11월 6일⁠(금)⁠\n−3,000원",
+    "실측비 결제\n11월 5일⁠(목)⁠\n−30,000원",
+    "충전\n11월 5일⁠(목)⁠\n+50,000원",
+    "보상 입금\n10월 20일⁠(화)⁠\n+2,000원",
+    "환불 입금\n10월 12일⁠(월)⁠\n+1,000원",
+    "충전\n10월 2일⁠(금)⁠\n+20,000원",
+    "시공 대금 결제\n9월 2일⁠(수)⁠\n−31,000원"
+   ]
+  },
+  {
+   "scenario": "II-2 보상금 계좌로 받기",
+   "step": "보상 시트",
+   "buttons": [
+    "지갑 환불금으로 받기",
+    "계좌로 받기"
+   ],
+   "note": "계좌를 입력하면 영업일 기준 3~5일 안에 입금돼요"
+  },
+  {
+   "scenario": "II-2 보상금 계좌로 받기",
+   "step": "지갑 계좌 시트 열림",
+   "url": "http://localhost:5412/wallet",
+   "amount": "신청 금액 150,000원",
+   "chipPicked": "true"
+  },
+  {
+   "scenario": "II-2 보상금 계좌로 받기",
+   "step": "신청 완료",
+   "notice": "환불을 신청했어요 150,000원을 국민은행 끝자리 0123 계좌로 영업일 기준 3~5일 안에 보내 드려요"
+  },
+  {
+   "scenario": "II-3 보상금 지갑 환불금으로 받기",
+   "step": "받은 뒤 화면",
+   "title": "보상을 받았어요",
+   "amount": "받은 보상금 150,000원 지갑 환불금으로 들어왔어요",
+   "rowButtons": 0
+  },
+  {
+   "scenario": "II-3 보상금 지갑 환불금으로 받기",
+   "step": "지갑 열림 — 보상 칩 미리 선택",
+   "pressed": "true",
+   "rows": [
+    "보상 입금\n11월 6일⁠(금)⁠\n+150,000원",
+    "보상 입금\n10월 20일⁠(화)⁠\n+2,000원"
+   ],
+   "balance": "지갑 잔액 162,000원 충전금 9,000원 환불금 153,000원 계좌로 받기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "order-detail.default",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": false,
+   "hoursNote": null,
+   "sheetText": "고객센터 문의 전화 상담은 평일 오전 9시부터 오후 6시까지 할 수 있어요 카카오톡 채널로 상담하기 전화로 상담하기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "order-detail.in-progress",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": false,
+   "hoursNote": null,
+   "sheetText": "고객센터 문의 전화 상담은 평일 오전 9시부터 오후 6시까지 할 수 있어요 카카오톡 채널로 상담하기 전화로 상담하기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "order-detail.closed",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": false,
+   "hoursNote": null,
+   "sheetText": "고객센터 문의 전화 상담은 평일 오전 9시부터 오후 6시까지 할 수 있어요 카카오톡 채널로 상담하기 전화로 상담하기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "order-detail.cancelled",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": false,
+   "hoursNote": null,
+   "sheetText": "고객센터 문의 전화 상담은 평일 오전 9시부터 오후 6시까지 할 수 있어요 카카오톡 채널로 상담하기 전화로 상담하기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "order-detail.issue-reported",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": false,
+   "hoursNote": null,
+   "sheetText": "고객센터 문의 전화 상담은 평일 오전 9시부터 오후 6시까지 할 수 있어요 카카오톡 채널로 상담하기 전화로 상담하기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "issue-result.appeal-rejected",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": false,
+   "hoursNote": null,
+   "sheetText": "고객센터 문의 전화 상담은 평일 오전 9시부터 오후 6시까지 할 수 있어요 카카오톡 채널로 상담하기 전화로 상담하기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "chat.closed",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": false,
+   "hoursNote": null,
+   "sheetText": "고객센터 문의 전화 상담은 평일 오전 9시부터 오후 6시까지 할 수 있어요 카카오톡 채널로 상담하기 전화로 상담하기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "my.default",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": false,
+   "hoursNote": null,
+   "sheetText": "고객센터 문의 전화 상담은 평일 오전 9시부터 오후 6시까지 할 수 있어요 카카오톡 채널로 상담하기 전화로 상담하기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "my.logged-out",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": false,
+   "hoursNote": null,
+   "sheetText": "고객센터 문의 전화 상담은 평일 오전 9시부터 오후 6시까지 할 수 있어요 카카오톡 채널로 상담하기 전화로 상담하기"
+  },
+  {
+   "scenario": "III 고객센터 시트",
+   "step": "my.support-after-hours",
+   "title": "고객센터 문의",
+   "kakao": true,
+   "kakaoPrimary": true,
+   "callDisabled": true,
+   "hoursNote": "지금은 전화 상담 시간이 아니에요 다음 전화 상담은 11월 9일⁠(월)⁠ 오전 9시에 시작해요",
+   "sheetText": "고객센터 문의 지금은 전화 상담 시간이 아니에요 다음 전화 상담은 11월 9일⁠(월)⁠ 오전 9시에 시작해요 카카오톡 채널로 상담하기 지금은 이용할 수 없어요"
+  }
+ ]
+}

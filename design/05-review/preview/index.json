@@ -1,0 +1,279 @@
+{
+  "previewHash": "sha256:aa8aba789bc21ba03d92471d68405234ae4c5abc221f3a79eccf364816c0ec88",
+  "capturedAt": "2026-11-16T00:43:34.880Z",
+  "screens": [
+    "order-detail",
+    "quote-checkout",
+    "measure-request",
+    "home",
+    "my-orders",
+    "my",
+    "chat",
+    "splash",
+    "onboarding",
+    "login-start",
+    "case-list",
+    "door-detail"
+  ],
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "baseUrl": "http://localhost:5412",
+  "captures": [
+    {
+      "variant": "A",
+      "screen": "order-detail",
+      "url": "/src/preview/a/index.html?screen=order-detail",
+      "file": "design/05-review/preview/a--order-detail.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "quote-checkout",
+      "url": "/src/preview/a/index.html?screen=quote-checkout",
+      "file": "design/05-review/preview/a--quote-checkout.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "measure-request",
+      "url": "/src/preview/a/index.html?screen=measure-request",
+      "file": "design/05-review/preview/a--measure-request.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "home",
+      "url": "/src/preview/a/index.html?screen=home",
+      "file": "design/05-review/preview/a--home.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "my-orders",
+      "url": "/src/preview/a/index.html?screen=my-orders",
+      "file": "design/05-review/preview/a--my-orders.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "my",
+      "url": "/src/preview/a/index.html?screen=my",
+      "file": "design/05-review/preview/a--my.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "chat",
+      "url": "/src/preview/a/index.html?screen=chat",
+      "file": "design/05-review/preview/a--chat.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "splash",
+      "url": "/src/preview/a/index.html?screen=splash",
+      "file": "design/05-review/preview/a--splash.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "onboarding",
+      "url": "/src/preview/a/index.html?screen=onboarding",
+      "file": "design/05-review/preview/a--onboarding.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "login-start",
+      "url": "/src/preview/a/index.html?screen=login-start",
+      "file": "design/05-review/preview/a--login-start.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "case-list",
+      "url": "/src/preview/a/index.html?screen=case-list",
+      "file": "design/05-review/preview/a--case-list.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "door-detail",
+      "url": "/src/preview/a/index.html?screen=door-detail",
+      "file": "design/05-review/preview/a--door-detail.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "order-detail",
+      "url": "/src/preview/b/index.html?screen=order-detail",
+      "file": "design/05-review/preview/b--order-detail.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "quote-checkout",
+      "url": "/src/preview/b/index.html?screen=quote-checkout",
+      "file": "design/05-review/preview/b--quote-checkout.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "measure-request",
+      "url": "/src/preview/b/index.html?screen=measure-request",
+      "file": "design/05-review/preview/b--measure-request.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "home",
+      "url": "/src/preview/b/index.html?screen=home",
+      "file": "design/05-review/preview/b--home.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "my-orders",
+      "url": "/src/preview/b/index.html?screen=my-orders",
+      "file": "design/05-review/preview/b--my-orders.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "my",
+      "url": "/src/preview/b/index.html?screen=my",
+      "file": "design/05-review/preview/b--my.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "chat",
+      "url": "/src/preview/b/index.html?screen=chat",
+      "file": "design/05-review/preview/b--chat.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "splash",
+      "url": "/src/preview/b/index.html?screen=splash",
+      "file": "design/05-review/preview/b--splash.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "onboarding",
+      "url": "/src/preview/b/index.html?screen=onboarding",
+      "file": "design/05-review/preview/b--onboarding.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "login-start",
+      "url": "/src/preview/b/index.html?screen=login-start",
+      "file": "design/05-review/preview/b--login-start.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "case-list",
+      "url": "/src/preview/b/index.html?screen=case-list",
+      "file": "design/05-review/preview/b--case-list.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "door-detail",
+      "url": "/src/preview/b/index.html?screen=door-detail",
+      "file": "design/05-review/preview/b--door-detail.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "order-detail",
+      "url": "/src/preview/visual-v2/index.html?screen=order-detail",
+      "file": "design/05-review/preview/v2--order-detail.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "quote-checkout",
+      "url": "/src/preview/visual-v2/index.html?screen=quote-checkout",
+      "file": "design/05-review/preview/v2--quote-checkout.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "measure-request",
+      "url": "/src/preview/visual-v2/index.html?screen=measure-request",
+      "file": "design/05-review/preview/v2--measure-request.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "home",
+      "url": "/src/preview/visual-v2/index.html?screen=home",
+      "file": "design/05-review/preview/v2--home.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "my-orders",
+      "url": "/src/preview/visual-v2/index.html?screen=my-orders",
+      "file": "design/05-review/preview/v2--my-orders.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "my",
+      "url": "/src/preview/visual-v2/index.html?screen=my",
+      "file": "design/05-review/preview/v2--my.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "chat",
+      "url": "/src/preview/visual-v2/index.html?screen=chat",
+      "file": "design/05-review/preview/v2--chat.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "splash",
+      "url": "/src/preview/visual-v2/index.html?screen=splash",
+      "file": "design/05-review/preview/v2--splash.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "onboarding",
+      "url": "/src/preview/visual-v2/index.html?screen=onboarding",
+      "file": "design/05-review/preview/v2--onboarding.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "login-start",
+      "url": "/src/preview/visual-v2/index.html?screen=login-start",
+      "file": "design/05-review/preview/v2--login-start.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "case-list",
+      "url": "/src/preview/visual-v2/index.html?screen=case-list",
+      "file": "design/05-review/preview/v2--case-list.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "V2",
+      "screen": "door-detail",
+      "url": "/src/preview/visual-v2/index.html?screen=door-detail",
+      "file": "design/05-review/preview/v2--door-detail.png",
+      "viewport": "mobile"
+    }
+  ]
+}

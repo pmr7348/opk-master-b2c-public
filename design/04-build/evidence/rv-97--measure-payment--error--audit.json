@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-97",
+  "phase": "audit",
+  "screen": "measure-payment",
+  "state": "error",
+  "overlay": null,
+  "url": "/measure-payment?state=error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:f60c8ccf5543d838df272dd6c3ca09f05604e023c1e9db67345ff857c098c6ee",
+  "measuredAt": "2026-11-06T07:34:12.064Z",
+  "screenshot": "design/04-build/evidence/rv-97--measure-payment--error--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=retry-payment], .exc-head img, img",
+      "index": 0,
+      "tag": "img.hero__icon3d.hero__icon3d--96",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 147,
+        "y": 64,
+        "width": 96,
+        "height": 96
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.hero__icon3d.hero__icon3d--96",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 153,
+            "y": 112
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 143,
+            "y": 112
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=retry-payment], .exc-head img, img",
+      "index": 1,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "다시 결제하기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 776,
+        "width": 350,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(43, 128, 36)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-box.bottom-action-area"
+      },
+      "surface": "rgb(43, 128, 36)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 802
+          },
+          "rgb": "rgb(43, 128, 36)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 802
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.98,
+        "surfaceOnBackdrop": 4.98,
+        "pixelSurfaceOnBackdrop": 4.98
+      }
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "ui-hdr",
+  "phase": "audit",
+  "screen": "order-detail",
+  "state": "measure-scheduled",
+  "overlay": null,
+  "url": "/order-detail?state=measure-scheduled",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:46:36.330Z",
+  "screenshot": "design/04-build/evidence/ui-hdr--order-detail--measure-scheduled--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=status-badge]",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "실측 일정 확정",
+      "disabled": false,
+      "rect": {
+        "x": 157.8,
+        "y": 144,
+        "width": 74.4,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(31, 106, 26)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgb(237, 246, 235)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(237, 246, 235)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 163.8,
+            "y": 154
+          },
+          "rgb": "rgb(237, 246, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 153.8,
+            "y": 154
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=status-icon]",
+      "index": 0,
+      "tag": "img.hero__icon3d",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 163,
+        "y": 64,
+        "width": 64,
+        "height": 64
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.hero__icon3d",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 169,
+            "y": 96
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 159,
+            "y": 96
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=status-line-1]",
+      "index": 0,
+      "tag": "p.lead",
+      "text": "방문 전날까지 취소하면 실측비를 전액 환불해요",
+      "disabled": false,
+      "rect": {
+        "x": 28.1,
+        "y": 258,
+        "width": 333.7,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.lead",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 34.1,
+            "y": 270
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 24.1,
+            "y": 270
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=status-line-2]",
+      "index": 0,
+      "tag": "p.warnline.warnline--neutral",
+      "text": "일정이 달라지거나 궁금한 점이 있으면 기사님께 전화해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 294,
+        "width": 342,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.warnline.warnline--neutral",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 316
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 316
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=status-title]",
+      "index": 0,
+      "tag": "h1.h1",
+      "text": "11월 9일⁠(월)⁠ 오전 김도현 기사님이 방문해요",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 176,
+        "width": 342,
+        "height": 70
+      },
+      "fontSize": "26px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.h1",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 211
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 211
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

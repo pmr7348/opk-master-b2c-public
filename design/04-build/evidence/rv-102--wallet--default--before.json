@@ -1,0 +1,290 @@
+{
+  "tool": "measure",
+  "tag": "rv-102",
+  "phase": "before",
+  "screen": "wallet",
+  "state": "default",
+  "overlay": null,
+  "url": "/wallet?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:026cbaea82c0914758a1dcc708c0f8768fa78ef0306b6f117b7928f2d74063ba",
+  "measuredAt": "2026-11-09T00:12:39.349Z",
+  "screenshot": "design/04-build/evidence/rv-102--wallet--default--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=history-chips]",
+      "index": 0,
+      "tag": "div.chips.chips--filter",
+      "text": "전체 충전 결제 환불 입금 보상",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 363,
+        "width": 318,
+        "height": 88
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 407
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 0,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "전체",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 363,
+        "width": 52.2,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgb(237, 246, 235)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(237, 246, 235)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 383
+          },
+          "rgb": "rgb(237, 246, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.42,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 1,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "충전",
+      "disabled": false,
+      "rect": {
+        "x": 96.2,
+        "y": 363,
+        "width": 52.2,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 102.2,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 92.2,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 2,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "결제",
+      "disabled": false,
+      "rect": {
+        "x": 156.4,
+        "y": 363,
+        "width": 52.2,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 162.4,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 152.4,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 3,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "환불 입금",
+      "disabled": false,
+      "rect": {
+        "x": 216.6,
+        "y": 363,
+        "width": 79.8,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222.6,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212.6,
+            "y": 383
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid^=history-chip-]",
+      "index": 4,
+      "tag": "button.seed-chip__root.seed-chip__root--variant_outlineWeak",
+      "text": "보상",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 411,
+        "width": 52.2,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-chip__label.seed-chip__label--variant_outlineWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 431
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 431
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

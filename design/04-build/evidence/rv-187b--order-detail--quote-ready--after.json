@@ -1,0 +1,416 @@
+{
+  "tool": "measure",
+  "tag": "rv-187b",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "quote-ready",
+  "overlay": null,
+  "url": "/order-detail?state=quote-ready",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:c0b22176ec60835344edebcbde83f9e569ecc9de46ae975ff8ae6ed482ee82e1",
+  "measuredAt": "2026-11-16T01:10:58.520Z",
+  "screenshot": "design/04-build/evidence/rv-187b--order-detail--quote-ready--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=request-list] .kv__row",
+      "index": 0,
+      "tag": "div.kv__row.kv__row--thumb",
+      "text": "도어 종류 2연동 슬라이딩(미서기)",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1268.6,
+        "width": 318,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1288.6
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1288.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "[data-testid=request-list] .kv__row",
+      "index": 1,
+      "tag": "div.kv__row",
+      "text": "설치할 곳 거실-주방",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1320.6,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1331.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1331.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=request-list] .kv__row",
+      "index": 2,
+      "tag": "div.kv__row",
+      "text": "대략 폭 1.2~2m",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1354.6,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1365.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1365.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=request-list] .kv__row",
+      "index": 3,
+      "tag": "div.kv__row",
+      "text": "기존 문 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1388.6,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1399.6
+          },
+          "rgb": "rgb(95, 148, 204)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1399.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.18
+      }
+    },
+    {
+      "selector": "[data-testid=request-list] .kv__row",
+      "index": 4,
+      "tag": "div.kv__row.kv__row--wide",
+      "text": "주소 서울 성동구 성수이로 118 성수 하이츠 101동 1204호",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1422.6,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1444.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1444.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=request-list] .kv__row",
+      "index": 5,
+      "tag": "div.kv__row",
+      "text": "현장 사진 2장",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1478.6,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.kv__k",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1489.6
+          },
+          "rgb": "rgb(90, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1489.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.52
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/rv-187b--order-detail--quote-ready--before.json",
+    "beforeCodeHash": "sha256:56608a97564da3eb13bf1969bfaed33ade8729c465d95b8ddff69ec4e4eeedeb",
+    "changes": [
+      {
+        "element": "[data-testid=request-list] .kv__row[0]",
+        "field": "rect.height",
+        "before": 68,
+        "after": 40
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[0]",
+        "field": "fontWeight",
+        "before": "400",
+        "after": "500"
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[0]",
+        "field": "pixel.surface",
+        "before": "rgb(100, 98, 109)",
+        "after": "rgb(85, 93, 109)"
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[1]",
+        "field": "rect.height",
+        "before": 50,
+        "after": 22
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[1]",
+        "field": "rect.y",
+        "before": 1336.6,
+        "after": 1320.6
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[1]",
+        "field": "fontWeight",
+        "before": "400",
+        "after": "500"
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[2]",
+        "field": "rect.height",
+        "before": 50,
+        "after": 22
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[2]",
+        "field": "rect.y",
+        "before": 1386.6,
+        "after": 1354.6
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[2]",
+        "field": "fontWeight",
+        "before": "400",
+        "after": "500"
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[3]",
+        "field": "rect.height",
+        "before": 50,
+        "after": 22
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[3]",
+        "field": "rect.y",
+        "before": 1436.6,
+        "after": 1388.6
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[3]",
+        "field": "fontWeight",
+        "before": "400",
+        "after": "500"
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[3]",
+        "field": "pixel.surface",
+        "before": "rgb(132, 194, 245)",
+        "after": "rgb(95, 148, 204)"
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[4]",
+        "field": "rect.height",
+        "before": 98,
+        "after": 44
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[4]",
+        "field": "rect.y",
+        "before": 1486.6,
+        "after": 1422.6
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[4]",
+        "field": "fontWeight",
+        "before": "400",
+        "after": "500"
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[5]",
+        "field": "rect.height",
+        "before": 50,
+        "after": 22
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[5]",
+        "field": "rect.y",
+        "before": 1584.6,
+        "after": 1478.6
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[5]",
+        "field": "fontWeight",
+        "before": "400",
+        "after": "500"
+      },
+      {
+        "element": "[data-testid=request-list] .kv__row[5]",
+        "field": "pixel.surface",
+        "before": "rgb(132, 103, 109)",
+        "after": "rgb(90, 93, 109)"
+      }
+    ]
+  }
+}

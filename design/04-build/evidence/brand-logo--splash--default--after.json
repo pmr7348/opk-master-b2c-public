@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "brand-logo",
+  "phase": "after",
+  "screen": "splash",
+  "state": "default",
+  "overlay": null,
+  "url": "/splash?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:5546b7ac7f8d8b3c6293e95d11a6b38cc67ddf380fff038e80904c89812472a4",
+  "measuredAt": "2026-11-11T00:48:55.685Z",
+  "screenshot": "design/04-build/evidence/brand-logo--splash--default--after.png",
+  "elements": [
+    {
+      "selector": ".splash__logo",
+      "index": 0,
+      "tag": "img.splash__logo",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 115,
+        "y": 399.2,
+        "width": 160,
+        "height": 45.6
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.splash__logo",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page.splash"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 121,
+            "y": 422
+          },
+          "rgb": "rgb(68, 68, 69)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 111,
+            "y": 422
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 8.83
+      }
+    }
+  ]
+}

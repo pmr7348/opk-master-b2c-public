@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-22",
+  "phase": "audit",
+  "screen": "measure-payment",
+  "state": "default",
+  "overlay": "sms-verify-error",
+  "url": "/measure-payment?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7941eee32b5927e22c3bac77b72c15c3f1bac8fd156fc64b34dbe8aa49df29df",
+  "measuredAt": "2026-11-05T14:12:42.576Z",
+  "screenshot": "design/04-build/evidence/rv-22--measure-payment--default--sms-verify-error--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=sms-resend]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "인증번호 다시 받기",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 772,
+        "width": 358,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(238, 239, 241)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(238, 239, 241)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 792
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 792
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.83,
+        "surfaceOnBackdrop": 1.15,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    }
+  ]
+}

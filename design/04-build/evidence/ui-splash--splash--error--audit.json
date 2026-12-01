@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "ui-splash",
+  "phase": "audit",
+  "screen": "splash",
+  "state": "error",
+  "overlay": null,
+  "url": "/splash?state=error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:46:08.063Z",
+  "screenshot": "design/04-build/evidence/ui-splash--splash--error--audit.png",
+  "elements": [
+    {
+      "selector": "button:has-text('다시 시도')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "다시 시도",
+      "disabled": false,
+      "rect": {
+        "x": 153.2,
+        "y": 486.9,
+        "width": 83.6,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(43, 128, 36)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page.splash"
+      },
+      "surface": "rgb(43, 128, 36)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 159.2,
+            "y": 506.9
+          },
+          "rgb": "rgb(43, 128, 36)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 149.2,
+            "y": 506.9
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.98,
+        "surfaceOnBackdrop": 4.52,
+        "pixelSurfaceOnBackdrop": 4.52
+      }
+    },
+    {
+      "selector": "img",
+      "index": 0,
+      "tag": "img.splash__logo",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 123,
+        "y": 317.1,
+        "width": 144,
+        "height": 79.8
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.splash__logo",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page.splash"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 129,
+            "y": 357
+          },
+          "rgb": "rgb(35, 24, 21)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 119,
+            "y": 357
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 15.72
+      }
+    }
+  ]
+}

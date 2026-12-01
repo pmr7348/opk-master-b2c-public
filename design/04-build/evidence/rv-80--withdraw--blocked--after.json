@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-80",
+  "phase": "after",
+  "screen": "withdraw",
+  "state": "blocked",
+  "overlay": null,
+  "url": "/withdraw?state=blocked",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:08e995be080103bfd7d95d91d3d5a38bf0642ccdcd85816a9918e22abb9d7759",
+  "measuredAt": "2026-11-05T23:54:53.891Z",
+  "screenshot": "design/04-build/evidence/rv-80--withdraw--blocked--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"state-sub\"]",
+      "index": 0,
+      "tag": "p.lead",
+      "text": "진행 중인 주문은 끝까지 마무리해야 하기 때문이에요",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 191,
+        "width": 342,
+        "height": 48
+      },
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.lead",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 215
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 215
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

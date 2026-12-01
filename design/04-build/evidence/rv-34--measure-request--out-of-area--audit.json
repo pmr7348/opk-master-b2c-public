@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-34",
+  "phase": "audit",
+  "screen": "measure-request",
+  "state": "out-of-area",
+  "overlay": null,
+  "url": "/measure-request?state=out-of-area",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:4266fa05785f6ba2c426dd80d5aae49a029683e17954838de58f3d14a9621337",
+  "measuredAt": "2026-11-05T14:42:52.056Z",
+  "screenshot": "design/04-build/evidence/rv-34--measure-request--out-of-area--audit.png",
+  "elements": [
+    {
+      "selector": "img",
+      "index": 0,
+      "tag": "img.hero__icon3d",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 151,
+        "y": 64,
+        "width": 88,
+        "height": 88
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.hero__icon3d",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 157,
+            "y": 108
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 147,
+            "y": 108
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

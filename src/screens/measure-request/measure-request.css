@@ -1,0 +1,132 @@
+/* 실측 의뢰 — 구조 먼저 개정 (design-rules §24 · 값은 SEED 토큰만) */
+
+/* 고른 문 칩(진입 B) — 앱 바 · 진행 막대 아래 가운데 한 줄, 단계 글 위. 하단 주 버튼보다 작고 약하다 */
+.selchip {
+  display: flex;
+  justify-content: center;
+  padding: var(--seed-dimension-x3) var(--seed-dimension-x5) 0;
+}
+.selchip__icon {
+  display: block;
+  flex: none;
+  width: var(--seed-dimension-x6);
+  height: var(--seed-dimension-x6);
+  object-fit: contain;
+}
+.selchip .seed-badge__root {
+  gap: var(--seed-dimension-x1);
+}
+
+/* 도어 고르기 · 결과 — 앞서 답한 옆벽 · 천장 한 줄 (t4 보조색 가운데) */
+.qhead--summary .lead {
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: balance;
+}
+
+/* 옆벽 · 천장 그림 선택지 — 한 줄에 하나 · 높이 x14 이상 */
+.tile-grid--install {
+  gap: var(--seed-dimension-x2);
+}
+.tile-grid--install .stile--wide {
+  min-height: calc(var(--seed-dimension-x16) * 1.5 * 7 / 9 + var(--seed-dimension-x4));
+  padding-block: var(--seed-dimension-x2);
+  gap: var(--seed-dimension-x3);
+}
+/* 26.3 그림 칸 96 (9:7) */
+.stile--wide .stile__figure {
+  width: calc(var(--seed-dimension-x16) * 1.5);
+}
+
+/* 26.1 폭 재는 법 카드 — 그림 카드 폭 가득 · 위쪽 모서리 r6 로 잘림 · 캡션 안쪽 여백 */
+.cards--figure > .card {
+  padding: 0;
+  overflow: hidden;
+}
+.wg__img {
+  width: 100%;
+}
+.wg__cap {
+  margin: 0;
+  padding: var(--seed-dimension-x3) var(--seed-dimension-x5) var(--seed-dimension-x4);
+  text-align: center;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: balance;
+}
+
+/* 설치 가능 결과 카드 — 가운데 정렬 한 장 */
+.fit-card {
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+  text-align: center;
+}
+.fit-card__name {
+  margin: 0;
+  font-size: var(--seed-font-size-t7);
+  line-height: var(--seed-line-height-t7);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+}
+.fit-card__badge {
+  max-width: 100%;
+  height: auto;
+  min-height: var(--seed-dimension-x7);
+  white-space: normal;
+  text-align: center;
+}
+.fit-card__sentence {
+  margin: 0;
+  font-size: var(--seed-font-size-t6);
+  line-height: var(--seed-line-height-t6);
+  color: var(--seed-color-fg-neutral);
+  text-wrap: balance;
+  word-break: keep-all;
+}
+.fit-card__note {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: balance;
+  word-break: keep-all;
+}
+
+/* 예상 가격 — 답 요약 카드 안 옆벽 · 천장 한 행 + 안내 줄(최대 2줄) */
+.est-structure,
+.est-note {
+  margin: var(--seed-dimension-x2) 0 0;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral);
+}
+.est-note {
+  margin-top: var(--seed-dimension-x1);
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  word-break: keep-all;
+}
+
+/* §24.8 rv-164 — 그대로 진행 안내: 하단 영역 안 · 주 버튼과 x2 · [그대로 진행]과 x1 */
+.fit-keep-note {
+  margin-bottom: calc(var(--seed-dimension-x1) * -1);
+}
+
+/* rv-180 모르겠어요 아이콘 56 을 그림 칸(96) 안 가운데 — 제목 시작선을 그림 있는 칸과 맞춘다 */
+.tile-grid--install .stile--wide .stile__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--seed-dimension-x16) * 1.5);
+}
+.tile-grid--install .stile--wide .stile__icon > * {
+  width: var(--seed-dimension-x14);
+}
+
+/* 그림 칸 안 ImageFrame 은 칸 폭 가득 (비율은 ratio 가 잡는다) */
+.stile__figure > * {
+  width: 100%;
+}

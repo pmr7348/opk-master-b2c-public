@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-103",
+  "phase": "after",
+  "screen": "profile-edit",
+  "state": "reauth",
+  "overlay": "reauth-error-toast",
+  "url": "/profile-edit?state=reauth",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:a914c7e5dc4071f5274df1b9f30d17ce6c54b239401bea7281a03dc3215f84e3",
+  "measuredAt": "2026-11-09T02:06:48.834Z",
+  "screenshot": "design/04-build/evidence/rv-103--profile-edit--reauth--reauth-error-toast--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=sms-resend]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "인증번호 다시 받기",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 480,
+        "width": 318,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 500
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 500
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+.stg {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--seed-dimension-x1_5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.stg__col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+  min-width: 0;
+}
+.stg__bar {
+  height: var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-full);
+  background: var(--seed-color-stroke-neutral-muted);
+}
+.stg__col[data-state="done"] .stg__bar,
+.stg__col[data-state="current"] .stg__bar {
+  background: var(--seed-color-bg-positive-solid);
+}
+.stg__col {
+  min-width: var(--seed-dimension-x14);
+}
+.stg__name {
+  min-height: calc(var(--seed-line-height-t4) * 2);
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-align: center;
+  text-wrap: pretty;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.stg__col[data-state="done"] .stg__name {
+  color: var(--seed-color-fg-neutral);
+}
+.stg__col[data-state="current"] .stg__name {
+  color: var(--seed-color-fg-positive-contrast);
+  font-weight: var(--seed-font-weight-bold);
+}

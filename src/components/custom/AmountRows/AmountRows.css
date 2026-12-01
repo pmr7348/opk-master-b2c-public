@@ -1,0 +1,75 @@
+.ar {
+  display: flex;
+  flex-direction: column;
+}
+.ar__row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--seed-dimension-x4);
+  padding: var(--seed-dimension-x3_5) 0;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+}
+.ar__label {
+  flex: 1 1 0;
+  min-width: 0;
+  color: var(--seed-color-fg-neutral-muted);
+  word-break: keep-all;
+}
+.ar__value {
+  flex: none;
+  color: var(--seed-color-fg-neutral);
+  font-weight: var(--seed-font-weight-medium);
+  font-variant-numeric: tabular-nums;
+}
+.ar__row--minus .ar__value {
+  color: var(--seed-color-fg-positive-contrast);
+}
+.ar__row--total {
+  margin-top: var(--seed-dimension-x1);
+  border-top: 1px solid var(--seed-color-stroke-neutral-subtle);
+}
+.ar__row--total .ar__label {
+  color: var(--seed-color-fg-neutral);
+  font-weight: var(--seed-font-weight-bold);
+}
+.ar__row--total .ar__value {
+  font-weight: var(--seed-font-weight-bold);
+}
+/* 금액 항목 설명 — 라벨 바로 아래 t4 보조색 한 줄 (라벨 ↔ 설명 x0_5) · 금액은 라벨 첫 줄 기준선 */
+.ar__desc {
+  display: block;
+  margin-top: var(--seed-dimension-x0_5);
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  font-weight: var(--seed-font-weight-regular);
+  color: var(--seed-color-fg-neutral-muted);
+}
+/* 언제 · 얼마 표 — 왼쪽 언제 t5 본문색 · 오른쪽 얼마 t5 중간 굵기 · 머리줄 t4 보조색 */
+.ar--when .ar__row {
+  align-items: flex-start;
+}
+.ar--when .ar__label {
+  color: var(--seed-color-fg-neutral);
+}
+.ar--when .ar__value {
+  max-width: 45%;
+  text-align: right;
+}
+.ar__head {
+  padding-top: 0;
+  padding-bottom: var(--seed-dimension-x2);
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  border-bottom: 1px solid var(--seed-color-stroke-neutral-subtle);
+}
+.ar--when .ar__head .ar__label,
+.ar--when .ar__head .ar__value {
+  color: var(--seed-color-fg-neutral-muted);
+  font-weight: var(--seed-font-weight-regular);
+}
+.ar__row--warn .ar__label,
+.ar__row--warn .ar__value {
+  color: var(--seed-color-fg-warning-contrast);
+  font-weight: var(--seed-font-weight-bold);
+}

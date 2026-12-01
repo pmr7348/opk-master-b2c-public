@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-55",
+  "phase": "audit",
+  "screen": "issue-result",
+  "state": "revisit",
+  "overlay": "revisit-confirmed-toast",
+  "url": "/issue-result?state=revisit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:9a0a6b860fdec707179975f76224263047ad5d341ea1339b82db3925437137d5",
+  "measuredAt": "2026-11-05T22:09:02.152Z",
+  "screenshot": "design/04-build/evidence/rv-55--issue-result--revisit--revisit-confirmed-toast--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=visit-confirm-banner]",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_large",
+      "text": "재방문 12월 14일⁠(월)⁠ 오전",
+      "disabled": false,
+      "rect": {
+        "x": 124.1,
+        "y": 64,
+        "width": 141.9,
+        "height": 24
+      },
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "color": "rgb(31, 106, 26)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_large",
+      "backgroundColor": "rgb(237, 246, 235)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(237, 246, 235)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 130.1,
+            "y": 76
+          },
+          "rgb": "rgb(237, 246, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 120.1,
+            "y": 76
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=state-sub]",
+      "index": 0,
+      "tag": "p.lead",
+      "text": "지금은 따로 할 일이 없어요. 방문이 끝나면 결과를 알려 드릴게요",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 227,
+        "width": 342,
+        "height": 48
+      },
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.lead",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 251
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 251
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

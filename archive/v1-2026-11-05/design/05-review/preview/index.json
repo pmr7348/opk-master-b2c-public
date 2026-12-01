@@ -1,0 +1,60 @@
+{
+  "previewHash": "sha256:b3561fd08a3e3362fcd2480c678497db3558ef9439ef5f5953bc500f71657e57",
+  "capturedAt": "2026-11-05T08:27:04.849Z",
+  "screens": [
+    "order-detail",
+    "quote-checkout",
+    "measure-request"
+  ],
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "baseUrl": "http://localhost:5412",
+  "captures": [
+    {
+      "variant": "A",
+      "screen": "order-detail",
+      "url": "/src/preview/a/index.html?screen=order-detail",
+      "file": "design/05-review/preview/a--order-detail.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "quote-checkout",
+      "url": "/src/preview/a/index.html?screen=quote-checkout",
+      "file": "design/05-review/preview/a--quote-checkout.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "A",
+      "screen": "measure-request",
+      "url": "/src/preview/a/index.html?screen=measure-request",
+      "file": "design/05-review/preview/a--measure-request.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "order-detail",
+      "url": "/src/preview/b/index.html?screen=order-detail",
+      "file": "design/05-review/preview/b--order-detail.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "quote-checkout",
+      "url": "/src/preview/b/index.html?screen=quote-checkout",
+      "file": "design/05-review/preview/b--quote-checkout.png",
+      "viewport": "mobile"
+    },
+    {
+      "variant": "B",
+      "screen": "measure-request",
+      "url": "/src/preview/b/index.html?screen=measure-request",
+      "file": "design/05-review/preview/b--measure-request.png",
+      "viewport": "mobile"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "tool": "measure",
+  "tag": "R2-01",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "done",
+  "overlay": "warranty-sheet",
+  "url": "/order-detail?state=done",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:4a6bc62bf9243e8160290a26ab9ccacb8702707bf47b50e2909054051bd7e590",
+  "measuredAt": "2026-11-24T08:30:06.250Z",
+  "screenshot": "design/04-build/evidence/R2-01--order-detail--done--warranty-sheet--after.png",
+  "elements": [
+    {
+      "selector": ".warranty__badge",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "무료로 해 드려요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 476,
+        "width": 83.9,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(31, 106, 46)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgb(234, 247, 236)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(234, 247, 236)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 486
+          },
+          "rgb": "rgb(234, 247, 236)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 486
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.02,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".warranty__badge",
+      "index": 1,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "방문비가 들어갈 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 572,
+        "width": 124.6,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 582
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 582
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1.07,
+        "pixelSurfaceOnBackdrop": 1.07
+      }
+    }
+  ]
+}

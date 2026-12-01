@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-180",
+  "phase": "audit",
+  "screen": "case-list",
+  "state": "from-door",
+  "overlay": null,
+  "url": "/case-list?state=from-door",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:f2035599fc21e8c7f1d15b6923087538d8e09aa8a1b9903687d9dd0a8cbdc0fd",
+  "measuredAt": "2026-11-13T07:48:33.693Z",
+  "screenshot": "design/04-build/evidence/rv-180--case-list--from-door--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"case-list-back\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "원슬라이딩 상세로",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 4,
+        "width": 153.7,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cl-back__label",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "header.appbar.cl-appbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"case-list-back\"] .cl-back__label",
+      "index": 0,
+      "tag": "span.cl-back__label",
+      "text": "원슬라이딩 상세로",
+      "disabled": false,
+      "rect": {
+        "x": 44,
+        "y": 18.5,
+        "width": 101.7,
+        "height": 19
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cl-back__label",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "header.appbar.cl-appbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 50,
+            "y": 28
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 40,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 15.49
+      }
+    },
+    {
+      "selector": "[data-testid=\"case-list-title\"]",
+      "index": 0,
+      "tag": "h1.cl-appbar__title",
+      "text": "시공 사례",
+      "disabled": false,
+      "rect": {
+        "x": 161.7,
+        "y": 16,
+        "width": 66.6,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.cl-appbar__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "header.appbar.cl-appbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 167.7,
+            "y": 28
+          },
+          "rgb": "rgb(215, 149, 71)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 157.7,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.3
+      }
+    }
+  ]
+}

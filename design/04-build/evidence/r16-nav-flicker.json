@@ -1,0 +1,145 @@
+{
+ "round": 16,
+ "method": "390x844, rAF≈16ms, 이동 직후 0~800ms, .main(보이는 것)·앱 바 opacity",
+ "before": {
+  "summary": {
+   "redropFrames": 3,
+   "blankMsMax": 311,
+   "blankFrames": 55,
+   "barMinOpacity": 1
+  },
+  "results": [
+   {
+    "case": "home→order-detail→뒤로",
+    "step": "이동",
+    "to": "/quote-checkout",
+    "frames": 48,
+    "framesOnNewScreen": 41,
+    "rises": 12,
+    "redropFrames": 2,
+    "barMinOpacity": 1,
+    "blankFramesNoMain": 18,
+    "blankAfterUrlChange": 18,
+    "blankMs": 299,
+    "blankFramesNoBar": 18,
+    "mainMinOpacityAfterFirstShown": 0.911609
+   },
+   {
+    "case": "home→order-detail→뒤로",
+    "step": "뒤로",
+    "to": "/home",
+    "frames": 49,
+    "framesOnNewScreen": 48,
+    "rises": 12,
+    "redropFrames": 1,
+    "barMinOpacity": 1,
+    "blankFramesNoMain": 0,
+    "blankAfterUrlChange": 0,
+    "blankMs": 0,
+    "blankFramesNoBar": 0,
+    "mainMinOpacityAfterFirstShown": 0
+   },
+   {
+    "case": "home→measure-request",
+    "step": "이동",
+    "to": "/measure-request",
+    "frames": 49,
+    "framesOnNewScreen": 43,
+    "rises": 11,
+    "redropFrames": 0,
+    "barMinOpacity": 1,
+    "blankFramesNoMain": 19,
+    "blankAfterUrlChange": 19,
+    "blankMs": 311,
+    "blankFramesNoBar": 19,
+    "mainMinOpacityAfterFirstShown": 0.911769
+   },
+   {
+    "case": "my→wallet(처음 방문)",
+    "step": "이동",
+    "to": "/wallet",
+    "frames": 50,
+    "framesOnNewScreen": 44,
+    "rises": 11,
+    "redropFrames": 0,
+    "barMinOpacity": 1,
+    "blankFramesNoMain": 18,
+    "blankAfterUrlChange": 18,
+    "blankMs": 288,
+    "blankFramesNoBar": 18,
+    "mainMinOpacityAfterFirstShown": 0.91167
+   }
+  ]
+ },
+ "after": {
+  "summary": {
+   "redropFrames": 0,
+   "blankMsMax": 0,
+   "blankFrames": 0,
+   "barMinOpacity": 1
+  },
+  "results": [
+   {
+    "case": "home→order-detail→뒤로",
+    "step": "이동",
+    "to": "/quote-checkout",
+    "frames": 49,
+    "framesOnNewScreen": 43,
+    "rises": 10,
+    "redropFrames": 0,
+    "barMinOpacity": 1,
+    "blankFramesNoMain": 0,
+    "blankAfterUrlChange": 0,
+    "blankMs": 0,
+    "blankFramesNoBar": 0,
+    "mainMinOpacityAfterFirstShown": 0.915579
+   },
+   {
+    "case": "home→order-detail→뒤로",
+    "step": "뒤로",
+    "to": "/home",
+    "frames": 50,
+    "framesOnNewScreen": 48,
+    "rises": 10,
+    "redropFrames": 0,
+    "barMinOpacity": 1,
+    "blankFramesNoMain": 0,
+    "blankAfterUrlChange": 0,
+    "blankMs": 0,
+    "blankFramesNoBar": 0,
+    "mainMinOpacityAfterFirstShown": 0.916814
+   },
+   {
+    "case": "home→measure-request",
+    "step": "이동",
+    "to": "/measure-request",
+    "frames": 48,
+    "framesOnNewScreen": 43,
+    "rises": 9,
+    "redropFrames": 0,
+    "barMinOpacity": 1,
+    "blankFramesNoMain": 0,
+    "blankAfterUrlChange": 0,
+    "blankMs": 0,
+    "blankFramesNoBar": 0,
+    "mainMinOpacityAfterFirstShown": 0.91672
+   },
+   {
+    "case": "my→wallet(처음 방문)",
+    "step": "이동",
+    "to": "/wallet",
+    "frames": 50,
+    "framesOnNewScreen": 45,
+    "rises": 10,
+    "redropFrames": 0,
+    "barMinOpacity": 1,
+    "blankFramesNoMain": 0,
+    "blankAfterUrlChange": 0,
+    "blankMs": 0,
+    "blankFramesNoBar": 0,
+    "mainMinOpacityAfterFirstShown": 0.916795
+   }
+  ]
+ },
+ "note": "series 는 r16-nav-flicker.before/after.json"
+}

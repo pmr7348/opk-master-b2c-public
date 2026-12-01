@@ -1,0 +1,92 @@
+/* ───────── 라운드 23 (design-rules §20.20) — 시공 사례 목록 · 홈 전체 보기 · 실측 의뢰 door-picked ───────── */
+
+/* 앱 바 — 왼쪽 1fr · 제목 auto · 오른쪽 1fr (뒤로가기에 글자가 붙어도 제목은 가운데) */
+.cl-appbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+}
+.cl-appbar__title {
+  margin: 0;
+  text-align: center;
+  font-size: var(--seed-font-size-t6);
+  line-height: var(--seed-line-height-t6);
+  font-weight: var(--seed-font-weight-medium);
+}
+.cl-back.cl-back {
+  justify-self: start;
+  min-width: var(--seed-dimension-x12);
+  min-height: var(--seed-dimension-x12);
+  gap: var(--seed-dimension-x1);
+  font-size: var(--seed-font-size-t5);
+  font-weight: var(--seed-font-weight-medium);
+  white-space: nowrap;
+  max-width: 100%;
+}
+/* 문 이름이 길어 왼쪽 열이 모자라면 글자만 줄인다 — 제목은 밀리지 않는다 (§27.2) */
+.cl-back__label {
+  white-space: nowrap;
+}
+/* from-door (§28.4) — 제목을 그리지 않아 3열 대신 뒤로가기가 앱 바 폭 안을 쓴다 */
+.cl-appbar--door {
+  display: flex;
+}
+.cl-appbar--door .cl-back.cl-back {
+  max-width: none;
+}
+
+/* 도어 종류 칩 한 줄 — 가로 넘김 · 스크롤바 숨김 · 줄바꿈 없음 */
+.cl-chips {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--seed-dimension-x2);
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: var(--seed-dimension-x2) var(--seed-dimension-x5) var(--seed-dimension-x4);
+}
+.cl-chips::-webkit-scrollbar {
+  display: none;
+}
+.cl-chips .chip-pick {
+  flex: none;
+  white-space: nowrap;
+}
+.chip-pick__check {
+  display: inline-flex;
+}
+
+/* 카드 2열 — 좌우 x5 · 아래 x6 (홈 .casegrid 와 같은 칸) */
+.cl-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--seed-dimension-x2);
+  padding: 0 var(--seed-dimension-x5) var(--seed-dimension-x6);
+}
+
+/* 홈 시공 사례 제목 줄 — 제목 왼쪽 · [전체 보기] 오른쪽 · 세로 가운데 */
+.section-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: var(--seed-dimension-x8) 0 var(--seed-dimension-x3);
+  padding-right: var(--seed-dimension-x3);
+}
+.section-row .section-title {
+  margin: 0;
+}
+.section-row__link {
+  position: relative;
+  flex: none;
+}
+.section-row__link::after {
+  content: "";
+  position: absolute;
+  inset: calc(var(--seed-dimension-x1) * -1) 0;
+}
+
+/* 실측 의뢰 door-picked — 질문 제목 아래 · 도어 그리드 위 가운데 [이 문 사례 보기] */
+.qhead__link {
+  display: flex;
+  justify-content: center;
+  padding: 0 var(--seed-dimension-x4) var(--seed-dimension-x2);
+}

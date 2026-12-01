@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-78",
+  "phase": "after",
+  "screen": "wallet",
+  "state": "default",
+  "overlay": null,
+  "url": "/wallet?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:08e995be080103bfd7d95d91d3d5a38bf0642ccdcd85816a9918e22abb9d7759",
+  "measuredAt": "2026-11-05T23:54:30.987Z",
+  "screenshot": "design/04-build/evidence/rv-78--wallet--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"balance-amount\"]",
+      "index": 0,
+      "tag": "p.bignum",
+      "text": "12,000원",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 136,
+        "width": 318,
+        "height": 30
+      },
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.bignum",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 151
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 151
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"balance-card\"] .balancecard__row",
+      "index": 0,
+      "tag": "div.balancecard__row",
+      "text": "충전금 9,000원",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 195,
+        "width": 318,
+        "height": 38
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 214
+          },
+          "rgb": "rgb(180, 143, 122)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 214
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.94
+      }
+    },
+    {
+      "selector": "[data-testid=\"balance-card\"] .balancecard__row",
+      "index": 1,
+      "tag": "div.balancecard__row",
+      "text": "환불금 3,000원",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 233,
+        "width": 318,
+        "height": 38
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 252
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 252
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

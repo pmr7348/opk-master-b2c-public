@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "r26-star",
+  "phase": "audit",
+  "screen": "order-detail",
+  "state": "done-review-published",
+  "overlay": null,
+  "url": "/order-detail?state=done-review-published",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:178c4535ba6f934e25656aa9b7d63e705d621df5885207a43017c0ca634012ae",
+  "measuredAt": "2026-11-10T08:34:21.526Z",
+  "screenshot": "design/04-build/evidence/r26-star--order-detail--done-review-published--audit.png",
+  "elements": [
+    {
+      "selector": ".mc__star",
+      "index": 0,
+      "tag": "span.mc__star",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 100,
+        "y": 958.4,
+        "width": 14,
+        "height": 16
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(155, 120, 33)",
+      "textFrom": "span.mc__star",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 103.5,
+            "y": 966.4
+          },
+          "rgb": "rgb(155, 120, 33)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 96,
+            "y": 966.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.12,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.12
+      }
+    },
+    {
+      "selector": ".seed-action-button--variant_brandSolid, [class*=star] svg >> nth=1",
+      "index": 0,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 2431.3,
+        "width": 20,
+        "height": 20
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(200, 80, 26)",
+      "textFrom": "svg",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 41,
+            "y": 2441.3
+          },
+          "rgb": "rgb(235, 192, 173)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 2441.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.55,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.66
+      }
+    }
+  ]
+}

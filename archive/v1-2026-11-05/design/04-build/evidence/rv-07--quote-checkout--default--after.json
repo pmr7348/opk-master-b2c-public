@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-07",
+  "phase": "after",
+  "screen": "quote-checkout",
+  "state": "default",
+  "overlay": null,
+  "url": "/quote-checkout?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:a939b6cb94c780aa060c1ee171dcaf182e51355897716728149f565730025938",
+  "measuredAt": "2026-11-05T13:54:53.580Z",
+  "screenshot": "design/04-build/evidence/rv-07--quote-checkout--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=total-hero-vat-badge]",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_medium",
+      "text": "부가세 포함",
+      "disabled": false,
+      "rect": {
+        "x": 206.4,
+        "y": 72,
+        "width": 62.1,
+        "height": 20
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 212.4,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 202.4,
+            "y": 82
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

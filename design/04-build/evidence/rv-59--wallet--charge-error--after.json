@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-59",
+  "phase": "after",
+  "screen": "wallet",
+  "state": "charge-error",
+  "overlay": null,
+  "url": "/wallet?state=charge-error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:24.378Z",
+  "screenshot": "design/04-build/evidence/rv-59--wallet--charge-error--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=charge-error-callout]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_critical",
+      "text": "잔액은 그대로예요. 카드 한도를 확인하고 다시 시도해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 571.3,
+        "width": 358,
+        "height": 68
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.seed-callout__description.seed-callout__description--tone_critical",
+      "backgroundColor": "rgb(253, 240, 240)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 605.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 605.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

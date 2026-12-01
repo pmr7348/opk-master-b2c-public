@@ -1,0 +1,200 @@
+{
+  "tool": "measure",
+  "tag": "v10-top-parts",
+  "phase": "after",
+  "screen": "door-detail",
+  "state": "icon-open",
+  "overlay": null,
+  "url": "/door-detail?state=icon-open",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:f35ee8a4647f038d1ed6d1d901de31ff817872bda8f9f962b1e16e6851813c25",
+  "measuredAt": "2026-11-13T05:47:59.840Z",
+  "screenshot": "design/04-build/evidence/v10-top-parts--door-detail--icon-open--after.png",
+  "elements": [
+    {
+      "selector": ".dtv-wall",
+      "index": 0,
+      "tag": "rect",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1067.9,
+        "width": 79.5,
+        "height": 15.9
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "rect",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "svg"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1075.9
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1075.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".dtv-wall",
+      "index": 1,
+      "tag": "rect",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 195,
+        "y": 1067.9,
+        "width": 159,
+        "height": 15.9
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "rect",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "svg"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 201,
+            "y": 1075.9
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 191,
+            "y": 1075.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".dtv-door",
+      "index": 0,
+      "tag": "rect",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 195,
+        "y": 1057,
+        "width": 83.5,
+        "height": 7.9
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "rect",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "svg"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 201,
+            "y": 1060.9
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 191,
+            "y": 1060.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": ".dtv-spot__fill",
+      "index": 0,
+      "tag": "path",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 193,
+        "y": 1054,
+        "width": 89.4,
+        "height": 12.9
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "path",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "svg"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 199,
+            "y": 1060.4
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 189,
+            "y": 1060.4
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

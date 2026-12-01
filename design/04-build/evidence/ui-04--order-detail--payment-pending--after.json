@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "ui-04",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "payment-pending",
+  "overlay": null,
+  "url": "/order-detail?state=payment-pending",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:99ee1ee57b9f86ba14a4d7c168bf7ba880854acddf1178fc3fbcc2add032f7d5",
+  "measuredAt": "2026-11-06T07:02:24.408Z",
+  "screenshot": "design/04-build/evidence/ui-04--order-detail--payment-pending--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=status-line-2]",
+      "index": 0,
+      "tag": "p.warnline",
+      "text": "25분 안에 결제하지 않으면 의뢰가 자동으로 취소돼요",
+      "disabled": false,
+      "rect": {
+        "x": 28.5,
+        "y": 287,
+        "width": 333.1,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "p.warnline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 34.5,
+            "y": 298
+          },
+          "rgb": "rgb(79, 79, 104)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 24.5,
+            "y": 298
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.34,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 7.19
+      }
+    }
+  ]
+}

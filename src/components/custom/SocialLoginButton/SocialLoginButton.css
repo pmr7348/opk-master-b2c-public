@@ -1,0 +1,76 @@
+/* SocialLoginButton — 같은 폭 · 같은 높이. 심볼은 왼쪽 고정 칸, 글은 가운데. 카카오만 공식 노랑(주), 나머지는 흰 면 + 얇은 선 (design-rules §19.3) */
+.slb {
+  position: relative;
+  width: 100%;
+  justify-content: center;
+}
+.slb__sym {
+  position: absolute;
+  left: var(--seed-dimension-x5);
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: var(--seed-dimension-x6);
+  height: var(--seed-dimension-x6);
+}
+/* 심볼 모양은 파일, 색은 브랜드 변수 — 공식 파일이 들어오면 이 칸만 바꾼다 */
+.slb__mark {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: currentColor;
+  mask: center / contain no-repeat;
+}
+.slb[data-provider="kakao"] .slb__mark {
+  mask-image: url("/assets/brand/social/kakao.svg");
+}
+.slb[data-provider="naver"] .slb__mark {
+  mask-image: url("/assets/brand/social/naver.svg");
+  background: var(--op-social-naver-mark);
+}
+.slb[data-provider="apple"] .slb__mark {
+  mask-image: url("/assets/brand/social/apple.svg");
+  background: var(--seed-color-fg-neutral);
+}
+.slb[data-provider="phone"] .slb__sym {
+  color: var(--seed-color-fg-neutral-muted);
+}
+.slb__label {
+  font-weight: var(--seed-font-weight-medium);
+  padding: 0 var(--seed-dimension-x8);
+}
+.slb[data-provider="kakao"] {
+  background: var(--op-social-kakao-bg);
+  color: var(--op-social-kakao-fg);
+  border-color: transparent;
+}
+.slb[data-provider="kakao"] .slb__label {
+  font-weight: var(--seed-font-weight-bold);
+}
+.slb[data-provider="kakao"]:active {
+  filter: brightness(0.95);
+}
+/* 처리 중 — 네 방식 모두 잠긴다. 고른 방식은 버튼 안 진행 표시 + 글, 나머지는 심볼 · 글 · 면이 함께 같은 정도로 흐려진다(카카오 노랑도) */
+.slb[data-lock] {
+  pointer-events: none;
+}
+.slb[data-lock="locked"] {
+  opacity: 0.4;
+}
+.slb[data-lock="busy"] {
+  cursor: progress;
+}
+.slb__busy {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--seed-dimension-x2_5);
+}
+.slb__busy-text {
+  font-weight: var(--seed-font-weight-bold);
+}
+.slb__spin {
+  --track-color: color-mix(in srgb, currentColor 25%, transparent);
+  --range-color: currentColor;
+  flex: none;
+}

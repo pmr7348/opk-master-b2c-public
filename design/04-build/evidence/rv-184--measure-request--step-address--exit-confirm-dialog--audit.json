@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-184",
+  "phase": "audit",
+  "screen": "measure-request",
+  "state": "step-address",
+  "overlay": "exit-confirm-dialog",
+  "url": "/measure-request?state=step-address",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:2223bcf89f0d8ab77ffe3468a4eeea11dc4461a67cf484a8b7741b3517439be7",
+  "measuredAt": "2026-11-13T08:44:05.091Z",
+  "screenshot": "design/04-build/evidence/rv-184--measure-request--step-address--exit-confirm-dialog--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"exit-home\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "홈으로",
+      "disabled": false,
+      "rect": {
+        "x": 79,
+        "y": 412.5,
+        "width": 232,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(200, 80, 26)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(200, 80, 26)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 85,
+            "y": 438.5
+          },
+          "rgb": "rgb(200, 80, 26)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 75,
+            "y": 438.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.55,
+        "surfaceOnBackdrop": 4.55,
+        "pixelSurfaceOnBackdrop": 4.55
+      }
+    },
+    {
+      "selector": "[data-testid=\"exit-cancel\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "계속하기",
+      "disabled": false,
+      "rect": {
+        "x": 79,
+        "y": 472.5,
+        "width": 232,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 85,
+            "y": 498.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 75,
+            "y": 498.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=\"question-step-label\"]",
+      "index": 0,
+      "tag": "p.qhead__step",
+      "text": "실측 예약 · 3단계 중 1단계",
+      "disabled": false,
+      "rect": {
+        "x": 112.4,
+        "y": 114,
+        "width": 165.2,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(31, 106, 46)",
+      "textFrom": "p.qhead__step",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 118.4,
+            "y": 125
+          },
+          "rgb": "rgb(16, 57, 25)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 108.4,
+            "y": 125
+          },
+          "rgb": "rgb(132, 133, 133)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.04,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.5
+      }
+    }
+  ]
+}

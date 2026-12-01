@@ -1,0 +1,47 @@
+/* 하단 탭 — 하단 행동 영역 자리를 대신한다: 같은 면 · 위 모서리만 r6 · 안전 영역 포함 (design-rules §16.1) */
+.tabbar {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  box-sizing: border-box;
+  margin-top: auto;
+  padding: var(--seed-dimension-x1) var(--seed-dimension-x2);
+  padding-bottom: calc(var(--seed-dimension-x1) + env(safe-area-inset-bottom));
+  border-radius: var(--seed-radius-r6) var(--seed-radius-r6) 0 0;
+  background: var(--seed-color-bg-layer-default);
+}
+.tabbar__tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--seed-dimension-x1);
+  min-height: var(--seed-dimension-x14);
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  color: var(--seed-color-fg-neutral-muted);
+  cursor: pointer;
+}
+.tabbar__tab[aria-current="page"] {
+  color: var(--seed-color-fg-positive-contrast);
+}
+.tabbar__icon {
+  position: relative;
+  display: inline-flex;
+}
+.tabbar__badge {
+  position: absolute;
+  top: calc(var(--seed-dimension-x1_5) * -1);
+  left: 55%;
+}
+.tabbar__label {
+  font-size: var(--seed-font-size-t3);
+  line-height: 1.2;
+}
+.tabbar__tab[aria-current="page"] .tabbar__label {
+  font-weight: var(--seed-font-weight-bold);
+}

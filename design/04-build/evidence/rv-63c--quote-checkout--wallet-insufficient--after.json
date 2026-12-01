@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-63c",
+  "phase": "after",
+  "screen": "quote-checkout",
+  "state": "wallet-insufficient",
+  "overlay": null,
+  "url": "/quote-checkout?state=wallet-insufficient",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:36.759Z",
+  "screenshot": "design/04-build/evidence/rv-63c--quote-checkout--wallet-insufficient--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=wallet-insufficient-callout]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_warning",
+      "text": "지갑 잔액이 3,008,000원 모자라요 충전하면 바로 결제할 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "width": 358,
+        "height": 67
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_warning",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 97.5
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 97.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1.03,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    }
+  ]
+}

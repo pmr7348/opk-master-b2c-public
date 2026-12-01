@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-67",
+  "phase": "after",
+  "screen": "profile-edit",
+  "state": "reauth",
+  "overlay": null,
+  "url": "/profile-edit?state=reauth",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:08e995be080103bfd7d95d91d3d5a38bf0642ccdcd85816a9918e22abb9d7759",
+  "measuredAt": "2026-11-05T23:54:44.495Z",
+  "screenshot": "design/04-build/evidence/rv-67--profile-edit--reauth--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"state-header\"]",
+      "index": 0,
+      "tag": "section.hero",
+      "text": "문자로 받은 인증번호를 입력해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 56,
+        "width": 390,
+        "height": 190
+      },
+      "fontSize": "26px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.h1",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 151
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 151
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"phone-input\"]",
+      "index": 0,
+      "tag": "input#field:_r_0_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 300,
+        "width": 318,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "input#field:_r_0_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 326
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 326
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

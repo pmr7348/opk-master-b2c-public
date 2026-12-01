@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-14",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "issue-reported",
+  "overlay": null,
+  "url": "/order-detail?state=issue-reported",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:4a3208a3b2067dd5d0d915209e4809ecf139e1ab0cc2da97c8d372a3105dfd92",
+  "measuredAt": "2026-11-05T07:45:18.455Z",
+  "screenshot": "design/04-build/evidence/rv-14--order-detail--issue-reported--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=dispute-banner] .line-block",
+      "index": 0,
+      "tag": "span.seed-inline-banner__description.seed-inline-banner__description--variant_warningWeak",
+      "text": "확인이 끝날 때까지 자동 완료 기한이 멈춰요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 265,
+        "width": 309.5,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-inline-banner__description.seed-inline-banner__description--variant_warningWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-inline-banner__root.seed-inline-banner__root--variant_warningWeak"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 274.5
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 274.5
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=dispute-banner] .line-block",
+      "index": 1,
+      "tag": "span.seed-inline-banner__description.seed-inline-banner__description--variant_warningWeak",
+      "text": "전할 내용이 더 있으면 고객센터에 문의해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 288,
+        "width": 309.5,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-inline-banner__description.seed-inline-banner__description--variant_warningWeak",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 247, 222)",
+        "from": "div.seed-inline-banner__root.seed-inline-banner__root--variant_warningWeak"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 297.5
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 297.5
+          },
+          "rgb": "rgb(255, 247, 222)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

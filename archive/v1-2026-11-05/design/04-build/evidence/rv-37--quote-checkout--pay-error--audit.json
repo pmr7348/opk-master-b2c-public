@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-37",
+  "phase": "audit",
+  "screen": "quote-checkout",
+  "state": "pay-error",
+  "overlay": null,
+  "url": "/quote-checkout?state=pay-error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:318ff5d360bdd650c86890adfae5556b1a4a0adb60a9bf66861647a423b60708",
+  "measuredAt": "2026-11-05T13:21:52.016Z",
+  "screenshot": "design/04-build/evidence/rv-37--quote-checkout--pay-error--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=total-hero-amount]",
+      "index": 0,
+      "tag": "p.total__num",
+      "text": "3,020,000원",
+      "disabled": false,
+      "rect": {
+        "x": 74.8,
+        "y": 319,
+        "width": 240.5,
+        "height": 48
+      },
+      "fontSize": "40px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.total__num",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 80.8,
+            "y": 343
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 70.8,
+            "y": 343
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".pay-bar, [data-testid=pay-bar]",
+      "index": 0,
+      "tag": "div.pb",
+      "text": "다시 결제하기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 760,
+        "width": 390,
+        "height": 84
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 802
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 802
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

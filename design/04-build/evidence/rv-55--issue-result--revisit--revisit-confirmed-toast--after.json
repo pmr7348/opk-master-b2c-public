@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-55",
+  "phase": "after",
+  "screen": "issue-result",
+  "state": "revisit",
+  "overlay": "revisit-confirmed-toast",
+  "url": "/issue-result?state=revisit",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:09.070Z",
+  "screenshot": "design/04-build/evidence/rv-55--issue-result--revisit--revisit-confirmed-toast--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=visit-confirm-banner]",
+      "index": 0,
+      "tag": "span.seed-badge__root.seed-badge__root--size_large",
+      "text": "재방문 12월 14일⁠(월)⁠ 오전",
+      "disabled": false,
+      "rect": {
+        "x": 124.1,
+        "y": 64,
+        "width": 141.9,
+        "height": 24
+      },
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "color": "rgb(31, 106, 26)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_large",
+      "backgroundColor": "rgb(237, 246, 235)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(237, 246, 235)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 130.1,
+            "y": 76
+          },
+          "rgb": "rgb(237, 246, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 120.1,
+            "y": 76
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

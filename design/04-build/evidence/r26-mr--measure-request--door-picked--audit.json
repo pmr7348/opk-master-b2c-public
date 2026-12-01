@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "r26-mr",
+  "phase": "audit",
+  "screen": "measure-request",
+  "state": "door-picked",
+  "overlay": null,
+  "url": "/measure-request?state=door-picked",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:178c4535ba6f934e25656aa9b7d63e705d621df5885207a43017c0ca634012ae",
+  "measuredAt": "2026-11-10T08:31:51.248Z",
+  "screenshot": "design/04-build/evidence/r26-mr--measure-request--door-picked--audit.png",
+  "elements": [
+    {
+      "selector": ".stile .seed-radiomark__root[data-checked]",
+      "index": 0,
+      "tag": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 334,
+        "y": 312,
+        "width": 24,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-radiomark__root.seed-radiomark__root--tone_brand",
+      "backgroundColor": "rgb(42, 127, 58)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(234, 247, 236)",
+        "from": "label.seed-radio__root.seed-radio__root--size_large"
+      },
+      "surface": "rgb(42, 127, 58)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 340,
+            "y": 324
+          },
+          "rgb": "rgb(42, 127, 58)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 330,
+            "y": 324
+          },
+          "rgb": "rgb(234, 247, 236)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.41,
+        "surfaceOnBackdrop": 4.53,
+        "pixelSurfaceOnBackdrop": 4.53
+      }
+    },
+    {
+      "selector": ".seed-action-button--variant_brandSolid",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "다음",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 776,
+        "width": 350,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(200, 80, 26)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-box.bottom-action-area"
+      },
+      "surface": "rgb(200, 80, 26)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 802
+          },
+          "rgb": "rgb(200, 80, 26)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 802
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.55,
+        "surfaceOnBackdrop": 4.55,
+        "pixelSurfaceOnBackdrop": 4.55
+      }
+    },
+    {
+      "selector": ".qhead__step",
+      "index": 0,
+      "tag": "p.qhead__step",
+      "text": "6단계 중 1단계",
+      "disabled": false,
+      "rect": {
+        "x": 147.8,
+        "y": 114,
+        "width": 94.3,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(31, 106, 46)",
+      "textFrom": "p.qhead__step",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 153.8,
+            "y": 125
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 143.8,
+            "y": 125
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.04,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

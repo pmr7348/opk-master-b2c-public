@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "r22-login",
+  "phase": "audit",
+  "screen": "login-start",
+  "state": "signing-in",
+  "overlay": null,
+  "url": "/login-start?state=signing-in",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:38f05ef259e2b057f95b07e297ef5f23c27f4982b2fd42059f6cdc17b2e00e33",
+  "measuredAt": "2026-11-10T05:39:03.476Z",
+  "screenshot": "design/04-build/evidence/r22-login--login-start--signing-in--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=login-hero-wrap]",
+      "index": 0,
+      "tag": "div.login__gfx",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 67,
+        "y": 76.9,
+        "width": 256,
+        "height": 256
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.login__gfx",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 73,
+            "y": 204.9
+          },
+          "rgb": "rgb(237, 246, 235)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 63,
+            "y": 204.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    },
+    {
+      "selector": "[data-testid=login-logo]",
+      "index": 0,
+      "tag": "img.login__logo",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 147,
+        "y": 344.9,
+        "width": 96,
+        "height": 53.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.login__logo",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 153,
+            "y": 371.5
+          },
+          "rgb": "rgb(35, 24, 21)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 143,
+            "y": 371.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.31
+      }
+    },
+    {
+      "selector": "[data-testid=login-title]",
+      "index": 0,
+      "tag": "h1.login__title",
+      "text": "중문 실측부터 시공까지 한 앱에서",
+      "disabled": false,
+      "rect": {
+        "x": 25.7,
+        "y": 410.1,
+        "width": 338.6,
+        "height": 35
+      },
+      "fontSize": "26px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.login__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 31.7,
+            "y": 427.6
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 21.7,
+            "y": 427.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "[data-testid=browse-around]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "둘러보기",
+      "disabled": false,
+      "rect": {
+        "x": 154.8,
+        "y": 784,
+        "width": 80.4,
+        "height": 48
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 160.8,
+            "y": 808
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 150.8,
+            "y": 808
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=login-sheet-area]",
+      "index": 0,
+      "tag": "section.login__actions",
+      "text": "로그인하는 중 네이버로 계속하기 Apple로 계속하기 휴대폰 번호로 계속",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 522,
+        "width": 390,
+        "height": 322
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(25, 25, 25)",
+      "textFrom": "span.slb__busy-text",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.page.login"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 683
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 683
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.58,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

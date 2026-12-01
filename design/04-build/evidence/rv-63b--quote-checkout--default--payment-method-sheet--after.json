@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-63b",
+  "phase": "after",
+  "screen": "quote-checkout",
+  "state": "default",
+  "overlay": "payment-method-sheet",
+  "url": "/quote-checkout?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:34.536Z",
+  "screenshot": "design/04-build/evidence/rv-63b--quote-checkout--default--payment-method-sheet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=payment-method-option-wallet]",
+      "index": 0,
+      "tag": "label.seed-radio__root.seed-radio__root--size_large",
+      "text": "지갑 잔액 12,000원",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 1731,
+        "width": 358,
+        "height": 61
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 1761.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 1761.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

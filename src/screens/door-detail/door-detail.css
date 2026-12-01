@@ -1,0 +1,191 @@
+/* 도어 종류 상세 — design-rules §24.5 · §29 (정보 등급 · 카드 안 간격 x3/x5 · 글자 사다리) · 값은 SEED 토큰만 */
+.dd-stack { gap: var(--seed-dimension-x3); }
+/* 카드 안 간격 두 단계 — 묶음 사이 x5 (§29.6) */
+.dd-card { gap: var(--seed-dimension-x5); }
+/* 1차 → 2차 묶음 사이 x8 (카드 사이 x3 + x5) */
+.dd-gap-group { margin-top: var(--seed-dimension-x5); }
+.dd-skel-icon.seed-skeleton { width: calc(var(--seed-dimension-x16) * 2); height: calc(var(--seed-dimension-x16) * 2); }
+
+/* 제목 두 단계 — 1차 t8 · 2차/3차 t6 (§29.1) */
+.dd-title { margin: 0; font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+.dd-title--1 { font-size: var(--seed-font-size-t8); line-height: var(--seed-line-height-t8); }
+.dd-title--2 { font-size: var(--seed-font-size-t6); line-height: var(--seed-line-height-t6); }
+/* 제목 ↔ 첫 내용 x3 (묶음 간격 x5 에서 x2 를 당긴다) */
+.dd-card > .dd-title { margin-bottom: calc(var(--seed-dimension-x2) * -1); }
+.dd-title--bare { padding-inline: var(--seed-dimension-x5); }
+
+/* 머리 카드 — 큰 3D 그림(바탕 면) · 이름 · 한 줄 · 공간 칩 */
+.dd-head__media {
+  display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x2);
+  padding: var(--seed-dimension-x4) 0 var(--seed-dimension-x3);
+  border: 0; border-radius: var(--seed-radius-r4);
+  background: var(--seed-color-bg-layer-basement);
+  cursor: pointer; font: inherit; color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+.dd-head__media .dd-icon { width: calc(var(--seed-dimension-x16) * 2); height: calc(var(--seed-dimension-x16) * 2); }
+.dd-head__text { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); }
+.dd-name { margin: 0; font-size: var(--seed-font-size-t10); line-height: var(--seed-line-height-t10); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+.dd-oneline { margin: 0; font-size: var(--seed-font-size-t6); line-height: var(--seed-line-height-t6); color: var(--seed-color-fg-neutral-muted); text-wrap: balance; word-break: keep-all; }
+
+/* 칩 — 흰 카드 위에서 면이 보이게 outline + 선 (§29.2) */
+.dd-chips { display: flex; flex-wrap: wrap; gap: var(--seed-dimension-x2); }
+.dd-chips > * { white-space: nowrap; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); color: var(--seed-color-fg-neutral); border: 1px solid var(--seed-color-stroke-neutral-muted); }
+
+/* 글자 사다리 (§29.2) — 판단 문장 t5 · 메타 t4 */
+.dd-text { margin: 0; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); color: var(--seed-color-fg-neutral); text-wrap: pretty; word-break: keep-all; }
+.dd-text--muted { color: var(--seed-color-fg-neutral-muted); }
+.dd-meta { margin: 0; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); color: var(--seed-color-fg-neutral-muted); }
+.dd-lines { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); }
+.dd-top-label { margin: 0 0 var(--seed-dimension-x3); font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral); }
+.dd-price { margin: 0; font-size: var(--seed-font-size-t9); line-height: var(--seed-line-height-t9); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+/* 구분선은 묶음 간격 x5 의 가운데 (§29.6) */
+.dd-divider { width: 100%; margin: calc(var(--seed-dimension-x2_5) * -1) 0; border: 0; border-top: 1px solid var(--seed-color-stroke-neutral-subtle); }
+
+/* 라벨-값 행 — 2열 grid, 값 시작 위치가 줄마다 같다 (§29.8) */
+.dd-kv { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); margin: 0; }
+.dd-kv__row { display: grid; grid-template-columns: calc(var(--seed-dimension-x16) * 1.5) minmax(0, 1fr); column-gap: var(--seed-dimension-x3); align-items: baseline; }
+.dd-kv__row dt { margin: 0; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral-muted); white-space: nowrap; }
+.dd-kv__row dd { margin: 0; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); color: var(--seed-color-fg-neutral); word-break: keep-all; }
+
+/* 항목 · 장점/단점 (같은 체계 · 색 다르게 두지 않는다 · §29.4) */
+.dd-items { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); }
+.dd-item { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); }
+.dd-item__title { margin: 0; display: flex; align-items: center; gap: var(--seed-dimension-x2); font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); text-wrap: pretty; word-break: keep-all; }
+.dd-sign { display: inline-grid; flex: none; place-items: center; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); border-radius: var(--seed-radius-full); background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral); font-weight: var(--seed-font-weight-bold); }
+
+/* 3차 — 선 아이콘 없는 2열 글자 (§29.5) */
+.dd-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--seed-dimension-x3); margin: 0; padding: 0; list-style: none; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); color: var(--seed-color-fg-neutral); }
+
+/* 사례 — 카드 없는 묶음 (제목은 바탕 위 x5 안쪽 · 셀이 카드 · 사진 · 이름 · 캡션 같은 안쪽 여백 x5) */
+.dd-bare { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); margin-top: var(--seed-dimension-x5); }
+.dd-bare .casecell { padding: var(--seed-dimension-x5); }
+.dd-bare .casecell > :first-child { margin-bottom: var(--seed-dimension-x2); }
+.dd-bare .casecell__title,
+.dd-bare .casecell__cap { padding: 0; }
+.dd-case-single .casecell { width: 100%; }
+.dd-cases {
+  display: flex;
+  gap: var(--seed-dimension-x3);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin-inline: calc(var(--seed-dimension-x4) * -1);
+  padding-inline: var(--seed-dimension-x4);
+  scroll-padding-inline: var(--seed-dimension-x4);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.dd-cases::-webkit-scrollbar { display: none; }
+.dd-cases .casecell { flex: none; width: calc(var(--seed-dimension-x16) * 3); scroll-snap-align: start; }
+/* 사례 더 보기 — 사례 카드 사진 자리와 같은 높이 · 같은 위 자리 (§27.1) */
+.dd-cases .dd-cases-more {
+  flex: none;
+  width: calc(var(--seed-dimension-x16) * 3);
+  align-self: flex-start;
+  margin-top: var(--seed-dimension-x5);
+  height: calc(var(--seed-dimension-x16) * 3 - var(--seed-dimension-x5) * 2);
+  display: flex; align-items: center; justify-content: center; gap: var(--seed-dimension-x1);
+  padding: 0; border: 0;
+  border-radius: var(--seed-radius-r4);
+  background: var(--seed-color-bg-neutral-weak);
+  color: var(--seed-color-fg-neutral);
+  font: inherit;
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+  white-space: nowrap;
+  cursor: pointer;
+  scroll-snap-align: start;
+  transition: transform var(--seed-duration-pressed-scale);
+}
+.dd-cases .dd-cases-more:active { transform: scale(var(--seed-scale-s98)); background: var(--seed-color-bg-neutral-weak-pressed); }
+
+/* 문 아이콘 — 닫힘 그림과 열림 그림을 같은 자리에 겹쳐 두고 투명도로 바꾼다 (§25.2 · §25.3) */
+.dd-icon {
+  position: relative;
+  display: block;
+  width: calc(var(--seed-dimension-x16) * 2.5);
+  height: calc(var(--seed-dimension-x16) * 2.5);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: scale var(--seed-duration-pressed-scale) var(--seed-timing-function-pressed-scale);
+}
+.dd-icon:active {
+  scale: var(--seed-scale-s98);
+}
+.dd-icon__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition:
+    opacity calc(var(--seed-duration-d6) * 3) var(--seed-timing-function-easing),
+    transform calc(var(--seed-duration-d6) * 3) var(--seed-timing-function-easing);
+  will-change: transform, opacity;
+}
+/* 닫힘: 닫힌 그림이 보이고, 열린 그림은 들어올 시작 자세(종류별 방향)로 대기 */
+.dd-icon__img--closed {
+  opacity: 1;
+  transform: none;
+}
+.dd-icon__img--open {
+  opacity: 0;
+  transform: translateX(calc(var(--seed-dimension-x3) * -1));
+}
+/* 열림: 반대로 — 나가는 닫힌 그림은 반대 방향 끝값으로 */
+.dd-icon--open .dd-icon__img--closed {
+  opacity: 0;
+  transform: translateX(var(--seed-dimension-x3));
+}
+.dd-icon--open .dd-icon__img--open {
+  opacity: 1;
+  transform: none;
+}
+/* 종류별 방향 이동 (§25.3 표) — 들어오는 그림 시작값(open 그림 · 닫힘 상태) / 나가는 그림 끝값(closed 그림 · 열림 상태) */
+.dd-icon--double-sliding .dd-icon__img--open { transform: scaleX(0.94); }
+.dd-icon--double-sliding.dd-icon--open .dd-icon__img--closed { transform: scaleX(1.06); }
+.dd-icon--pocket .dd-icon__img--open { transform: translateX(var(--seed-dimension-x3)); }
+.dd-icon--pocket.dd-icon--open .dd-icon__img--closed { transform: translateX(calc(var(--seed-dimension-x3) * -1)); }
+.dd-icon--folding .dd-icon__img { transform-origin: left center; }
+.dd-icon--folding .dd-icon__img--open { transform: scaleX(0.9); }
+.dd-icon--folding.dd-icon--open .dd-icon__img--closed { transform: scaleX(1.1); }
+.dd-icon--pivot .dd-icon__img--open { transform: rotateY(12deg); }
+.dd-icon--pivot.dd-icon--open .dd-icon__img--closed { transform: rotateY(-12deg); }
+.dd-icon--swing .dd-icon__img { transform-origin: left center; }
+.dd-icon--swing .dd-icon__img--open { transform: rotateY(-12deg); }
+.dd-icon--swing.dd-icon--open .dd-icon__img--closed { transform: rotateY(12deg); }
+/* 열림 상태의 열린 그림은 위 종류별 시작값보다 항상 제자리 */
+.dd-icon.dd-icon--open .dd-icon__img--open {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .dd-icon,
+  .dd-icon__img {
+    transition: none;
+    will-change: auto;
+  }
+  .dd-icon:active {
+    scale: none;
+  }
+}
+/* 위에서 본 3D 그림 — 카드 폭 가득 */
+.dd-top, .dd-top > * { width: 100%; }
+/* 특징 목록 */
+.dd-features { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); margin: 0; padding: 0; list-style: none; }
+/* 장점 + · 단점 − 기호 — 글자 대신 CSS 선 (코드 안 문구 없음 · 두 기호 같은 체계) */
+.dd-sign { position: relative; }
+.dd-sign::before,
+.dd-sign--plus::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  background: var(--seed-color-fg-neutral);
+  border-radius: var(--seed-radius-full);
+}
+.dd-sign::before { width: var(--seed-dimension-x2_5); height: var(--seed-dimension-x0_5); }
+.dd-sign--plus::after { width: var(--seed-dimension-x0_5); height: var(--seed-dimension-x2_5); }

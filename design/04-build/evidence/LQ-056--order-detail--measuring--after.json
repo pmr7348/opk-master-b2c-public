@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "LQ-056",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "measuring",
+  "overlay": null,
+  "url": "/order-detail?state=measuring",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ccf37a19be1a12611ef7519e8e3fe877953ca6fe0df8647d8f3544a92ef2e325",
+  "measuredAt": "2026-11-24T07:17:47.583Z",
+  "screenshot": "design/04-build/evidence/LQ-056--order-detail--measuring--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=first-card-note]",
+      "index": 0,
+      "tag": "p.card__note.card__note--x5",
+      "text": "방문 당일이라 지금 취소하면 실측비가 환불되지 않아요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 346,
+        "width": 318,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.card__note.card__note--x5",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 355.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 355.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-87",
+  "phase": "audit",
+  "screen": "login-start",
+  "state": "name-saving",
+  "overlay": "signup-name-sheet-saving",
+  "url": "/login-start?state=name-saving",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:1ddb16c82dbfb74628b9a9c89472260820133e73e88dd113acfb4c38d16577af",
+  "measuredAt": "2026-11-06T03:14:19.267Z",
+  "screenshot": "design/04-build/evidence/rv-87--login-start--name-saving--signup-name-sheet-saving--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=signup-name-sheet] input",
+      "index": 0,
+      "tag": "input#field:_r_5_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "text": "",
+      "disabled": true,
+      "rect": {
+        "x": 16,
+        "y": 666,
+        "width": 358,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "input#field:_r_5_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.seed-text-input__root.seed-text-input__root--variant_outline"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 692
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 692
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.36,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=signup-name-input]",
+      "index": 0,
+      "tag": "input#field:_r_5_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "text": "",
+      "disabled": true,
+      "rect": {
+        "x": 16,
+        "y": 666,
+        "width": 358,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "input#field:_r_5_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.seed-text-input__root.seed-text-input__root--variant_outline"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 692
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 692
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.36,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

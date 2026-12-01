@@ -1,0 +1,2087 @@
+{
+ "generatedAt": "2026-11-05T14:34:08.871Z",
+ "tool": "playwright (scratch script, not committed) · round 4",
+ "criteria": "scrollWidth <= clientWidth · outside viewport elements 0 · one-char last lines 0 · touch targets < 40 listed in smallTargets",
+ "widths": {
+  "360": {
+   "checked": 57,
+   "problems": 0,
+   "smallTargetsRows": 0,
+   "rows": [
+    {
+     "id": "measure-request.default",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.loading",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.estimate",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.schedule",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.confirm",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.error",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.out-of-area",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.out-of-area.open-alert-toast",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-method-sheet",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-terms-sheet",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-verify-sheet",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-code-sheet",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-verify-error",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-name-sheet",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.loading",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.error",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.default",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.default.cancel-refund-dialog",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.payment-pending",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.payment-pending.cancel-refund-dialog-payment-pending",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measure-scheduled",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measure-scheduled.cancel-refund-dialog-measure-scheduled",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.quote-ready",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.quote-ready.cancel-refund-dialog-quote-ready",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.production",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.production.cancel-refund-dialog-production",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measuring",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measuring.cancel-refund-dialog-measuring",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.schedule-confirmed",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.schedule-confirmed.cancel-refund-dialog-schedule-confirmed",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.in-progress",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.confirm-pending",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.done",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.closed",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h.change-date-sheet",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h.refund-confirm-dialog",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.issue-reported",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.loading",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.error",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.default",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.default.decline-reason-sheet",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.recalculating",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.loading",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.paying",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.pay-error",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.expired",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.error",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default.issue-report-sheet",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default.issue-reported-toast",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.no-photos",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.no-photos.issue-report-sheet-no-photos",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.review",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.loading",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.error",
+     "opened": true,
+     "scrollWidth": 360,
+     "clientWidth": 360,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    }
+   ]
+  },
+  "390": {
+   "checked": 57,
+   "problems": 0,
+   "smallTargetsRows": 0,
+   "rows": [
+    {
+     "id": "measure-request.default",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.loading",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.estimate",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.schedule",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.confirm",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.error",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.out-of-area",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.out-of-area.open-alert-toast",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-method-sheet",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-terms-sheet",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-verify-sheet",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-code-sheet",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-verify-error",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-name-sheet",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.loading",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.error",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.default",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.default.cancel-refund-dialog",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.payment-pending",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.payment-pending.cancel-refund-dialog-payment-pending",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measure-scheduled",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measure-scheduled.cancel-refund-dialog-measure-scheduled",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.quote-ready",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.quote-ready.cancel-refund-dialog-quote-ready",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.production",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.production.cancel-refund-dialog-production",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measuring",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measuring.cancel-refund-dialog-measuring",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.schedule-confirmed",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.schedule-confirmed.cancel-refund-dialog-schedule-confirmed",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.in-progress",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.confirm-pending",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.done",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.closed",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h.change-date-sheet",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h.refund-confirm-dialog",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.issue-reported",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.loading",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.error",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.default",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.default.decline-reason-sheet",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.recalculating",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.loading",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.paying",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.pay-error",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.expired",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.error",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default.issue-report-sheet",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default.issue-reported-toast",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.no-photos",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.no-photos.issue-report-sheet-no-photos",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.review",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.loading",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.error",
+     "opened": true,
+     "scrollWidth": 390,
+     "clientWidth": 390,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    }
+   ]
+  },
+  "430": {
+   "checked": 57,
+   "problems": 0,
+   "smallTargetsRows": 0,
+   "rows": [
+    {
+     "id": "measure-request.default",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.loading",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.estimate",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.schedule",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.confirm",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.error",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.out-of-area",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.out-of-area.open-alert-toast",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-method-sheet",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-terms-sheet",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-verify-sheet",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-code-sheet",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-verify-error",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-name-sheet",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.loading",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.error",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.default",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.default.cancel-refund-dialog",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.payment-pending",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.payment-pending.cancel-refund-dialog-payment-pending",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measure-scheduled",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measure-scheduled.cancel-refund-dialog-measure-scheduled",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.quote-ready",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.quote-ready.cancel-refund-dialog-quote-ready",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.production",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.production.cancel-refund-dialog-production",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measuring",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measuring.cancel-refund-dialog-measuring",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.schedule-confirmed",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.schedule-confirmed.cancel-refund-dialog-schedule-confirmed",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.in-progress",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.confirm-pending",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.done",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.closed",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h.change-date-sheet",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h.refund-confirm-dialog",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.issue-reported",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.loading",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.error",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.default",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.default.decline-reason-sheet",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.recalculating",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.loading",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.paying",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.pay-error",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.expired",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.error",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default.issue-report-sheet",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default.issue-reported-toast",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.no-photos",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.no-photos.issue-report-sheet-no-photos",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.review",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.loading",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.error",
+     "opened": true,
+     "scrollWidth": 430,
+     "clientWidth": 430,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    }
+   ]
+  },
+  "520": {
+   "checked": 57,
+   "problems": 0,
+   "smallTargetsRows": 0,
+   "rows": [
+    {
+     "id": "measure-request.default",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.loading",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.estimate",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.schedule",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.confirm",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.error",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.out-of-area",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-request.out-of-area.open-alert-toast",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-method-sheet",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-terms-sheet",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-verify-sheet",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-code-sheet",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.sms-verify-error",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.default.signup-name-sheet",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.loading",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "measure-payment.error",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.default",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.default.cancel-refund-dialog",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.payment-pending",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.payment-pending.cancel-refund-dialog-payment-pending",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measure-scheduled",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measure-scheduled.cancel-refund-dialog-measure-scheduled",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.quote-ready",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.quote-ready.cancel-refund-dialog-quote-ready",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.production",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.production.cancel-refund-dialog-production",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measuring",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.measuring.cancel-refund-dialog-measuring",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.schedule-confirmed",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.schedule-confirmed.cancel-refund-dialog-schedule-confirmed",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.in-progress",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.confirm-pending",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.done",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.closed",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h.change-date-sheet",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.unassigned-24h.refund-confirm-dialog",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.issue-reported",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.loading",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "order-detail.error",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.default",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.default.decline-reason-sheet",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.recalculating",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.loading",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.paying",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.pay-error",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.expired",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "quote-checkout.error",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default.issue-report-sheet",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.default.issue-reported-toast",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.no-photos",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.no-photos.issue-report-sheet-no-photos",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.review",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.loading",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    },
+    {
+     "id": "completion-review.error",
+     "opened": true,
+     "scrollWidth": 520,
+     "clientWidth": 520,
+     "outside": [],
+     "smallTargets": [],
+     "oneCharLines": []
+    }
+   ]
+  }
+ }
+}

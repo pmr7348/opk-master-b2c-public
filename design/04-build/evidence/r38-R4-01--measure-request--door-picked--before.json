@@ -1,0 +1,380 @@
+{
+  "tool": "measure",
+  "tag": "r38-R4-01",
+  "phase": "before",
+  "screen": "measure-request",
+  "state": "door-picked",
+  "overlay": null,
+  "url": "/measure-request?state=door-picked",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:939005ae9b0707a6e9c337c8da0751a87b20c9b39ba743015075bd52315a3ce3",
+  "measuredAt": "2026-11-12T02:56:17.918Z",
+  "screenshot": "design/04-build/evidence/r38-R4-01--measure-request--door-picked--before.png",
+  "elements": [
+    {
+      "selector": ".stile__alias",
+      "index": 0,
+      "tag": "span.stile__alias",
+      "text": "3~6연동",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 424,
+        "width": 142,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.stile__alias",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "label.seed-radio__root.seed-radio__root--size_large"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 433.5
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 433.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".stile__alias",
+      "index": 1,
+      "tag": "span.stile__alias",
+      "text": "미서기",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 424,
+        "width": 142,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.stile__alias",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(234, 247, 236)",
+        "from": "label.seed-radio__root.seed-radio__root--size_large"
+      },
+      "surface": "rgb(234, 247, 236)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 433.5
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 433.5
+          },
+          "rgb": "rgb(234, 247, 236)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.99,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 5.99
+      }
+    },
+    {
+      "selector": ".stile__alias",
+      "index": 2,
+      "tag": "span.stile__alias",
+      "text": "센터 오픈",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 633,
+        "width": 142,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.stile__alias",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "label.seed-radio__root.seed-radio__root--size_large"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 642.5
+          },
+          "rgb": "rgb(229, 231, 233)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 642.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.24
+      }
+    },
+    {
+      "selector": ".stile__alias",
+      "index": 3,
+      "tag": "span.stile__alias",
+      "text": "인입",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 633,
+        "width": 142,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.stile__alias",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "label.seed-radio__root.seed-radio__root--size_large"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 642.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 642.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".stile__alias",
+      "index": 4,
+      "tag": "span.stile__alias",
+      "text": "히든",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 842,
+        "width": 142,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.stile__alias",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "label.seed-radio__root.seed-radio__root--size_large"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 851.5
+          },
+          "rgb": "rgb(172, 176, 184)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 851.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.17
+      }
+    },
+    {
+      "selector": ".stile__alias",
+      "index": 5,
+      "tag": "span.stile__alias",
+      "text": "접이식",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 842,
+        "width": 142,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.stile__alias",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "label.seed-radio__root.seed-radio__root--size_large"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 851.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 851.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".stile__alias",
+      "index": 6,
+      "tag": "span.stile__alias",
+      "text": "중앙",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 1051,
+        "width": 142,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.stile__alias",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "label.seed-radio__root.seed-radio__root--size_large"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 1060.5
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 1060.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ".stile__alias",
+      "index": 7,
+      "tag": "span.stile__alias",
+      "text": "스윙",
+      "disabled": false,
+      "rect": {
+        "x": 216,
+        "y": 1051,
+        "width": 142,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span.stile__alias",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "label.seed-radio__root.seed-radio__root--size_large"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 222,
+            "y": 1060.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 212,
+            "y": 1060.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

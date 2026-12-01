@@ -1,0 +1,659 @@
+{
+  "components": [
+    {
+      "name": "StepProgress",
+      "reason": "SEED 에 단계 진행 표시(스텝퍼)가 없다. 실측 5단계 · 시공 5단계를 보여 준다 (레퍼런스 부족 4 — llm-inferred 보강). B안(토스 소프트 카드)에서는 가로 5칸 막대 두 묶음으로 한눈에 전체 위치를 보여 준다.",
+      "spec": {
+        "structure": "한 카드 안에 묶음 둘(실측 · 시공)을 세로로. 묶음 = 제목 줄('실측 단계 · 5단계 중 5단계', t5 굵게, 시작 전 묶음은 보조색 '시공 단계 · 견적 결제 후 시작해요') → 가로 5칸 막대(높이 x2, 칸 사이 x1_5, 완료 · 현재 = 그린 채움, 대기 = stroke-neutral-muted) → 칸마다 단계 이름(t4, 현재 단계 이름만 `fg-positive-contrast` 굵게(LQ-064 — 막대와 같은 그린 한 뜻, 주황 아님) · 지난 단계 본문색 · 아직 안 온 단계 보조색, 어절 단위 text-wrap balance, 한 줄 고정 nowrap 금지). 두 묶음 사이: 위 구분선 1px(stroke-neutral-subtle) + 위 x5 · 묶음 간 x6. 세로 체크 목록 · 접힘 · 점 5개는 쓰지 않는다(A안 폐기). 【ui-19】 단계 이름 칸 min-height calc(1.35em * 2) · 위 정렬 — 360 에서 두 줄 · 한 줄 이름이 섞여도 막대 아래 높이가 같다.",
+        "props": {
+          "phase": "measure|build",
+          "steps": "{label,state}[5]",
+          "titleMuted": "boolean (시작 전 묶음 = true)"
+        },
+        "states": [
+          "done",
+          "current",
+          "todo"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-positive-solid",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-color-stroke-neutral-subtle",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-font-size-t4",
+        "--seed-font-size-t5",
+        "--seed-font-weight-bold",
+        "--seed-dimension-x1_5",
+        "--seed-dimension-x2",
+        "--seed-dimension-x3_5",
+        "--seed-dimension-x5",
+        "--seed-dimension-x6",
+        "--seed-radius-full",
+        "--seed-color-fg-positive-contrast"
+      ],
+      "usedIn": [
+        "order-detail.default",
+        "order-detail.payment-pending",
+        "order-detail.measure-scheduled",
+        "order-detail.quote-ready",
+        "order-detail.production",
+        "order-detail.confirm-pending",
+        "order-detail.done",
+        "order-detail.closed",
+        "order-detail.unassigned-24h",
+        "order-detail.issue-reported",
+        "order-detail.measuring",
+        "order-detail.schedule-confirmed",
+        "order-detail.in-progress",
+        "order-detail.as-requested",
+        "order-detail.cancelled",
+        "order-detail.done-review-pending",
+        "order-detail.done-review-published",
+        "order-detail.done-review-private",
+        "order-detail.default-notif-off",
+        "order-detail.schedule-pick",
+        "order-detail.schedule-change-requested"
+      ],
+      "colorRound": "2026-11-10 새 브랜드 색 — 주황=주 행동 · 그린=선택/완료/진행 (design-rules §20.21)"
+    },
+    {
+      "name": "MasterCard",
+      "reason": "기사님 신뢰 정보(아바타 · 이름 · OPK 교육 이수 · 별점 · 후기 수 · 소속) + 전화 · 채팅을 한 묶음으로 보여 주는 SEED 부품이 없다. SEED Avatar · Badge · ActionButton 을 조립한 화면 부품이라 한 번만 정의한다 (B안: 카드 안에 들어가는 한 묶음). 아바타는 프로필 사진(원형)이고 사진이 없으면 이니셜 원으로 돌아간다(SEED Avatar.Image + Avatar.Fallback).",
+      "spec": {
+        "structure": "흰 카드(섹션 제목 '담당 기사님') 안 → 윗줄(Avatar 48(프로필 사진, 원형 — 사진이 없거나 못 불러오면 이니셜 원) · 이름 t6 굵게 + Badge(positive weak medium) · 별점 아이콘 + 평점 · 후기 수 · 소속 t4 보조색) → 아랫줄 ActionButton neutralWeak medium(높이 x10) 전화 · 채팅 같은 크기 2열(사이 x2) → 안심번호 안내(t4 보조색 + 방패 아이콘, 위 x4). 상태 주 버튼이 '기사님께 전화'인 상태(measure-scheduled · measuring)에서는 showCall=false 로 채팅 1개(전체 폭)만 둔다(ui-detail:H). 【ui-36 · ui-41】 아바타 폴백(사진 없음) = fg-positive 면(그린 · 주황이 번지지 않게 §20.21.4) + fg-neutral-inverted 굵은 이니셜(48 칸 t6). 카드 안 버튼 바로 위에 안내 줄(master-call-note, t4 muted)을 둘 수 있다 — measure-scheduled 의 전화 안내(ui-41).",
+        "props": {
+          "name": "string",
+          "company": "string",
+          "rating": "string",
+          "reviews": "number",
+          "showCall": "boolean (기본 true — 상태 주 버튼이 전화이면 false)",
+          "buttonSize": "medium",
+          "photoSrc": "string | undefined — 프로필 사진 주소(가안: Unsplash 사진). 없으면 이니셜 원",
+          "photoAlt": "string — 대체 텍스트 = 문구 키 common.order.master.avatar-alt ({name} 기사님 프로필 사진)"
+        },
+        "states": [
+          "default",
+          "전화 숨김(showCall=false · 채팅만)",
+          "후기 0건(별점 대신 안내 문구)",
+          "사진 없음/불러오기 실패(Avatar.Fallback — 이름 첫 글자 이니셜 원)"
+        ],
+        "avatar": {
+          "component": "SEED Avatar(Avatar.Root · Avatar.Image · Avatar.Fallback)",
+          "size": "48 (Avatar size=48 · 모든 상태 같은 크기)",
+          "shape": "원형 — SEED Avatar 기본 · --seed-radius-full",
+          "image": "정사각 · object-fit cover · 얼굴이 가운데에 오게 잘라 둔다",
+          "alt": "의미 있는 사진이라 alt 를 둔다 — 문구 키 common.order.master.avatar-alt (예: {name} 기사님 프로필 사진). 이름이 옆에 있어도 비우지 않는다",
+          "fallback": "사진 주소가 없거나 로딩에 실패하면 Avatar.Fallback 으로 이름 첫 글자 이니셜을 같은 48 원 안에 보인다(줄 높이 · 이름 위치 불변). 면 = fg-positive(진한 그린 5.01:1 — 주황이 번지지 않게 §20.21.4) · 글자 = fg-neutral-inverted 굵은 이니셜(spec.structure ui-36 · ui-41 과 같음)",
+          "source": "가안 — 실제 기사님 프로필로 교체 전까지 Unsplash 사진. 출처는 asset-manifest.md 에 기록"
+        }
+      },
+      "tokens": [
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-fg-warning",
+        "--seed-font-size-t4",
+        "--seed-font-size-t6",
+        "--seed-font-weight-bold",
+        "--seed-dimension-x1",
+        "--seed-dimension-x1_5",
+        "--seed-dimension-x2",
+        "--seed-dimension-x4",
+        "--seed-dimension-x5",
+        "--seed-radius-full",
+        "--seed-color-fg-positive",
+        "--seed-color-fg-neutral-inverted"
+      ],
+      "usedIn": [
+        "order-detail.measure-scheduled",
+        "order-detail.quote-ready",
+        "order-detail.production",
+        "order-detail.confirm-pending",
+        "order-detail.done",
+        "order-detail.issue-reported",
+        "order-detail.measuring",
+        "order-detail.schedule-confirmed",
+        "order-detail.in-progress",
+        "order-detail.as-requested",
+        "order-detail.done-review-pending",
+        "order-detail.done-review-published",
+        "order-detail.done-review-private",
+        "order-detail.schedule-pick",
+        "order-detail.schedule-change-requested"
+      ],
+      "colorRound": "2026-11-10 새 브랜드 색 — 아바타 폴백 = 그린(fg-positive 면 + fg-neutral-inverted 이니셜 · 주황 번짐 방지, design-rules §20.21.4)"
+    },
+    {
+      "name": "AmountRows",
+      "reason": "SEED 에 라벨 왼쪽 · 금액 오른쪽 · 차감 색 · 총액 굵게 · 합계 구분선을 가진 금액 목록이 없다 (List 는 제목 + 상세 구조라 오른쪽 정렬 금액과 합계 행을 지원하지 않음). 실측비 · 시공 결제 · 주문 상세 결제 내역에서 재사용.",
+      "spec": {
+        "structure": "테두리 없는 행(라벨 t5 보조색 왼쪽 · 금액 t5 중간 굵기 오른쪽, 숫자 고정폭, 행 위아래 x3_5) × N → 차감 행(그린 − + 라벨) → 합계 행(같은 t5 에 굵게 · 라벨도 본문색 굵게 · 위 구분선 1px · 위 x1) — 합계 행은 굵기만 키운다(맨 위 큰 총액과 이중 강조 금지). 부가세 포함은 화면 맨 위 큰 총액 옆 Badge 에 한 번만 둔다. 흰 카드 안에 놓인다. 결제 내역(order-detail payment-list)처럼 금액 행 + 상태 행이 쌍으로 이어지면 쌍과 쌍 사이에만 묶음 간격 `--seed-dimension-x4` 를 더한다(쌍 안 간격 그대로 — LQ-038, 상태가 어느 금액 행에 딸린 것인지 보이게).",
+        "props": {
+          "lines": "{label,amount,minus?,desc?}[]",
+          "total": "{label,amount}",
+          "vatIncluded": "boolean",
+          "mode": "amount|when-amount (기본 amount)",
+          "pairs": "boolean (금액 행 + 상태 행 쌍 모드 — 쌍 사이 x4, order-detail payment-list)"
+        },
+        "states": [
+          "default",
+          "recalculating(금액 Skeleton)",
+          "환불 금액 1줄(취소 확인창 cancel-refund-amount · 상태별 값)",
+          "desc 슬롯(금액 항목 설명)",
+          "when-amount(언제 · 얼마 표)"
+        ],
+        "round2026_11_11": "【2026-11-11 · B-03 · B-15】 (1) desc 슬롯: 라벨 바로 아래 t4 보조색 한 줄(라벨 ↔ 설명 x0_5). 없으면 줄이 없다. 금액은 라벨 첫 줄과 같은 기준선. (2) mode=when-amount: 왼쪽 = 언제(t5 본문색) · 오른쪽 = 얼마(텍스트 값, t5 중간 굵기). 첫 줄은 머리줄(언제 · 얼마, t4 보조색). 값이 '환불 없음' 계열이면 fg-warning-contrast 굵게(놓치면 안 되는 반대쪽 사실). 금액 · 차감 · 합계 행은 없다. measure-payment 취소 · 환불 표에 쓴다."
+      },
+      "tokens": [
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-positive-contrast",
+        "--seed-color-stroke-neutral-subtle",
+        "--seed-dimension-x1",
+        "--seed-dimension-x3_5",
+        "--seed-dimension-x4",
+        "--seed-font-size-t5",
+        "--seed-font-weight-medium",
+        "--seed-font-weight-bold",
+        "--seed-font-size-t4",
+        "--seed-color-fg-warning-contrast",
+        "--seed-dimension-x0_5"
+      ],
+      "usedIn": [
+        "measure-payment.default",
+        "order-detail.default",
+        "order-detail.payment-pending",
+        "order-detail.measure-scheduled",
+        "order-detail.quote-ready",
+        "order-detail.production",
+        "order-detail.confirm-pending",
+        "order-detail.done",
+        "order-detail.closed",
+        "order-detail.unassigned-24h",
+        "order-detail.issue-reported",
+        "order-detail.measuring",
+        "order-detail.schedule-confirmed",
+        "order-detail.in-progress",
+        "quote-checkout.default",
+        "quote-checkout.pay-error",
+        "measure-payment.existing-member",
+        "measure-payment.name-saving",
+        "measure-payment.name-save-error",
+        "order-detail.cancelled",
+        "order-detail.done-review-pending",
+        "order-detail.done-review-published",
+        "order-detail.done-review-private",
+        "order-detail.default-notif-off",
+        "order-detail.schedule-pick",
+        "order-detail.schedule-change-requested"
+      ],
+      "colorRound": "2026-11-10 새 브랜드 색 — 주황=주 행동 · 그린=선택/완료/진행 (design-rules §20.21)"
+    },
+    {
+      "name": "PayBar",
+      "reason": "SEED 에 하단 고정 결제 바(안전영역 포함 · 금액이 들어간 전체 폭 버튼)가 없다. 결제 화면에서 재사용 (ref:toss 052 · 038).",
+      "spec": {
+        "structure": "화면 하단 sticky(position: sticky; bottom: 0, 안전 영역 포함) 흰 바 · 위 모서리만 r6 · 위 구분선 없음 → ActionButton brandSolid large 전체 폭 1개 (문구 '{금액} 결제하기'). 좌우 x5 · 위 x4 · 아래 x4 + 안전 영역. 비활성 시 회색 면(bg-disabled) + 안쪽 1px 선(stroke-neutral-weak) + 한 단계 진한 글자(fg-neutral-subtle), 위치 · 크기는 활성과 같음 (design-rules §4). 480 초과 폭에서는 콘텐츠와 같은 폭(480).",
+        "props": {
+          "label": "string",
+          "disabled": "boolean"
+        },
+        "states": [
+          "enabled",
+          "disabled(동의 전 · 재계산 중)",
+          "pending(처리 중)",
+          "disabled-hint-tap(§23.5)"
+        ],
+        "smallScreen": "비활성 동안 위 힌트가 눌림 칸(ghost xsmall) — 누르면 환불 동의 카드로 스크롤 · 포커스"
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-color-bg-brand-solid",
+        "--seed-color-bg-disabled",
+        "--seed-color-stroke-neutral-weak",
+        "--seed-color-fg-neutral-subtle",
+        "--seed-radius-r6",
+        "--seed-dimension-x5",
+        "--seed-dimension-x4",
+        "--seed-dimension-spacing-y-screen-bottom"
+      ],
+      "usedIn": [
+        "measure-payment.default",
+        "quote-checkout.default",
+        "quote-checkout.recalculating",
+        "quote-checkout.pay-error",
+        "measure-payment.existing-member",
+        "measure-payment.name-saving",
+        "measure-payment.name-save-error"
+      ],
+      "colorRound": "2026-11-10 — 주황 유지(bg-brand-solid = 진한 주황 #C8501A, 흰 글자 4.55:1)"
+    },
+    {
+      "name": "QuestionProgress",
+      "reason": "SEED 에 가로 진행 막대(Progress bar)가 없다 (ProgressCircle 만 있음). 실측 의뢰 질문 단계 위에 둔다. B안은 전체 단계 수만큼 칸으로 나뉜 막대다.",
+      "spec": {
+        "structure": "앱 바 바로 아래, 좌우 x4 · 위 x2 · 전체 단계 수(6)만큼 칸 막대 — 칸 높이 x1_5, 칸 사이 x1_5, 현재 단계까지 그린 채움 · 나머지 stroke-neutral-muted, 둥근 끝. 막대는 장식이 아니라 위치 표시라 role=progressbar + aria-valuenow 를 둔다. '6단계 중 1단계' 글자는 이 부품이 아니라 아래 가운데 정렬 질문 머리글의 SEED Text(t5 굵게 · 그린 글자)가 맡는다. 【v3 재사용 — signup-step-indicator】 로그인 · 가입 시트 머리(손잡이 아래)에 total=3 으로 쓴다: 막대 3칸 + 오른쪽 한 줄 글자(t4 굵게 그린, 글자 오른쪽 끝과 닫기 버튼 왼쪽 끝 사이 최소 x3 — 오른쪽 x14 비움, 측정 확인 · rv-86). 휴대폰 판정 전은 막대 없이 글자만. 【ui-34】 signup-step-indicator 의 오른쪽 라벨 칸은 폭 고정(calc(x16 * 1.5) · 오른쪽 정렬) — 단계가 바뀌어도 막대 길이가 흔들리지 않는다. 단계가 1개인 시트(기존 회원 인증)는 막대와 라벨을 모두 숨긴다. 【v13 두 구간】 total 은 6(가격 알아보기) 또는 3(실측 예약: 주소 · 일정 · 현장 사진). 칸 수만 다르고 모양 · 토큰은 같다. estimate 계열 · confirm · out-of-area · error · loading 에는 그리지 않는다.",
+        "props": {
+          "current": "number",
+          "total": "number"
+        },
+        "states": [
+          "default"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-positive-solid",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-dimension-x1_5",
+        "--seed-dimension-x2",
+        "--seed-dimension-x4",
+        "--seed-radius-full",
+        "--seed-font-size-t4",
+        "--seed-color-fg-positive-contrast",
+        "--seed-font-weight-bold",
+        "--seed-dimension-x14"
+      ],
+      "usedIn": [
+        "measure-request.default",
+        "measure-request.loading",
+        "measure-request.estimate",
+        "measure-request.schedule",
+        "measure-request.confirm",
+        "login-start.default",
+        "login-start.existing-member",
+        "login-start.name-saving",
+        "login-start.name-save-error",
+        "measure-payment.default",
+        "measure-payment.existing-member",
+        "measure-payment.name-saving",
+        "measure-payment.name-save-error",
+        "measure-request.door-picked",
+        "measure-request.step-place",
+        "measure-request.step-width",
+        "measure-request.step-existing",
+        "measure-request.step-address",
+        "measure-request.step-extra",
+        "measure-request.estimate-unsure"
+      ],
+      "colorRound": "2026-11-10 새 브랜드 색 — 주황=주 행동 · 그린=선택/완료/진행 (design-rules §20.21)"
+    },
+    {
+      "name": "PhotoCompare",
+      "reason": "SEED 에 시공 전 · 후 사진을 나란히 비교하는 부품이 없다. 완료 확인의 핵심 증거 영역.",
+      "spec": {
+        "structure": "2열 그리드 — 열마다 ImageFrame(4:3 · r3) + 아래 라벨('시공 전' · '시공 후', t4 굵게 — t3 는 판단 근거 글에 쓰지 않는다). 흰 카드 안에 놓인다. 사진 탭하면 확대(목업). 사진이 없으면 렌더하지 않고 no-photos 안내로 대체.",
+        "props": {
+          "before": "string[]",
+          "after": "string[]"
+        },
+        "states": [
+          "default",
+          "no-photos(렌더 안 함)",
+          "compact-scroll(§23.8, 높이 640 이하)"
+        ],
+        "smallScreen": "가로 스크롤 한 줄 · 사진 폭 ≈ 카드 안쪽 절반"
+      },
+      "tokens": [
+        "--seed-radius-r3",
+        "--seed-dimension-x2",
+        "--seed-font-size-t4",
+        "--seed-font-weight-bold",
+        "--seed-color-fg-neutral-muted"
+      ],
+      "usedIn": [
+        "completion-review.default"
+      ]
+    },
+    {
+      "name": "StarRating",
+      "reason": "SEED 에 별점 입력(5단계 + 단계 라벨)이 없다 (ReactionButton 은 좋아요용). 후기 등록의 필수 입력이다. 레퍼런스 cmp-11 의 단계 라벨(아쉬워요~최고예요)을 붙인다.",
+      "spec": {
+        "structure": "별 5개(각 x8 · 터치 영역 x10 이상) — 채움 = 금색(fg-warning, 흰 면 4.12:1 · 비텍스트 3:1 이상 — §20.21.4 · rv-124, 별점은 앱 전체 한 색) · 빈 별 = 회색. 아래 단계 라벨 t4 굵게(가운데 정렬). 흰 카드 안에 놓인다. 별을 누르기 전에는 [후기 등록] 비활성(ux-08). 【ui-37】 읽기 전용 small: 별 5개(각 x5) · 누르기 · 단계 라벨 없음 — order-detail.done · as-requested 의 \"내가 남긴 후기\"에 고른 장점 태그(Badge neutral weak medium)와 함께 쓴다. 【v6】 home 사례 상세 시트(case-detail-sheet)와 order-detail 내 후기 카드(my-review-card)에서 읽기 전용 small 로 쓴다(시트는 옆에 숫자 t5 굵게).",
+        "props": {
+          "value": "0..5",
+          "onChange": "fn",
+          "readOnly": "boolean (true 면 누를 수 없는 표시용)",
+          "size": "default|small (small = 별 x5, 단계 라벨 없음)"
+        },
+        "states": [
+          "empty",
+          "selected",
+          "readOnly-small"
+        ],
+        "round2026_11_11": "【2026-11-11 · C-09】 order-detail.done 후기 남기기 카드(review-prompt-card)에서 size=default 입력 모양으로 쓴다. 별을 누르면 값이 채워진 채 completion-review review 로 건너간다(카드에서는 저장하지 않음). 별 아래 단계 라벨은 두지 않는다(카드 안 공간 · 바로 다음 화면에서 보임)."
+      },
+      "tokens": [
+        "--seed-color-fg-warning",
+        "--seed-color-bg-neutral-weak",
+        "--seed-dimension-x8",
+        "--seed-dimension-x10",
+        "--seed-font-size-t4",
+        "--seed-dimension-x5"
+      ],
+      "usedIn": [
+        "completion-review.review",
+        "order-detail.done",
+        "order-detail.as-requested",
+        "home.default",
+        "home.multiple",
+        "home.no-order",
+        "home.logged-out",
+        "order-detail.done-review-pending",
+        "order-detail.done-review-published",
+        "order-detail.done-review-private",
+        "case-list.default",
+        "case-list.filtered",
+        "case-list.from-measure"
+      ],
+      "colorRound": "2026-11-10 — 별 채움 금색 fg-warning(#9B7821, rv-124 · 평점 별 전용, design-rules §20.21.5-5). 주황 아님"
+    },
+    {
+      "name": "SelectTile",
+      "reason": "선택된 타일을 '옅은 그린 면 + 그린 2px 선 + 체크'로 보여 주는 SEED 부품이 없다. SEED SelectBox(CheckSelectBox · RadioSelectBox)는 선택선이 `stroke-neutral-contrast`(검정)라 앱 전체 '선택됨 = 그린 한 가지' 규칙(pv-02)과 어긋나고, Chip 은 위 아이콘 · 제목 · 보조 줄 · 설명을 담는 칸 구조가 없다. SEED RadioGroup / Checkbox 의 입력 동작(키보드 · 접근성)은 그대로 쓰고 겉모양만 입힌다 (시안 b.css 의 .t-opts--tiles · .tb-tile 을 정식 부품으로).",
+      "spec": {
+        "structure": "RadioGroup.Item(단일 선택) 또는 Checkbox(복수 선택)를 감싼 한 칸. layout 3종 — choice: 2열 큰 선택 타일(위 3D 아이콘 칸 72 → 제목 t5 중간 굵기 → 별칭 줄 t4(고정 자리) → 설명 t4 보조색(2줄 자리), 안쪽 x4, 모서리 r4, 흰 면, 라디오는 오른쪽 위 x4 같은 자리) / wide: 같은 칸이 2열을 모두 차지(아이콘 56 왼쪽 + 제목 한 줄, 가운데 세로 정렬, 라디오 오른쪽 위 같은 자리) / option: 3열 면 타일(높이 x14, 연회색 면 basement, 가운데 라벨 t5 중간 굵기, 모서리 r3). 선택됨 = 면 bg-positive-weak + 안쪽 2px stroke-positive-solid + (option 은 체크 아이콘, 글자 fg-positive-contrast 굵게, choice 는 제목 굵게). 【§20.11 — pv-15 · pv-21 폐기】 choice 8칸은 아이콘 72 → 이름 1줄 → 별칭 1줄 → 설명 2줄(최소 높이)의 짜임이 칸마다 고정되고 8칸 모두 같은 높이 · 같은 시작선이다(별칭 · 설명은 8칸 모두 있음, 빈 줄을 숨기거나 짝 칸 자리를 따로 두지 않음). wide(모르겠어요)만 예외. 아이콘 칸은 고정 72 · contain · 칸 왼쪽 끝 = 제목 시작선이고 아이콘별 보정은 없다(design-rules §14). 놓이는 바탕에 따라 미선택 면이 다르다(rv-56): 연회색 바탕 위(measure-request 등) = 흰 면 bg-layer-default, 흰 시트 안(revisit-slot-sheet 등 BottomSheet 안) = 연회색 면 bg-neutral-weak — prop `surface`(on-basement|on-sheet)로 받고 코드에서 바탕을 추측하지 않는다. 【ui-29】 보충 줄은 t4 fg-neutral 중간 굵기(본문색 — 설명보다 한 단계 진함), 설명은 t4 fg-neutral-muted 보통, 보충 ↔ 설명 x1. 【라운드 19 §20.16】 option + density=compact: 높이 x10(40), 좌우 안쪽 x1, 라벨 t4(선택 시 bold), 한 줄(nowrap), 체크는 오른쪽 위 모서리에 걸친 지름 x4 진한 그린 원(fg-positive 면 + 흰 체크 5.0:1). density 없으면 기존 option(높이 x14).",
+        "props": {
+          "layout": "choice|wide|option",
+          "surface": "on-basement|on-sheet",
+          "multiple": "boolean",
+          "checked": "boolean",
+          "iconSrc": "string?",
+          "title": "string",
+          "alias": "string?",
+          "description": "string?",
+          "density": "regular|compact (option 전용 — compact 는 높이 x10, quote-checkout 3열 옵션만)",
+          "figure": "ReactNode? (wide 전용 - 있으면 iconSrc 대신. 2026-11-13: SEED ImageFrame 3D 그림 96x75 칸)",
+          "badge": "ReactNode? (choice 전용 - 아이콘 줄 오른쪽 아래)",
+          "tone": "default|hard (hard = 회색 면 + 이유 줄)"
+        },
+        "states": [
+          "default",
+          "checked",
+          "pressed",
+          "disabled"
+        ],
+        "round2026_11_11": "【2026-11-11】 (1) wide 는 아이콘 없이도 쓴다: 폭 구간(step-width-tile, 제목 + 기준 글 t4 1줄). (2) option 을 전체 폭 한 줄(1열)로 쓴다: 시공 일정 후보(install-slot-tile, surface=on-sheet, 라벨 한 줄 '날짜 · 시간대'). 새 layout 을 만들지 않고 열 수만 바꾼다.",
+        "round2026_11_13": "【2026-11-13】 (1) figure 슬롯: 아이콘 대신 선 그림(InstallConditionFigure) 72x56 을 wide 왼쪽 칸에 둔다(옆벽 · 천장 타일). (2) choice 에 badge 슬롯 · tone=hard: 아이콘 줄 오른쪽 아래 고정 자리에 Badge(추천), 회색(어려움)은 면 bg-neutral-weak + 설명 자리를 이유 줄(fg-warning-contrast)로 대체, 선택되면 연그린 면이 우선. 모든 타일에 같은 자리라 높이 불변(20.11 짜임 유지). 새 layout 없음.",
+        "round2026_11_13_figure": "【2026-11-13 개정】 figure 칸 72x56 -> 가로 calc(x16*1.5)=96 · 세로 9:7 ≈ 75(3D 디테일 확보). 타일 높이 = 그림 세로 + 위아래 x2 씩 이상(약 91), 모르겠어요 · 그림 없는 wide 는 기존 높이. 높이 640 이하: 그림 가로 calc(x16*1.25)=80 세로 ≈ 62. 그림 InstallConditionFigure(Custom SVG)는 폐기, SEED ImageFrame 으로 대체."
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-color-bg-layer-basement",
+        "--seed-color-bg-neutral-weak",
+        "--seed-color-bg-positive-weak",
+        "--seed-color-stroke-positive-solid",
+        "--seed-color-fg-positive-contrast",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-font-size-t4",
+        "--seed-font-size-t5",
+        "--seed-font-weight-medium",
+        "--seed-font-weight-bold",
+        "--seed-dimension-x1",
+        "--seed-dimension-x0_5",
+        "--seed-dimension-x2",
+        "--seed-dimension-x2_5",
+        "--seed-dimension-x3_5",
+        "--seed-dimension-x4",
+        "--seed-dimension-x14",
+        "--seed-radius-r3",
+        "--seed-radius-r4",
+        "--seed-dimension-x10",
+        "--seed-color-fg-positive",
+        "--seed-color-fg-neutral-inverted",
+        "--seed-color-fg-warning-contrast"
+      ],
+      "usedIn": [
+        "measure-request.default",
+        "quote-checkout.default",
+        "issue-result.revisit",
+        "measure-request.door-picked",
+        "measure-request.step-place",
+        "measure-request.step-width",
+        "measure-request.step-existing",
+        "measure-request.step-address",
+        "order-detail.schedule-pick",
+        "measure-request.door-recommended",
+        "measure-request.door-preselected",
+        "measure-request.step-sidewall",
+        "measure-request.step-ceiling",
+        "measure-request.step-wallwork",
+        "measure-request.door-fit-hard"
+      ],
+      "colorRound": "2026-11-10 새 브랜드 색 — 주황=주 행동 · 그린=선택/완료/진행 (design-rules §20.21)"
+    },
+    {
+      "name": "BottomTabBar",
+      "reason": "SEED 에 앱 하단 탭 바(홈 · 내 주문 · 마이, 아이콘 + 라벨, 안전 영역 포함)가 없다. SEED Tabs 는 화면 위 가로 전환용이다. 탭 화면 3개(home · my-orders · my)가 같은 부품을 쓴다 (ref:soomgo · karrot · baemin · toss — 라벨 항상 표시, cmp-13).",
+      "spec": {
+        "structure": "화면 아래 sticky(안전 영역 포함) 흰 바 · 위 모서리 r6 · 위 구분선 없음 · 3칸 같은 폭 · 칸 = 아이콘 24 위 + 라벨 t3 아래 · 높이 x14 이상 · 현재 칸 = 아이콘 · 라벨 그린(fg-positive-contrast) + 라벨 굵게, 나머지 = 보조색(fg-neutral-muted). 내 주문 칸의 할 일 숫자 배지는 SEED NotificationBadge 를 아이콘 오른쪽 위에 얹는다(0 이면 표시 안 함). 탭 화면에서 하단 행동 영역 자리를 대신한다 — 주 버튼은 본문 카드 안에 둔다. 아이콘은 단색 인라인 SVG(선 2px) — 3D 아이콘은 쓰지 않는다(작은 크기 가독성). 480 초과 폭에서는 콘텐츠와 같은 폭.",
+        "props": {
+          "current": "home | orders | my",
+          "ordersBadge": "number | undefined"
+        },
+        "states": [
+          "home current",
+          "orders current",
+          "my current",
+          "orders + badge"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-radius-r6",
+        "--seed-dimension-x14",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-color-fg-positive-contrast",
+        "--seed-dimension-spacing-y-screen-bottom",
+        "--seed-font-size-t3",
+        "--seed-font-weight-bold"
+      ],
+      "usedIn": [
+        "home.default",
+        "home.multiple",
+        "home.no-order",
+        "home.logged-out",
+        "home.loading",
+        "home.error",
+        "my-orders.default",
+        "my-orders.finished",
+        "my-orders.empty",
+        "my-orders.logged-out",
+        "my-orders.loading",
+        "my-orders.error",
+        "my.default",
+        "my.logged-out",
+        "my.loading",
+        "my.error",
+        "my.support-after-hours"
+      ],
+      "colorRound": "2026-11-10 새 브랜드 색 — 주황=주 행동 · 그린=선택/완료/진행 (design-rules §20.21)"
+    },
+    {
+      "name": "ChatBubble",
+      "reason": "SEED 에 대화 말풍선(좌우 정렬 · 둥근 면 · 시각 · 시스템 카드)이 없다. 채팅 화면에서만 쓴다 (ref:soomgo · karrot, cmp-21).",
+      "spec": {
+        "structure": "variant 3종. mine: 오른쪽 정렬 · 면 bg-positive-weak · 글자 fg-positive-contrast (옅은 그린 면 + 진한 그린 글자 6.0:1 — 흰 글자 면이 아니다) · 모서리 r4. master: 왼쪽 정렬 · 면 bg-layer-default(연회색 바탕 위 흰 면) · 글자 fg-neutral · 모서리 r4 · 위에 기사님 이름 t4 보조색. system: 폭 100% 흰 카드(r4) · 제목 t5 굵게 + 설명 t4 보조색 + 버튼 1개(주문 상태 카드 주 버튼과 같은 말). 글 t5 · 안쪽 위아래 x3 · 좌우 x4 · 최대 폭 콘텐츠의 80% · 시각 t3 보조색은 말풍선 아래(같은 사람 연속 메시지는 마지막만). 줄바꿈 keep-all.",
+        "props": {
+          "variant": "mine | master | system",
+          "time": "string",
+          "name": "string?"
+        },
+        "states": [
+          "sent",
+          "sending(시각 자리에 ProgressCircle)",
+          "failed(재전송 글자 버튼)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-positive-weak",
+        "--seed-color-fg-positive-contrast",
+        "--seed-color-bg-layer-default",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-radius-r4",
+        "--seed-dimension-x3",
+        "--seed-dimension-x4",
+        "--seed-font-size-t5",
+        "--seed-font-size-t4",
+        "--seed-font-size-t3"
+      ],
+      "usedIn": [
+        "chat.default",
+        "chat.number-warning",
+        "chat.closed"
+      ],
+      "colorRound": "2026-11-10 새 브랜드 색 — 주황=주 행동 · 그린=선택/완료/진행 (design-rules §20.21)"
+    },
+    {
+      "name": "StageProgress",
+      "reason": "문제 처리 단계(접수 → 확인 중 → 결과 → 완료)와 A/S 단계(접수 / 배정 / 방문 예정 / 완료)는 막대 한 묶음 · 4칸이다. 기존 StepProgress 는 5칸 두 묶음(실측 · 시공) 전용이라 칸 수 · 묶음 수가 맞지 않는다 (ref:baemin 067 · soomgo 073, cmp-15). 승인된 StepProgress 명세는 바꾸지 않는다.",
+      "spec": {
+        "structure": "가로 4칸 막대 한 묶음(제목 없음) + 칸마다 단계 이름 t4 (현재 단계만 굵게). 지난 단계 = 그린 채움, 현재 = 그린 채움 + 이름 `fg-positive-contrast` 굵게(LQ-064), 다음 = 대기색(stroke-neutral-muted). 칸 사이 x1_5 · 막대 ↔ 이름 x2 · 막대 높이 x2. 이름은 어절 단위 두 줄까지(nowrap 금지). 위 현재 단계 문장은 화면이 따로 둔다(t7 굵게). 접근성: 현재 칸 aria-current='step'. 【ui-19】 단계 이름 칸은 min-height calc(1.35em * 2) · 위 정렬 — 한 줄 이름이 섞여도 칸 높이가 같다(StepProgress 도 같음).",
+        "props": {
+          "steps": "string[4]",
+          "current": "0..3"
+        },
+        "states": [
+          "current 0",
+          "current 1",
+          "current 2",
+          "current 3"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-positive-solid",
+        "--seed-color-stroke-neutral-muted",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-font-size-t4",
+        "--seed-font-weight-bold",
+        "--seed-dimension-x1_5",
+        "--seed-dimension-x2",
+        "--seed-radius-full",
+        "--seed-color-fg-positive-contrast"
+      ],
+      "usedIn": [
+        "order-detail.as-requested",
+        "issue-result.default",
+        "issue-result.reviewing",
+        "issue-result.revisit",
+        "issue-result.compensation",
+        "issue-result.rejected",
+        "issue-result.appeal",
+        "issue-result.appeal-rejected",
+        "as-request.status",
+        "issue-result.compensation-received"
+      ],
+      "colorRound": "2026-11-10 새 브랜드 색 — 주황=주 행동 · 그린=선택/완료/진행 (design-rules §20.21)"
+    },
+    {
+      "name": "SocialLoginButton",
+      "reason": "SEED ActionButton 의 variant(brandSolid · neutralOutline …)에는 카카오 공식 노랑 · 공식 심볼 칸이 없다. 카카오 · 네이버 · Apple 은 브랜드 가이드의 색 · 심볼 규칙을 따라야 하므로 ActionButton 위에 심볼 칸 + 브랜드 색 덮어쓰기만 얹은 얇은 부품으로 등록한다 (동작 · 크기 · 눌림은 SEED 그대로).",
+      "spec": {
+        "structure": "SEED ActionButton size=large 전체 폭(높이 SEED large 그대로) · 왼쪽 심볼 칸 x6 정사각(왼쪽 x5, 세로 가운데 · 절대 배치) + 가운데 글(좌우 안쪽 x8 로 심볼과 겹치지 않음). 네 개는 같은 폭 · 같은 높이 · 간격 x2_5. kakao = 공식 노랑 면 + 85% 검정 글 · 굵게 · 눌림은 한 단계 어둡게. naver · apple = ActionButton neutralOutline 흰 면 + 얇은 선 + 글 medium, 심볼만 공식 색(네이버 초록 N · Apple 검정). phone = neutralOutline + 보조색 전화 아이콘. 비활성은 SEED disabled 표현. 한 화면에서 진하게 채운 방식은 카카오 하나뿐(ui-detail:F). 공식 심볼은 파일로 받아 칸에 넣는다 — 시안의 도형은 자리 표시",
+        "props": {
+          "provider": "kakao | naver | apple | phone",
+          "disabled": "boolean"
+        },
+        "states": [
+          "default",
+          "pressed",
+          "disabled(signing-in)"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-layer-default",
+        "--seed-color-stroke-neutral-weak",
+        "--seed-color-fg-neutral",
+        "--seed-color-fg-neutral-muted",
+        "--seed-dimension-x5",
+        "--seed-dimension-x6",
+        "--seed-dimension-x2_5",
+        "--seed-font-weight-bold",
+        "--seed-font-weight-medium",
+        "--seed-dimension-x8"
+      ],
+      "brandColors": {
+        "note": "SEED 토큰이 아닌 브랜드 공식 색 — design/stack.json projectVars 에 --op-social-kakao-bg(#FEE500) · --op-social-kakao-fg(#191919) · --op-social-naver-mark(#03C75A) 등록 필요 (brand.css 한 곳에서만 정의 · lint-tokens 의 --op-* 규칙)",
+        "vars": [
+          "--op-social-kakao-bg",
+          "--op-social-kakao-fg",
+          "--op-social-naver-mark"
+        ]
+      },
+      "usedIn": [
+        "login-start.default",
+        "login-start.existing-member",
+        "login-start.signing-in",
+        "login-start.name-saving",
+        "login-start.name-save-error",
+        "login-start.error",
+        "measure-payment.default",
+        "measure-payment.existing-member",
+        "my-orders.logged-out",
+        "my.logged-out"
+      ],
+      "brandColorException": "제3자 공식 브랜드 색 — SEED 토큰으로 대체 불가. --op-social-kakao-bg · --op-social-kakao-fg · --op-social-naver-mark 3개만, src/styles/brand.css 한 곳에서 정의하고 SocialLoginButton.css 만 참조한다(design-rules §20.19). 이 부품 밖 사용 금지.",
+      "note": "[2026-11-10] 브랜드 초록 --op-brand-* 6개 변수는 폐기(brand.css 가 SEED 브랜드 토큰에 hex 직접 대입) — design-rules §20.19."
+    },
+    {
+      "name": "PageDots",
+      "reason": "SEED 에 온보딩 페이지 점(pager dots)이 없다 (ProgressCircle 은 원형 진행뿐, Tabs 는 이름 있는 전환용). 3장 소개의 위치 표시에 쓴다.",
+      "spec": {
+        "structure": "가운데 가로 한 줄 · 점 지름 x2 · 점 사이 x2 · 현재 점만 길이 x6 알약 + 그린(bg-positive-solid), 나머지 fg-neutral-subtle(ui-17 — 바탕 대비 3:1 이상). 장 수만큼. role=progressbar + aria-valuenow(1부터) · aria-label \"1/3\" — 색만이 아니라 길이로도 구분. 누르는 점이 아니다(이동은 [다음] · 스와이프) 【전체 정밀 검수 ui-28】 home.multiple 가로 넘기는 주문 카드 아래 가운데에도 같은 부품을 쓴다(위 x3 · 스크롤 위치로 현재 점 갱신 · aria-label \"n/전체\"). 【v6】 home 사례 상세 시트(case-detail-sheet)의 사진 가로 넘김 아래에도 같은 부품(사진 한 장이면 점 없음).",
+        "props": {
+          "current": "number(0부터)",
+          "total": "number"
+        },
+        "states": [
+          "default"
+        ]
+      },
+      "tokens": [
+        "--seed-color-bg-positive-solid",
+        "--seed-color-fg-neutral-subtle",
+        "--seed-dimension-x2",
+        "--seed-dimension-x6",
+        "--seed-radius-full"
+      ],
+      "usedIn": [
+        "onboarding.default",
+        "onboarding.page-2",
+        "onboarding.page-3",
+        "home.multiple",
+        "home.default",
+        "home.no-order",
+        "home.logged-out",
+        "case-list.default",
+        "case-list.filtered",
+        "case-list.from-measure"
+      ],
+      "colorRound": "2026-11-10 새 브랜드 색 — 주황=주 행동 · 그린=선택/완료/진행 (design-rules §20.21) · 2026-11-11 3D 그래픽도 같은 그린 계열로 변환(§20.22) — 현재 점 #51B95E 와 온보딩 3D 그린이 한 톤(두 톤 문제 해소). 로고는 별개 아트워크"
+    }
+  ],
+  "motionTokens": [
+    {
+      "name": "--op-motion-slow",
+      "value": "500ms",
+      "reason": "변수 아님 — 설명용 기록. SEED 최대 길이(--seed-duration-d6, 300ms)를 넘는 유일한 직접값 예외(500ms)로 완료 축하 mo-33 에만 쓴다. lint-tokens 가 projectVars 숫자를 허용하지 않아 별칭 변수를 만들지 않고 app-motion.css 의 mo-33 규칙에 값으로 적는다",
+      "usedIn": [
+        "order-detail.done",
+        "order-detail.as-requested",
+        "as-request.submitted",
+        "as-request.submitted-paid",
+        "completion-review.review"
+      ],
+      "definedIn": "src/styles/app-motion.css (mo-33 규칙 안 직접값, 변수 아님)",
+      "decision": "사용자 결정 G (2026-11-09)"
+    }
+  ],
+  "brandColorPolicy": {
+    "decision": "2026-11-10 rules-builder (draft — 사용자 확인 필요)",
+    "brandHexFile": "src/styles/brand.css",
+    "rule": "브랜드 초록 hex 는 brand.css 한 곳에서 SEED 브랜드 의미 토큰(--seed-color-bg-brand-solid 등 8개)의 값으로 직접 대입한다. --op-brand-* 변수는 폐기. 앱 코드는 SEED 토큰만 참조(app-motion.css 의 --op-brand-weak-pressed → --seed-color-bg-brand-weak-pressed). 소셜 3색만 --op-social-* 예외.",
+    "remainingLintFail": "brand.css hex 9줄 + SocialLoginButton.css var(--op-social-*) 3줄 — lint-tokens 스크립트가 stack.json brandFile/projectVars 를 읽지 않아 발생. 하네스 쪽 예외 지원 또는 사용자 결정 필요",
+    "designRules": "§20.19"
+  }
+}

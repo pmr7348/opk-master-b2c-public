@@ -1,0 +1,23 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+.vercel
+
+# 대용량 원본 (GitHub 100MB 제한 — 클라우드 드라이브에 따로 보관)
+assets-source/OPK DE 영상 및 이미지/
+assets-source/OPK 정리(이대곤).xlsx
+# Blender 자동 백업
+*.blend1
+
+.env*
+
+# 다른 AI 도구용 헌법 사본 (정본은 CLAUDE.md)
+AGENTS.md
+
+# 영상 제작 중간 파일 (다시 만들 수 있음)
+video/04-production/frames/
+
+# 원본 자료 폴더 사본 (6.5GB · 클라우드 드라이브에 따로 보관)
+assets-source/assets-source/

@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-16",
+  "phase": "after",
+  "screen": "measure-request",
+  "state": "estimate",
+  "overlay": null,
+  "url": "/measure-request?state=estimate",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:a939b6cb94c780aa060c1ee171dcaf182e51355897716728149f565730025938",
+  "measuredAt": "2026-11-05T13:54:55.692Z",
+  "screenshot": "design/04-build/evidence/rv-16--measure-request--estimate--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=price-note]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_neutral",
+      "text": "참고용 가격대예요 정확한 금액은 기사님이 실측한 뒤 견적으로 안내해요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 482,
+        "width": 318,
+        "height": 67
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_neutral",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 515.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 515.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=estimate-summary-card]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "고른 내용 도어 종류 2연동 슬라이딩(미서기) 설치할 곳 거실-주방 대략",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 203,
+        "width": 358,
+        "height": 370
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.card__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 388
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 388
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

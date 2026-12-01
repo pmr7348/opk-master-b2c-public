@@ -1,0 +1,81 @@
+/* 시안용 임시 스타일 — design-rules §29 (시각 디테일 개정 · 값은 SEED 토큰만) */
+.vv2 .vv-stack { gap: var(--seed-dimension-x3); }
+/* 카드 안 간격 두 단계: 요소 사이 x3 · 묶음 사이 x5 (§29.6) */
+.vv2 .vv-card,
+.vv2 .vv-head { gap: var(--seed-dimension-x5); }
+.vv2 .vv-gap-group { margin-top: var(--seed-dimension-x5); }
+
+/* 제목 두 단계: 1차 t8 · 2차/3차 t6 (§29.1) */
+.vv2 .vv-title { margin: 0; font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+.vv2 .vv-title--1 { font-size: var(--seed-font-size-t8); line-height: var(--seed-line-height-t8); }
+.vv2 .vv-title--2 { font-size: var(--seed-font-size-t6); line-height: var(--seed-line-height-t6); }
+.vv2 .vv-title--bare { padding-inline: var(--seed-dimension-x5); }
+.vv2 .vv-title--flush { margin: 0; }
+.vv2 .vv-bare { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); margin-top: var(--seed-dimension-x5); }
+.vv2 .vv-case { width: 100%; padding: var(--seed-dimension-x5); }
+/* 사진 · 이름 · 캡션 같은 안쪽 여백 x5 — 다른 카드 글자와 같은 x (pv-64) */
+.vv2 .vv-case .casecell__title,
+.vv2 .vv-case .casecell__cap { padding: 0; }
+
+/* 머리 카드 */
+.vv2 .vv-head__media {
+  display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x2);
+  padding: var(--seed-dimension-x4) 0 var(--seed-dimension-x3);
+  border: 0; border-radius: var(--seed-radius-r4);
+  background: var(--seed-color-bg-layer-basement);
+  cursor: pointer; font: inherit; color: inherit;
+}
+.vv2 .vv-head__media .dd-icon { width: calc(var(--seed-dimension-x16) * 2); height: calc(var(--seed-dimension-x16) * 2); }
+.vv2 .vv-head__text { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.vv2 .vv-name { margin: 0; font-size: var(--seed-font-size-t10); line-height: var(--seed-line-height-t10); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+/* 별칭 (rv-167): 괄호 앞에서만 줄이 바뀐다 */
+.vv2 .vv-alias { display: inline-block; white-space: nowrap; font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral-muted); }
+.vv2 .vv-oneline { margin: 0; font-size: var(--seed-font-size-t6); line-height: var(--seed-line-height-t6); color: var(--seed-color-fg-neutral-muted); }
+
+/* 칩: 면 흰색 + 테두리, 글자 t4 본문색 (§29.2) */
+.vv2 .vv-chips { display: flex; flex-wrap: wrap; gap: var(--seed-dimension-x2); }
+.vv2 .vv-chip { white-space: nowrap; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); color: var(--seed-color-fg-neutral); border: 1px solid var(--seed-color-stroke-neutral-muted); }
+
+/* 글자 사다리 (§29.2) */
+.vv2 .vv-text { margin: 0; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); color: var(--seed-color-fg-neutral); text-wrap: pretty; word-break: keep-all; }
+.vv2 .vv-text--muted { color: var(--seed-color-fg-neutral-muted); }
+.vv2 .vv-text--tight { margin-top: var(--seed-dimension-x3); }
+.vv2 .vv-meta { margin: 0; font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); color: var(--seed-color-fg-neutral-muted); }
+.vv2 .vv-label { margin: 0 0 var(--seed-dimension-x3); font-size: var(--seed-font-size-t4); line-height: var(--seed-line-height-t4); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral); }
+.vv2 .vv-lines { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); }
+.vv2 .vv-price { margin: 0; font-size: var(--seed-font-size-t9); line-height: var(--seed-line-height-t9); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+.vv2 .vv-divider { width: 100%; margin: calc(var(--seed-dimension-x2_5) * -1) 0; border: 0; border-top: 1px solid var(--seed-color-stroke-neutral-subtle); }
+
+/* 라벨-값 행: 라벨 열 고정, 값 시작 위치 줄마다 같다 (§29.8) */
+.vv2 .vv-kv { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); margin: 0; }
+.vv2 .vv-kv__row { display: grid; grid-template-columns: calc(var(--seed-dimension-x16) * 1.5) minmax(0, 1fr); column-gap: var(--seed-dimension-x3); align-items: baseline; }
+.vv2 .vv-kv dt { margin: 0; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral-muted); white-space: nowrap; }
+.vv2 .vv-kv dd { margin: 0; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); color: var(--seed-color-fg-neutral); }
+
+/* 항목 · 장점/단점 (같은 체계) */
+.vv2 .vv-items { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); }
+.vv2 .vv-item { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); }
+.vv2 .vv-item__title { margin: 0; display: flex; align-items: center; gap: var(--seed-dimension-x2); font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-neutral); }
+.vv2 .vv-sign { display: inline-grid; place-items: center; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); border-radius: var(--seed-radius-full); background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral); font-weight: var(--seed-font-weight-bold); }
+
+/* 3차: 선 아이콘 없는 2열 글자 */
+.vv2 .vv-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--seed-dimension-x3); margin: 0; padding: 0; list-style: none; font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); color: var(--seed-color-fg-neutral); }
+
+/* 하단 행동 (시안은 본문 끝에 둔다) */
+.vv2 .vv-bottom { padding: var(--seed-dimension-x3) var(--seed-dimension-x4) var(--seed-dimension-x4); background: var(--seed-color-bg-layer-default); }
+
+/* home */
+.vv2 .vv-headrow { display: flex; gap: var(--seed-dimension-x4); align-items: flex-start; }
+.vv2 .vv-headrow--center { align-items: center; }
+.vv2 .vv-headrow__text { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); min-width: 0; }
+.vv2 .vv-section { margin: var(--seed-dimension-x8) 0 var(--seed-dimension-x3); padding: 0 var(--seed-dimension-x5); font-size: var(--seed-font-size-t8); line-height: var(--seed-line-height-t8); font-weight: var(--seed-font-weight-bold); }
+.vv2 .vv-section-row { display: flex; align-items: flex-end; justify-content: space-between; padding-right: var(--seed-dimension-x3); }
+.vv2 .vv-section--row { margin-bottom: var(--seed-dimension-x3); }
+.vv2 .vv-checks { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); margin: 0; padding: 0; list-style: none; }
+.vv2 .vv-checks li { display: flex; align-items: flex-start; gap: var(--seed-dimension-x3); font-size: var(--seed-font-size-t5); line-height: var(--seed-line-height-t5); }
+.vv2 .vv-checks__mark { display: inline-grid; flex: none; place-items: center; width: var(--seed-dimension-x5); height: var(--seed-dimension-x5); border-radius: var(--seed-radius-full); background: var(--seed-color-bg-neutral-weak); color: var(--seed-color-fg-neutral); }
+
+/* 카드 제목 ↔ 첫 내용 x3 (카드 안 묶음 간격 x5 에서 x2 를 당긴다) */
+.vv2 .vv-card > .vv-title { margin-bottom: calc(var(--seed-dimension-x2) * -1); }
+/* 시안은 하단 탭을 본문 끝에 둔다 (캡처가 본문 한가운데를 가리지 않게) */
+.vv2 .tabbar { position: static; }

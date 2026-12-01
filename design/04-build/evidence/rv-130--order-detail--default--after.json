@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-130",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "default",
+  "overlay": null,
+  "url": "/order-detail?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:004c73a2e3845a5a8ee81b1aa6f7a9fb84dfd81c24c5d603c3be9ee73276cff0",
+  "measuredAt": "2026-11-11T04:45:44.953Z",
+  "screenshot": "design/04-build/evidence/rv-130--order-detail--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"status-meta\"]",
+      "index": 0,
+      "tag": "p.warnline.warnline--neutral",
+      "text": "기사님이 배정되기 전에는 언제든 취소하면 전액 환불돼요",
+      "disabled": false,
+      "rect": {
+        "x": 24,
+        "y": 227,
+        "width": 342,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.warnline.warnline--neutral",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30,
+            "y": 249
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20,
+            "y": 249
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

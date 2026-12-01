@@ -1,0 +1,85 @@
+/* A안 · 토스 플랫 — 시안용 (버리는 코드). 흰 바탕 · 카드 없음 · 굵은 연회색 띠 · 왼쪽 정렬 · 세로 흐름(세로 타임라인 · 목록 행 + 라디오) */
+html, body { background: var(--seed-color-bg-layer-default); }
+.ta { background: var(--seed-color-bg-layer-default); }
+.ta .t-appbar { background: var(--seed-color-bg-layer-default); }
+
+.ta-band { height: var(--seed-dimension-x3); background: var(--seed-color-bg-layer-basement); }
+.ta-sec { padding: var(--seed-dimension-x7) var(--t-side) var(--seed-dimension-x6); }
+.ta-sec > .t-sec-title { margin-bottom: var(--seed-dimension-x2); }
+.ta-hero { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x4) var(--t-side) var(--seed-dimension-x10); }
+.ta-hero__top { display: flex; align-items: center; gap: var(--seed-dimension-x2); margin-bottom: var(--seed-dimension-x1); }
+.ta-notice { margin: var(--seed-dimension-x1) var(--t-side) 0; }
+
+/* 큰 금액 */
+.ta-total { padding: var(--seed-dimension-x8) var(--t-side) var(--seed-dimension-x10); display: flex; flex-direction: column; gap: var(--seed-dimension-x2); }
+.ta-total__label { display: flex; align-items: center; gap: var(--seed-dimension-x2); font-size: var(--seed-font-size-t5); color: var(--seed-color-fg-neutral-muted); font-weight: var(--seed-font-weight-medium); }
+.ta-total__num { font-size: var(--seed-font-size-t13); max-width: 100%; line-height: 1.2; font-weight: var(--seed-font-weight-bold); font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+
+/* 실측 수치 두 칸 (043 의 거래 횟수 | 총 금액) */
+.ta-stats { display: grid; grid-template-columns: 1fr 1fr; margin: var(--seed-dimension-x3) 0 var(--seed-dimension-x6); }
+.ta-stat { display: flex; flex-direction: column; gap: var(--seed-dimension-x1); }
+.ta-stat + .ta-stat { padding-left: var(--seed-dimension-x6); border-left: 1px solid var(--seed-color-stroke-neutral-subtle); }
+.ta-stat__num { font-size: var(--seed-font-size-t9); line-height: 1.25; font-weight: var(--seed-font-weight-bold); font-variant-numeric: tabular-nums; }
+.ta-stat__num small { font-size: var(--seed-font-size-t5); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral-muted); margin-left: var(--seed-dimension-x0_5); }
+.ta-memo { margin-top: var(--seed-dimension-x6); display: flex; flex-direction: column; gap: var(--seed-dimension-x1_5); }
+
+/* 제품 행 */
+.ta-product { display: flex; align-items: center; gap: var(--seed-dimension-x4); padding: var(--seed-dimension-x2) 0 var(--seed-dimension-x5); }
+.ta-product__thumb { flex: none; width: var(--seed-dimension-x16); }
+.ta-product__name { font-size: var(--seed-font-size-t6); line-height: 1.4; font-weight: var(--seed-font-weight-bold); }
+.ta-optgroup { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x2) 0 var(--seed-dimension-x3); }
+.ta-optgroup__label { font-size: var(--seed-font-size-t5); color: var(--seed-color-fg-neutral-muted); font-weight: var(--seed-font-weight-medium); }
+.ta-chips { display: flex; flex-wrap: wrap; gap: var(--seed-dimension-x2); }
+/* 선택 칩 = 진녹 (앱 전체 "선택됨" 은 한 가지 색) */
+.ta-chips [class*="seed-chip__root"][data-checked] { background: var(--seed-color-bg-positive-weak); border-color: var(--seed-color-stroke-positive-solid); color: var(--seed-color-fg-positive-contrast); }
+.ta-chips [class*="seed-chip__root"][data-checked] [class*="seed-chip__label"] { color: var(--seed-color-fg-positive-contrast); font-weight: var(--seed-font-weight-bold); }
+.ta-chips [class*="seed-chip__label"] { font-size: var(--seed-font-size-t5); display: inline-flex; align-items: center; gap: var(--seed-dimension-x1); }
+
+/* 진행 — 세로 타임라인: 끝난 단계는 한 줄로 접고, 지금 단계 → 다음 단계 이름 */
+.ta-steps { position: relative; display: flex; flex-direction: column; margin: var(--seed-dimension-x4) 0 0; }
+.ta-step { position: relative; display: flex; align-items: center; gap: var(--seed-dimension-x4); min-height: var(--seed-dimension-x14); }
+.ta-step:not(:last-child)::before { content: ""; position: absolute; left: 11px; top: 50%; width: 2px; height: 100%; background: var(--seed-color-bg-positive-solid); }
+.ta-step__dot { position: relative; z-index: 1; }
+.ta-step__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--seed-dimension-x0_5); }
+.ta-step__label { font-size: var(--seed-font-size-t5); line-height: 1.45; color: var(--seed-color-fg-neutral-muted); }
+.ta-step__sub { font-size: var(--seed-font-size-t4); line-height: 1.45; color: var(--seed-color-fg-neutral-muted); }
+.ta-step[data-state="current"] .ta-step__label { color: var(--seed-color-fg-neutral); font-weight: var(--seed-font-weight-bold); font-size: var(--seed-font-size-t6); }
+.ta-step[data-state="current"] .t-check { box-shadow: 0 0 0 4px var(--seed-color-bg-positive-weak); }
+.ta-step[data-state="done"] { padding: var(--seed-dimension-x2) 0; }
+.ta-step__more { color: var(--seed-color-fg-neutral-subtle); }
+.ta-next { margin-top: var(--seed-dimension-x4); padding-top: var(--seed-dimension-x5); border-top: 1px solid var(--seed-color-stroke-neutral-subtle); display: flex; flex-direction: column; gap: var(--seed-dimension-x3); }
+.ta-next__title { margin: 0; font-size: var(--seed-font-size-t5); font-weight: var(--seed-font-weight-bold); }
+/* 시공 흐름 — 두 묶음(시공까지 / 마무리)을 각각 한 줄로. 구분 기호는 묶음 안 항목 사이에만 있어 줄 끝 · 줄 머리에 남지 않는다 */
+.ta-flow { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: var(--seed-dimension-x1_5); font-size: var(--seed-font-size-t5); line-height: 1.5; color: var(--seed-color-fg-neutral-muted); }
+.ta-flow__group { display: flex; flex-wrap: nowrap; align-items: center; gap: var(--seed-dimension-x2); white-space: nowrap; }
+.ta-flow__sep { color: var(--seed-color-fg-neutral-subtle); }
+
+/* 기사님 */
+.ta-master { display: flex; align-items: center; gap: var(--seed-dimension-x4); padding: var(--seed-dimension-x3) 0 var(--seed-dimension-x5); }
+.ta-master__body { display: flex; flex-direction: column; gap: var(--seed-dimension-x1_5); min-width: 0; }
+.ta-master__name { display: flex; align-items: center; flex-wrap: wrap; gap: var(--seed-dimension-x2); font-size: var(--seed-font-size-t6); font-weight: var(--seed-font-weight-bold); }
+.ta-master__meta { display: flex; align-items: center; gap: var(--seed-dimension-x1); font-size: var(--seed-font-size-t4); color: var(--seed-color-fg-neutral-muted); }
+.ta-pair { display: grid; grid-template-columns: 1fr 1fr; gap: var(--seed-dimension-x2); }
+.ta-btn { display: inline-flex; align-items: center; gap: var(--seed-dimension-x1_5); }
+.ta-note { display: flex; align-items: center; gap: var(--seed-dimension-x1_5); margin-top: var(--seed-dimension-x4); font-size: var(--seed-font-size-t4); color: var(--seed-color-fg-neutral-muted); }
+
+.ta-foot { padding: var(--seed-dimension-x2) var(--t-side) var(--seed-dimension-x6); }
+.ta-foot .t-linkrow + .t-linkrow { border-top: 1px solid var(--seed-color-stroke-neutral-subtle); }
+.ta-orderno { text-align: center; padding: var(--seed-dimension-x2) 0 var(--seed-dimension-x8); font-size: var(--seed-font-size-t3); color: var(--seed-color-fg-neutral-muted); }
+.ta-consent { display: flex; align-items: center; min-height: var(--seed-dimension-x14); margin-top: var(--seed-dimension-x3); border-top: 1px solid var(--seed-color-stroke-neutral-subtle); }
+.ta-decline { display: flex; justify-content: center; padding: var(--seed-dimension-x3) 0 var(--seed-dimension-x8); }
+.ta-decline button { min-height: var(--seed-dimension-x12); padding: 0 var(--seed-dimension-x4); border: 0; background: none; font-size: var(--seed-font-size-t5); color: var(--seed-color-fg-neutral-muted); text-decoration: underline; text-underline-offset: 3px; }
+.ta-refund { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); margin-top: var(--seed-dimension-x1); }
+
+/* 실측 의뢰 — 얇은 진행 막대 + 큰 질문 + 선택 행 */
+.ta-progress { height: var(--seed-dimension-x1); background: var(--seed-color-bg-neutral-weak); }
+.ta-progress i { display: block; height: 100%; width: calc(100% / 6); background: var(--seed-color-bg-positive-solid); border-radius: 0 var(--seed-radius-full) var(--seed-radius-full) 0; }
+.ta-q { padding: var(--seed-dimension-x7) var(--t-side) var(--seed-dimension-x4); display: flex; flex-direction: column; gap: var(--seed-dimension-x3); }
+.ta-q__step { font-size: var(--seed-font-size-t5); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-positive-contrast); }
+.ta-opts { padding: 0 var(--t-side) var(--seed-dimension-x6); }
+.ta-opts .t-opt + .t-opt { border-top: 1px solid var(--seed-color-stroke-neutral-subtle); }
+
+/* 도어 종류 행 — 왼쪽 3D 아이콘(56) + 제목·설명 + 오른쪽 라디오. 행 높이는 아이콘 + 위아래 여백으로 고르게 */
+.ta-opts .t-opt { gap: var(--seed-dimension-x3_5); padding: var(--seed-dimension-x3) 0; }
+.ta-opts .t-opt__icon { margin-left: calc(var(--seed-dimension-x1) * -1); }
+.ta-opts .t-opt__title { font-size: var(--seed-font-size-t6); }

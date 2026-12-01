@@ -1,0 +1,614 @@
+{
+  "baseUrl": "http://localhost:5412",
+  "routes": [
+    {
+      "screen": "measure-request",
+      "state": "default",
+      "url": "/measure-request?state=default",
+      "scenario": "measure-request.default",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "loading",
+      "url": "/measure-request?state=loading",
+      "scenario": "measure-request.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "estimate",
+      "url": "/measure-request?state=estimate",
+      "scenario": "measure-request.estimate",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "schedule",
+      "url": "/measure-request?state=schedule",
+      "scenario": "measure-request.schedule",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "confirm",
+      "url": "/measure-request?state=confirm",
+      "scenario": "measure-request.confirm",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "error",
+      "url": "/measure-request?state=error",
+      "scenario": "measure-request.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-request",
+      "state": "out-of-area",
+      "url": "/measure-request?state=out-of-area",
+      "scenario": "measure-request.out-of-area",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "open-alert-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "get-open-alert"
+              }
+            ],
+            "waitFor": "open-alert-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-payment",
+      "state": "default",
+      "url": "/measure-payment?state=default",
+      "scenario": "measure-payment.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "signup-method-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "pay-and-find-master"
+              }
+            ],
+            "waitFor": "signup-method-sheet"
+          }
+        },
+        {
+          "id": "signup-terms-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "pay-and-find-master"
+              },
+              {
+                "click": "signup-method-phone"
+              }
+            ],
+            "waitFor": "signup-terms-sheet"
+          }
+        },
+        {
+          "id": "sms-verify-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "pay-and-find-master"
+              },
+              {
+                "click": "signup-method-phone"
+              },
+              {
+                "click": "terms-agree-all"
+              },
+              {
+                "click": "terms-next"
+              }
+            ],
+            "waitFor": "sms-verify-sheet"
+          }
+        },
+        {
+          "id": "sms-code-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "pay-and-find-master"
+              },
+              {
+                "click": "signup-method-phone"
+              },
+              {
+                "click": "terms-agree-all"
+              },
+              {
+                "click": "terms-next"
+              },
+              {
+                "fill": "sms-phone-input",
+                "value": "01012345678"
+              },
+              {
+                "click": "sms-send-code"
+              }
+            ],
+            "waitFor": "sms-code-sheet"
+          }
+        },
+        {
+          "id": "sms-verify-error",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "pay-and-find-master"
+              },
+              {
+                "click": "signup-method-phone"
+              },
+              {
+                "click": "terms-agree-all"
+              },
+              {
+                "click": "terms-next"
+              },
+              {
+                "fill": "sms-phone-input",
+                "value": "01012345678"
+              },
+              {
+                "click": "sms-send-code"
+              },
+              {
+                "fill": "sms-code-input",
+                "value": "000000"
+              },
+              {
+                "click": "sms-verify-submit"
+              }
+            ],
+            "waitFor": "sms-verify-error"
+          }
+        },
+        {
+          "id": "signup-name-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "pay-and-find-master"
+              },
+              {
+                "click": "signup-method-phone"
+              },
+              {
+                "click": "terms-agree-all"
+              },
+              {
+                "click": "terms-next"
+              },
+              {
+                "fill": "sms-phone-input",
+                "value": "01012345678"
+              },
+              {
+                "click": "sms-send-code"
+              },
+              {
+                "fill": "sms-code-input",
+                "value": "123456"
+              },
+              {
+                "click": "sms-verify-submit"
+              }
+            ],
+            "waitFor": "signup-name-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "measure-payment",
+      "state": "loading",
+      "url": "/measure-payment?state=loading",
+      "scenario": "measure-payment.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "measure-payment",
+      "state": "error",
+      "url": "/measure-payment?state=error",
+      "scenario": "measure-payment.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "default",
+      "url": "/order-detail?state=default",
+      "scenario": "order-detail.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "cancel-refund-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-order"
+              }
+            ],
+            "waitFor": "cancel-refund-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "order-detail",
+      "state": "payment-pending",
+      "url": "/order-detail?state=payment-pending",
+      "scenario": "order-detail.payment-pending",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "cancel-refund-dialog-payment-pending",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-order"
+              }
+            ],
+            "waitFor": "cancel-refund-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "order-detail",
+      "state": "measure-scheduled",
+      "url": "/order-detail?state=measure-scheduled",
+      "scenario": "order-detail.measure-scheduled",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "cancel-refund-dialog-measure-scheduled",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-order"
+              }
+            ],
+            "waitFor": "cancel-refund-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "order-detail",
+      "state": "quote-ready",
+      "url": "/order-detail?state=quote-ready",
+      "scenario": "order-detail.quote-ready",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "cancel-refund-dialog-quote-ready",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-order"
+              }
+            ],
+            "waitFor": "cancel-refund-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "order-detail",
+      "state": "production",
+      "url": "/order-detail?state=production",
+      "scenario": "order-detail.production",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "cancel-refund-dialog-production",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-order"
+              }
+            ],
+            "waitFor": "cancel-refund-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "order-detail",
+      "state": "measuring",
+      "url": "/order-detail?state=measuring",
+      "scenario": "order-detail.measuring",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "cancel-refund-dialog-measuring",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-order"
+              }
+            ],
+            "waitFor": "cancel-refund-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "order-detail",
+      "state": "schedule-confirmed",
+      "url": "/order-detail?state=schedule-confirmed",
+      "scenario": "order-detail.schedule-confirmed",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "cancel-refund-dialog-schedule-confirmed",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "cancel-order"
+              }
+            ],
+            "waitFor": "cancel-refund-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "order-detail",
+      "state": "in-progress",
+      "url": "/order-detail?state=in-progress",
+      "scenario": "order-detail.in-progress",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "confirm-pending",
+      "url": "/order-detail?state=confirm-pending",
+      "scenario": "order-detail.confirm-pending",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "done",
+      "url": "/order-detail?state=done",
+      "scenario": "order-detail.done",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "closed",
+      "url": "/order-detail?state=closed",
+      "scenario": "order-detail.closed",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "unassigned-24h",
+      "url": "/order-detail?state=unassigned-24h",
+      "scenario": "order-detail.unassigned-24h",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "change-date-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "change-date"
+              }
+            ],
+            "waitFor": "change-date-sheet"
+          }
+        },
+        {
+          "id": "refund-confirm-dialog",
+          "kind": "dialog",
+          "open": {
+            "steps": [
+              {
+                "click": "request-refund"
+              }
+            ],
+            "waitFor": "refund-confirm-dialog"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "order-detail",
+      "state": "issue-reported",
+      "url": "/order-detail?state=issue-reported",
+      "scenario": "order-detail.issue-reported",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "loading",
+      "url": "/order-detail?state=loading",
+      "scenario": "order-detail.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "order-detail",
+      "state": "error",
+      "url": "/order-detail?state=error",
+      "scenario": "order-detail.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "default",
+      "url": "/quote-checkout?state=default",
+      "scenario": "quote-checkout.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "decline-reason-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "decline-quote"
+              }
+            ],
+            "waitFor": "decline-reason-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "recalculating",
+      "url": "/quote-checkout?state=recalculating",
+      "scenario": "quote-checkout.recalculating",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "loading",
+      "url": "/quote-checkout?state=loading",
+      "scenario": "quote-checkout.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "paying",
+      "url": "/quote-checkout?state=paying",
+      "scenario": "quote-checkout.paying",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "pay-error",
+      "url": "/quote-checkout?state=pay-error",
+      "scenario": "quote-checkout.pay-error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "expired",
+      "url": "/quote-checkout?state=expired",
+      "scenario": "quote-checkout.expired",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "quote-checkout",
+      "state": "error",
+      "url": "/quote-checkout?state=error",
+      "scenario": "quote-checkout.error",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "default",
+      "url": "/completion-review?state=default",
+      "scenario": "completion-review.default",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "issue-report-sheet",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "report-issue"
+              }
+            ],
+            "waitFor": "issue-report-sheet"
+          }
+        },
+        {
+          "id": "issue-reported-toast",
+          "kind": "toast",
+          "open": {
+            "steps": [
+              {
+                "click": "report-issue"
+              },
+              {
+                "click": "issue-reason-malfunction"
+              },
+              {
+                "fill": "issue-text-input",
+                "value": "문이 끝까지 닫히지 않아요"
+              },
+              {
+                "click": "submit-issue"
+              }
+            ],
+            "waitFor": "issue-reported-toast"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "completion-review",
+      "state": "no-photos",
+      "url": "/completion-review?state=no-photos",
+      "scenario": "completion-review.no-photos",
+      "viewport": "mobile",
+      "overlays": [
+        {
+          "id": "issue-report-sheet-no-photos",
+          "kind": "sheet",
+          "open": {
+            "steps": [
+              {
+                "click": "report-issue"
+              }
+            ],
+            "waitFor": "issue-report-sheet"
+          }
+        }
+      ]
+    },
+    {
+      "screen": "completion-review",
+      "state": "review",
+      "url": "/completion-review?state=review",
+      "scenario": "completion-review.review",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "loading",
+      "url": "/completion-review?state=loading",
+      "scenario": "completion-review.loading",
+      "viewport": "mobile"
+    },
+    {
+      "screen": "completion-review",
+      "state": "error",
+      "url": "/completion-review?state=error",
+      "scenario": "completion-review.error",
+      "viewport": "mobile"
+    }
+  ]
+}

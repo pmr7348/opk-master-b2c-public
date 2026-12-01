@@ -1,0 +1,661 @@
+{
+  "round": 1,
+  "reviewedAt": "2026-11-05",
+  "captureHash": "sha256:5211672d686456871c8a182d53f0ced772ec54bb44949bfb108b71c3498504f6",
+  "currentHash": "sha256:5211672d686456871c8a182d53f0ced772ec54bb44949bfb108b71c3498504f6",
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "reviewed": [
+    "measure-request.default",
+    "measure-request.loading",
+    "measure-request.estimate",
+    "measure-request.schedule",
+    "measure-request.confirm",
+    "measure-request.error",
+    "measure-request.out-of-area",
+    "measure-request.out-of-area.open-alert-toast",
+    "measure-payment.default",
+    "measure-payment.default.signup-method-sheet",
+    "measure-payment.default.signup-terms-sheet",
+    "measure-payment.default.sms-verify-sheet",
+    "measure-payment.default.sms-code-sheet",
+    "measure-payment.default.sms-verify-error",
+    "measure-payment.default.signup-name-sheet",
+    "measure-payment.loading",
+    "measure-payment.error",
+    "order-detail.default",
+    "order-detail.default.cancel-refund-dialog",
+    "order-detail.payment-pending",
+    "order-detail.payment-pending.cancel-refund-dialog-payment-pending",
+    "order-detail.measure-scheduled",
+    "order-detail.measure-scheduled.cancel-refund-dialog-measure-scheduled",
+    "order-detail.quote-ready",
+    "order-detail.quote-ready.cancel-refund-dialog-quote-ready",
+    "order-detail.production",
+    "order-detail.production.cancel-refund-dialog-production",
+    "order-detail.measuring",
+    "order-detail.measuring.cancel-refund-dialog-measuring",
+    "order-detail.schedule-confirmed",
+    "order-detail.schedule-confirmed.cancel-refund-dialog-schedule-confirmed",
+    "order-detail.in-progress",
+    "order-detail.confirm-pending",
+    "order-detail.done",
+    "order-detail.closed",
+    "order-detail.unassigned-24h",
+    "order-detail.unassigned-24h.change-date-sheet",
+    "order-detail.unassigned-24h.refund-confirm-dialog",
+    "order-detail.issue-reported",
+    "order-detail.loading",
+    "order-detail.error",
+    "quote-checkout.default",
+    "quote-checkout.default.decline-reason-sheet",
+    "quote-checkout.recalculating",
+    "quote-checkout.loading",
+    "quote-checkout.paying",
+    "quote-checkout.pay-error",
+    "quote-checkout.expired",
+    "quote-checkout.error",
+    "completion-review.default",
+    "completion-review.default.issue-report-sheet",
+    "completion-review.default.issue-reported-toast",
+    "completion-review.no-photos",
+    "completion-review.no-photos.issue-report-sheet-no-photos",
+    "completion-review.review",
+    "completion-review.loading",
+    "completion-review.error"
+  ],
+  "scores": {
+    "hierarchy": {
+      "score": 2,
+      "evidence": [
+        {
+          "at": "measure-request.default",
+          "where": "본문 맨 아래 [다음]",
+          "observation": "주 행동이 첫 화면 밖 y 959 (rv-08) — 측정: design/04-build/evidence/rv-02--measure-request--default--audit.json"
+        },
+        {
+          "at": "measure-payment.default",
+          "where": "첫 화면",
+          "observation": "취소 규칙 y 952 · 제한 시간 y 1073 가 첫 화면 밖, 의뢰 요약이 첫 화면을 차지 (rv-06) — 측정: design/04-build/evidence/rv-06--measure-payment--default--audit.json"
+        },
+        {
+          "at": "completion-review.review",
+          "where": "[후기 등록] · [나중에 쓸게요]",
+          "observation": "비활성 주 버튼 면↔바탕 1:1 로 사라지고 고스트 버튼이 더 진함 (rv-02) — 측정: design/04-build/evidence/rv-02b--completion-review--review--audit.json"
+        },
+        {
+          "at": "quote-checkout.default",
+          "where": "맨 위 총 결제 금액",
+          "observation": "큰 총액 하나만 크게, 금액 카드 총액 행은 굵기만 — 규칙대로 보임 (긍정)"
+        }
+      ]
+    },
+    "readability": {
+      "score": 2,
+      "evidence": [
+        {
+          "at": "measure-payment.default.sms-verify-error",
+          "where": "시트 설명",
+          "observation": "'받아 주 / 세요' 낱말 가운데 줄바꿈 (rv-13)"
+        },
+        {
+          "at": "completion-review.default",
+          "where": "왼쪽 하단 버튼",
+          "observation": "'문제없어요, 완료 / 확인' 두 줄 (rv-03) — 측정: design/04-build/evidence/rv-03--completion-review--default--audit.json"
+        },
+        {
+          "at": "order-detail.measuring",
+          "where": "상태 카드 셋째 줄",
+          "observation": "환불 조건이 13px 보조색 (rv-05) — 측정: design/04-build/evidence/rv-05--order-detail--measuring--audit.json"
+        },
+        {
+          "at": "completion-review.review",
+          "where": "별점 카드",
+          "observation": "빈 별 색 rgb(243,244,245) on 흰 카드 (rv-09) — 측정: design/04-build/evidence/rv-02b--completion-review--review--audit.json"
+        }
+      ]
+    },
+    "density": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "measure-request.estimate",
+          "where": "가격 안내 카드",
+          "observation": "Callout 만 담은 흰 카드 · 카드 속 카드 (rv-16)"
+        },
+        {
+          "at": "measure-request.out-of-area",
+          "where": "안내 아래",
+          "observation": "첫 화면 대부분 빈 공간 (rv-27)"
+        },
+        {
+          "at": "order-detail.default",
+          "where": "카드 사이",
+          "observation": "카드 간격 일정 · 상태 카드가 항상 맨 위 · 정보 순서 design-rules §1 대로 (긍정)"
+        }
+      ]
+    },
+    "consistency": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "quote-checkout.default",
+          "where": "[부가세 포함] 배지",
+          "observation": "같은 배지가 바탕에 따라 면이 사라짐 (rv-07) — 측정: design/04-build/evidence/rv-07--quote-checkout--default--audit.json"
+        },
+        {
+          "at": "measure-payment.default.sms-verify-error",
+          "where": "[인증번호 다시 받기]",
+          "observation": "시트마다 다른 버튼 모양 (rv-22)"
+        },
+        {
+          "at": "quote-checkout.expired",
+          "where": "[주문 상세로 돌아가기]",
+          "observation": "주 행동만 neutralSolid (rv-23)"
+        },
+        {
+          "at": "order-detail.default.cancel-refund-dialog",
+          "where": "취소 확인창 7종",
+          "observation": "제목 → 환불 기준 → 금액 줄 → 도움말 → 같은 크기 두 버튼 순서가 7상태 모두 같음 (긍정)"
+        }
+      ]
+    },
+    "usability": {
+      "score": 2,
+      "evidence": [
+        {
+          "at": "order-detail.unassigned-24h.refund-confirm-dialog",
+          "where": "앱 바",
+          "observation": "겹침 화면이 열려도 앱 바가 가려지지 않음 (rv-01) — 측정: design/04-build/evidence/rv-01--order-detail--unassigned-24h--refund-confirm-dialog--audit.json"
+        },
+        {
+          "at": "measure-request.schedule",
+          "where": "달력 11월 7일",
+          "observation": "고르지 않았는데 고른 것처럼 채워짐 · [다음] 비활성 (rv-12)"
+        },
+        {
+          "at": "measure-payment.default.signup-method-sheet",
+          "where": "시트 윗부분",
+          "observation": "닫기 · 손잡이 없음 (rv-11)"
+        },
+        {
+          "at": "quote-checkout.default.decline-reason-sheet",
+          "where": "라디오 4줄",
+          "observation": "누르는 높이 32 (rv-04) — 측정: design/04-build/evidence/rv-04--quote-checkout--default--decline-reason-sheet--audit.json"
+        },
+        {
+          "at": "quote-checkout.default",
+          "where": "기한 안내",
+          "observation": "7일 남음 · 11월 12일 vs 실측 11월 9일 모순 (rv-10)"
+        }
+      ]
+    },
+    "writing": {
+      "score": 2,
+      "evidence": [
+        {
+          "at": "order-detail.issue-reported",
+          "where": "경고 배너",
+          "observation": "'않아요전할' 두 문장이 붙음 (rv-14)"
+        },
+        {
+          "at": "measure-payment.default.sms-verify-sheet",
+          "where": "시트 제목",
+          "observation": "휴대폰 번호 단계인데 인증번호 입력을 요청 (rv-15)"
+        },
+        {
+          "at": "measure-request.confirm",
+          "where": "제출 안내",
+          "observation": "문장 사이 마침표 없이 두 칸 띄어쓰기 (rv-17)"
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "rv-01",
+      "at": "order-detail.unassigned-24h.refund-confirm-dialog",
+      "where": "상단 앱 바 (겹침 화면 열린 상태) — 시트·다이얼로그 겹침 화면 18장 공통",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:사전방지성",
+        "usability:예측가능성"
+      ],
+      "observation": "다이얼로그·시트가 열려도 앱 바만 어둡게 덮이지 않고 흰색 그대로 남는다. 뒤 화면은 회색으로 가려지는데 앱 바와 뒤로 가기 버튼은 밝게 떠 있어 겹침 화면 밖 조작이 살아 있는 것처럼 보인다. 앱 바 픽셀 면 rgb(255,255,255) · 다이얼로그 바깥 가림막 픽셀 rgb(139,139,139) — 측정: design/04-build/evidence/rv-01--order-detail--unassigned-24h--refund-confirm-dialog--audit.json. 같은 모습이 measure-payment 가입 시트 6장 · order-detail 취소/환불 다이얼로그 8장 · change-date-sheet · decline-reason-sheet · issue-report-sheet 2장 캡처에 모두 보인다 (.appbar 가 sticky + z-index 5 로 SEED 겹침 레이어 위에 올라감).",
+      "suggestion": "앱 바의 쌓임 순서를 SEED BottomSheet · Dialog 가림막 아래로 내려, 겹침 화면이 열리면 앱 바까지 함께 가려지게 한다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-02",
+      "at": "measure-request.default",
+      "where": "본문 맨 아래 [다음] 버튼 (schedule 의 [다음] · completion-review.review 의 [후기 등록] 같음)",
+      "dimension": "hierarchy",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:L",
+        "usability:행동유도성"
+      ],
+      "observation": "비활성 주 버튼의 회색 면이 화면 바탕과 같은 색이라 버튼 모양이 사라지고 흐린 글자 '다음'만 떠 보인다. [다음] 면 rgb(243,244,245) = 바탕 rgb(243,244,245) · 대비 1:1 — 측정: design/04-build/evidence/rv-02--measure-request--default--audit.json. [후기 등록]도 면↔바탕 1:1 이고 바로 아래 고스트 버튼 [나중에 쓸게요](글자 rgb(26,28,32))가 더 진해 주 행동보다 먼저 보인다 — 측정: design/04-build/evidence/rv-02b--completion-review--review--audit.json. 흰 시트 위 같은 비활성 버튼은 1.1:1 로 면이 보인다 — 측정: design/04-build/evidence/rv-02c--measure-payment--default--signup-terms-sheet--audit.json. design-rules §4 '비활성 버튼은 회색 채움 + 연한 글씨, 위치·크기는 활성과 같음'의 의도(버튼 자리가 보인다)가 바탕색 위에서 깨진다.",
+      "suggestion": "바탕(basement) 위에 놓이는 주 버튼 영역은 흰 면(layer-default)의 하단 영역에 담거나, 비활성 면 토큰을 바탕과 구분되는 값으로 정해 design-rules §4 에 적는다.",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-03",
+      "at": "completion-review.default",
+      "where": "하단 두 버튼 중 왼쪽 [문제없어요, 완료 확인] (no-photos 같음)",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:G",
+        "prd"
+      ],
+      "observation": "버튼 라벨이 '문제없어요, 완료 / 확인' 두 줄로 꺾여 마지막 낱말 '확인'만 둘째 줄에 남는다. 오른쪽 [문제가 있어요]는 한 줄이라 두 버튼의 글자 덩어리가 달라 보여, 같은 무게로 보이게 한 PRD 결정(§8 예외)의 의도도 약해진다. 두 버튼 폭 175 · 높이 56 · 글자 18px — 측정: design/04-build/evidence/rv-03--completion-review--default--audit.json. 두 버튼이 같은 크기인 것 자체는 §8 예외라 지적하지 않는다.",
+      "suggestion": "라벨이 한 줄에 들어가게 배치를 바꾼다 — 같은 크기·같은 무게를 지키면서 두 버튼을 전체 폭으로 위아래에 두거나, 나란히 둘 때 라벨이 한 줄에 들어가는 버튼 크기를 design-rules §8 예외 줄에 다시 정한다.",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-04",
+      "at": "quote-checkout.default.decline-reason-sheet",
+      "where": "시트 안 이유 선택 라디오 4줄 (issue-report-sheet · issue-report-sheet-no-photos 의 문제 유형 라디오 · 견적 화면 환불 동의 체크도 같음)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "law:피츠의 법칙",
+        "usability:사전방지성"
+      ],
+      "observation": "라디오 한 줄의 누르는 영역이 design-rules §2 터치 최소값(--seed-dimension-x10)보다 낮다. 진행하지 않는 이유 라디오 높이 32 (4줄 모두) — 측정: design/04-build/evidence/rv-04--quote-checkout--default--decline-reason-sheet--audit.json · 문제 유형 라디오 높이 32 (4줄 모두) — 측정: design/04-build/evidence/rv-04b--completion-review--default--issue-report-sheet--audit.json · 견적 화면 [필수] 환불 동의 체크 높이 36 — 측정: design/04-build/evidence/rv-07--quote-checkout--default--audit.json. 줄 사이도 붙어 있어 이웃 선택지를 잘못 누르기 쉽다.",
+      "suggestion": "라디오 · 체크를 누르는 영역이 --seed-dimension-x10 이상이 되게 크기(size=large)나 줄 높이를 올린다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-05",
+      "at": "order-detail.measuring",
+      "where": "상태 카드 셋째 줄 (default · unassigned-24h · schedule-confirmed · in-progress 상태 카드 같음)",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:A",
+        "writing:원칙9"
+      ],
+      "observation": "환불 조건 같은 돈 이야기가 상태 카드의 가장 약한 글자로 적혀 있다 — '방문 당일이라 지금 취소하면 실측비가 환불되지 않아요'가 글자 13px · 보조색 rgb(85,93,109) 로, 위 본문(14px · rgb(26,28,32))보다 한 단계 흐리다 — 측정: design/04-build/evidence/rv-05--order-detail--measuring--audit.json. 같은 모양으로 '환불을 요청하면 실측비 30,000원을 전액 돌려받아요'(unassigned-24h) · '치수에 맞춰 만든 제품이라 단순 변심으로는 환불이 안 돼요'(schedule-confirmed) · '시공이 시작돼 주문 취소는 할 수 없어요…'(in-progress)가 보인다. design-rules §3 '3순위는 단독으로 의미를 전하는 문장에 쓰지 않는다' · 프로젝트 라이팅 '돈은 숨기지 않게'와 어긋나고, custom-registry 의 StatusCard 명세(본문 2줄 t4)에 없는 셋째 줄이다.",
+      "suggestion": "환불 · 취소 조건 줄은 본문과 같은 위계(t4 · 기본 글자색)로 올리거나 StatusCard 본문 줄로 합친다. 셋째 줄이 필요하면 custom-registry 명세에 먼저 적는다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-06",
+      "at": "measure-payment.default",
+      "where": "첫 화면 (앱 바 아래 ~ 하단 결제 바 위)",
+      "dimension": "hierarchy",
+      "severity": "Major",
+      "tags": [
+        "prd",
+        "law:선택적 주의",
+        "pyramid-4"
+      ],
+      "observation": "첫 화면은 바로 앞 확인 단계에서 이미 본 의뢰 내용 8줄 카드가 거의 다 차지하고, 이 화면의 목적인 취소 규칙과 결제 제한 시간은 첫 화면 밖에 있다. 하단 결제 바 y 767 (높이 77, 첫 화면 끝에 고정) · 취소 규칙 y 952 · '25분 0초 안에 결제해 주세요' 경고 y 1073 · 실측비 카드 y 602 — 측정: design/04-build/evidence/rv-06--measure-payment--default--audit.json. 결제 버튼은 늘 보이므로 사용자는 취소 규칙과 자동 취소 시간을 보지 않고 결제할 수 있다 (PRD 목적: 실측비 이유와 취소 규칙을 확인한 뒤 결제 · 30분 자동 취소를 남은 시간으로 알림). seed-map 의 요소 순서(의뢰 요약 → 실측비 → 포함된 것 → 취소 규칙 → 제한 시간)를 그대로 따른 결과다.",
+      "suggestion": "제한 시간 경고를 맨 위로, 실측비 · 취소 규칙을 그 아래로 올리고 의뢰 요약은 접거나 짧은 요약 한 줄로 줄이도록 seed-map 순서를 고친다.",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-07",
+      "at": "quote-checkout.default",
+      "where": "맨 위 '총 결제 금액' 옆 [부가세 포함] 배지 (order-detail 상태 배지 · completion-review [7일 남음] 배지 같음)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성"
+      ],
+      "observation": "같은 SEED 배지가 놓인 바탕에 따라 면이 사라져 글자처럼 보인다. 맨 위 [부가세 포함] 면 rgb(243,244,245) = 바탕 rgb(243,244,245) 1:1 · 금액 카드 안 같은 배지는 흰 카드 위라 1.1:1 로 면이 보인다 — 측정: design/04-build/evidence/rv-07--quote-checkout--default--audit.json. 주문 상세 상태 배지 [실측 중] 면↔초록 카드 면 1:1 — 측정: design/04-build/evidence/rv-05--order-detail--measuring--audit.json · [7일 남음] 면↔바탕 1.03:1 — 측정: design/04-build/evidence/rv-03--completion-review--default--audit.json.",
+      "suggestion": "바탕색이 다른 자리에서도 배지 모양이 같게 보이도록 배지 톤이나 놓는 자리를 맞춘다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-08",
+      "at": "measure-request.default",
+      "where": "본문 맨 아래 [다음] 버튼 — 첫 화면 밖",
+      "dimension": "hierarchy",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:F",
+        "law:피츠의 법칙",
+        "ref:toss"
+      ],
+      "observation": "첫 질문 단계에서 주 행동 [다음]이 첫 화면(높이 844) 밖에 있다. [다음] y 959 · 높이 52 — 측정: design/04-build/evidence/rv-02--measure-request--default--audit.json. 도어 종류 8개 선택지가 흰 카드 안에 다시 테두리 상자로 들어가 있어(카드 속 카드) 세로로 길어졌고, 사용자는 고른 뒤 스크롤해야 다음으로 간다. design-rules §1 질문형 화면 '하단 전체 폭 주 버튼 1개'(ref:toss)는 화면 아래 고정을 뜻하는데 본문 끝 흐름에 놓였다.",
+      "suggestion": "질문 단계의 [다음]을 결제 바처럼 화면 아래에 고정하고(sticky bottom), 선택지를 감싼 바깥 카드를 걷어 높이를 줄인다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-09",
+      "at": "completion-review.review",
+      "where": "별점 카드의 빈 별 5개",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:L",
+        "usability:행동유도성"
+      ],
+      "observation": "후기 등록의 필수 입력인 빈 별이 흰 카드 위에서 거의 보이지 않는다. 빈 별 색 rgb(243,244,245) · 카드 면 rgb(255,255,255) — 측정: design/04-build/evidence/rv-02b--completion-review--review--audit.json. 누를 수 있는 선택 요소가 비활성처럼 흐려 보여 design-rules §4 '누를 수 있는 선택 요소는 비활성처럼 흐리게 두지 않는다'와 어긋난다.",
+      "suggestion": "빈 별을 선(stroke) 또는 더 진한 보조색으로 그려 누를 수 있는 모양이 보이게 한다 (StarRating 명세 갱신 포함).",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-10",
+      "at": "quote-checkout.default",
+      "where": "맨 위 기한 안내 Callout '견적 기한 7일 남음 · 11월 12일(목)까지' (order-detail.quote-ready · quote-checkout.pay-error · expired 의 11월 12일 같음)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:I",
+        "prd",
+        "usability:정확성"
+      ],
+      "observation": "같은 화면 안의 날짜가 서로 맞지 않는다. 기사님 메모는 '11월 9일(월) 오전' 실측인데 견적 기한은 11월 12일(목)이고 '7일 남음'이라고 적혀 있다 — 11월 9일 이후라면 11월 12일까지는 3일 이하다. PRD 는 견적 7일 만료(실측 11월 9일이면 11월 16일)라 기한 날짜도 PRD 와 다르다. mock 데이터(quote.ts dueDate 2026-11-12 · daysLeft 7 · orders.ts quoteDue 2026-11-12)에서 온다. 돈을 결제하는 화면의 날짜 모순이라 ui-detail §6 기준 Critical 후보지만, 과업 자체는 막지 않아 Major 로 둔다.",
+      "suggestion": "견적 도착일 · 기한 · 남은 일수를 PRD 7일 규칙으로 맞춘 mock 데이터로 고친다 (quote-checkout · order-detail 의 quoteDue 함께).",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-11",
+      "at": "measure-payment.default.signup-method-sheet",
+      "where": "시트 윗부분 (가입 시트 6장 · change-date-sheet · issue-report-sheet 2장 같음)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:오류회복성",
+        "law:제이콥의 법칙"
+      ],
+      "observation": "바텀시트에 손잡이도 닫기(X) 버튼도 보이지 않는다. 가입 방법 · 약관 · 휴대폰 번호 · 인증번호 · 인증 실패 · 이름 시트와 날짜 변경 · 문제 접수 시트 모두 같다 (코드에 BottomSheet 닫기 부품 없음). 가림막을 누르는 것 말고는 빠져나가는 길이 화면에 없어, 가입을 잠시 멈추거나 문제 접수를 그만두려는 사용자가 길을 찾기 어렵다. decline-reason-sheet 만 [견적으로 돌아가기]가 있다.",
+      "suggestion": "모든 시트에 SEED BottomSheet 의 닫기 버튼(또는 손잡이)을 둔다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-12",
+      "at": "measure-request.schedule",
+      "where": "달력의 11월 7일 칸 · 오전/오후 칩 (order-detail.unassigned-24h.change-date-sheet 같음)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:이해가능성",
+        "usability:사전방지성",
+        "ui-detail:L"
+      ],
+      "observation": "아무 일정도 고르지 않았는데 11월 7일이 진한 원으로 채워져 고른 것처럼 보이고, 그 상태에서 [다음]은 비활성이다. 날짜를 고른 뒤 오전/오후를 눌러야 일정이 담긴다는 안내가 없고 오전/오후 칩에 이름(시간대)도 없으며, 몇 개를 골랐는지(최대 3개 중)도 보이지 않는다. 사용자는 '7일을 골랐는데 왜 다음이 안 되지'에서 멈춘다. 코드에서 SlotPicker 가 처음 고를 수 있는 날을 기본 선택(picked)으로 둔다.",
+      "suggestion": "처음에는 어떤 날짜도 채우지 않거나, 채운 날짜 아래에 '오전·오후를 골라 주세요' 안내와 '0/3' 같은 고른 개수를 보인다 (문구는 ux-writer).",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-13",
+      "at": "measure-payment.default.sms-verify-error",
+      "where": "시트 설명 줄 (change-date-sheet 설명 · cancel-refund-dialog-measure-scheduled 설명 같음)",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "겹침 화면 안 문장이 낱말 가운데서 끊긴다 — '인증번호를 다시 받아 주 / 세요'(sms-verify-error), '고른 일정으로 기사 / 님을 다시 찾아요'(change-date-sheet), '방문 전날인 11월 8일(일) / 까지 취소하면'(measure-scheduled 취소 확인창). 본문은 .screen 의 word-break: keep-all 을 받지만, 시트 · 다이얼로그는 .screen 밖에 그려져 어절 단위 줄바꿈 설정을 받지 못한다.",
+      "suggestion": "어절 단위 줄바꿈(keep-all)을 시트 · 다이얼로그가 그려지는 곳(문서 전체 또는 겹침 레이어)에도 적용한다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-14",
+      "at": "order-detail.issue-reported",
+      "where": "상태 카드 아래 경고 배너 본문",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "writing:원칙10",
+        "usability:이해가능성"
+      ],
+      "observation": "배너 본문 두 문장이 띄어쓰기 없이 붙어 '…자동으로 완료되지 않아요전할 내용이 더 있으면 고객센터에 문의해 주세요'로 읽힌다. content.json 의 dispute-banner-description 과 dispute-banner-contact 를 InlineBanner.Description 두 개로 이어 붙여 그렸는데 사이 간격이 없다.",
+      "suggestion": "두 문장 사이를 줄바꿈하거나 한 Description 안에서 '. '로 잇는다 (프로젝트 규칙 '두 문장 안내 — 사이만 마침표').",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-15",
+      "at": "measure-payment.default.sms-verify-sheet",
+      "where": "시트 제목 · 설명",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "writing:원칙8",
+        "writing:원칙1"
+      ],
+      "observation": "시트 제목 '인증번호를 입력해 주세요' · 설명 '문자로 받은 6자리 숫자를 입력해 주세요'인데, 시트가 실제로 받는 것은 휴대폰 번호(입력칸 '휴대폰 번호 입력' · 버튼 [인증번호 받기])다. 아직 문자를 받지 않은 사용자에게 받은 번호를 넣으라고 해 첫 단계에서 헷갈린다. 다음 시트(sms-code-sheet) 제목 '문자로 받은 인증번호를 입력해 주세요'와도 겹친다.",
+      "suggestion": "이 시트 제목 · 설명을 휴대폰 번호 입력 단계에 맞게 고친다 (예: 휴대폰 번호를 알려 주세요 / 인증번호를 문자로 보내 드려요).",
+      "owner": "ux-writer",
+      "status": "open"
+    },
+    {
+      "id": "rv-16",
+      "at": "measure-request.estimate",
+      "where": "안내 Callout 을 감싼 흰 카드 (confirm 의 제출 안내 · measure-payment 취소 규칙 카드 · default 선택지 카드 같음)",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "law:공통 영역의 법칙"
+      ],
+      "observation": "Callout 하나만 담은 흰 카드가 있어 회색 면 위에 흰 면 위에 다시 회색 면이 겹친다. 질문 단계에서는 테두리 선택 상자 8개가 다시 흰 카드 안에 들어 있다. 묶음 의미 없이 테두리만 늘어 화면이 무겁다.",
+      "suggestion": "Callout 만 있는 곳은 바깥 카드를 빼고, 선택 상자 목록도 바깥 카드 없이 둔다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-17",
+      "at": "measure-request.confirm",
+      "where": "제출 안내 Callout 본문 (estimate 가격 안내 · quote-checkout.pay-error · expired · default 기한 안내 같음)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙7"
+      ],
+      "observation": "한 Callout 안에서 여러 문장이 마침표 없이 두 칸 띄어쓰기로만 이어진다 — '…실측비 30,000원을 결제해요  실측비는 시공 계약을 하면…', '…다시 시도해 주세요  11월 12일(목)까지는…', '…실측이 종료됐어요  이 견적으로는…'. 반면 completion-review 기한 안내는 '알려 주세요. 접수하면'처럼 사이에 마침표가 있다. 문장 경계가 흐려 한 번에 읽히지 않는다.",
+      "suggestion": "프로젝트 규칙 '두 문장 안내 (사이만 마침표)'대로 문장 사이에 마침표를 두거나 줄을 나눈다.",
+      "owner": "ux-writer",
+      "status": "open"
+    },
+    {
+      "id": "rv-18",
+      "at": "quote-checkout.pay-error",
+      "where": "결제 실패 Callout 둘째 줄",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "날짜가 '11월 12일 / (목)까지는'으로 괄호 앞에서 줄이 끊긴다.",
+      "suggestion": "날짜 표기(11월 12일(목))는 한 덩어리로 묶어 줄이 나뉘지 않게 한다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-19",
+      "at": "order-detail.closed",
+      "where": "진행 상황 카드의 단계 머리말",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6",
+        "usability:정확성"
+      ],
+      "observation": "진행 단계 표기가 화면마다 다르다 — 실측 의뢰는 '9단계 중 1단계', 주문 상세는 '5개 중 2번째'. 취소된 주문(closed)에서도 '실측 단계 · 5개 중 1번째'로 진행 중인 것처럼 적힌다.",
+      "suggestion": "단계 표기를 한 형식으로 맞추고, 끝난 주문에서는 진행 중처럼 읽히지 않는 머리말을 쓴다.",
+      "owner": "ux-writer",
+      "status": "open"
+    },
+    {
+      "id": "rv-20",
+      "at": "order-detail.closed",
+      "where": "화면 맨 아래 (공통 버튼 자리)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:오류회복성"
+      ],
+      "observation": "다른 상태(done · in-progress 등)에는 맨 아래 [고객센터 문의]가 있는데 취소된 주문에는 없다. 환불 완료 표시를 보고 궁금한 사용자가 문의할 길이 화면에 없다.",
+      "suggestion": "closed 에도 [고객센터 문의]를 둔다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-21",
+      "at": "measure-payment.default.sms-code-sheet",
+      "where": "'받는 번호' 줄 · 남은 시간 줄 (결제 제한 시간 '25분 0초' 같음)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙3"
+      ],
+      "observation": "받는 번호가 '01012345678'로 붙어 있어 맞는 번호인지 확인하기 어렵고, 남은 시간이 '3분 0초' · '25분 0초'처럼 0초까지 적힌다.",
+      "suggestion": "휴대폰 번호는 010-1234-5678 형식으로, 남은 시간은 0초일 때 '3분'처럼 줄여 쓰는 형식으로 정한다 (common.format.remaining).",
+      "owner": "ux-writer",
+      "status": "open"
+    },
+    {
+      "id": "rv-22",
+      "at": "measure-payment.default.sms-verify-error",
+      "where": "[인증번호 다시 받기] 버튼 (sms-code-sheet · sms-verify-sheet 비활성 버튼 같음)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성"
+      ],
+      "observation": "같은 행동 [인증번호 다시 받기]가 인증번호 시트에서는 진한 글자 고스트 버튼, 인증 실패 시트에서는 옅은 회색 면 버튼이다. 휴대폰 번호 시트의 비활성 [인증번호 받기]는 흰 면 + 테두리라, 다른 시트의 비활성 버튼(회색 면)과 모양이 다르다.",
+      "suggestion": "같은 행동 · 같은 비활성 상태는 같은 버튼 모양으로 맞춘다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-23",
+      "at": "quote-checkout.expired",
+      "where": "화면 아래 [주문 상세로 돌아가기]",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성"
+      ],
+      "observation": "이 상태의 주 행동(single) 버튼만 짙은 회색(neutralSolid)이고, 다른 모든 주 행동은 진녹(brandSolid)이다 (design-rules §8 기본). seed-map 의 back-to-order 는 variant neutralSolid 인데 토큰 칸에는 bg-brand-solid 가 적혀 있어 명세 자체가 엇갈린다. 또 오류 화면의 [다시 시도]는 안내 바로 아래, 만료 · 지역 밖 · 실측비 결제 실패의 주 버튼은 화면 아래에 있어 같은 종류 화면의 버튼 자리가 다르다.",
+      "suggestion": "seed-map 의 back-to-order variant 와 토큰을 하나로 정하고, 오류 · 만료 화면의 주 버튼 자리를 한 규칙으로 맞춘다.",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-24",
+      "at": "completion-review.default.issue-report-sheet",
+      "where": "사진 첨부 칸 · 자세한 내용 칸 라벨 (issue-report-sheet-no-photos · review 의 사진 추가 같음)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "law:근접의 법칙"
+      ],
+      "observation": "'사진 첨부' 라벨은 사진 칸 아래에, '자세한 내용' 라벨은 입력칸 위에 있다. 사진 칸 아래 라벨이 다음 입력(자세한 내용)과도 가까워 어느 칸의 이름인지 한 번 더 봐야 한다.",
+      "suggestion": "입력 라벨 자리를 위쪽으로 통일한다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-25",
+      "at": "measure-payment.default.signup-terms-sheet",
+      "where": "약관 목록 아래 안내 두 줄",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "law:근접의 법칙"
+      ],
+      "observation": "'동의하지 않아도 서비스를 이용할 수 있어요'는 맨 아래 선택 항목(혜택·이벤트 알림)에만 해당하는데, 목록과 떨어져 '필수 항목에 모두 동의하면 가입할 수 있어요'와 같은 간격으로 놓여 전체 약관에 대한 말처럼 읽힌다.",
+      "suggestion": "선택 항목 설명은 그 항목 바로 아래에 붙인다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-26",
+      "at": "completion-review.review",
+      "where": "세 번째 카드 제목 '후기를 남겨 주세요'",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:A"
+      ],
+      "observation": "다른 카드 제목('기사님의 장점을 골라 주세요')은 굵은데 이 카드 제목만 보통 굵기라 카드 제목 위계가 다르다.",
+      "suggestion": "카드 제목 스타일을 같게 맞춘다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-27",
+      "at": "measure-request.out-of-area",
+      "where": "경고 안내와 하단 버튼 사이",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:M",
+        "writing:원칙8"
+      ],
+      "observation": "안내 한 덩어리 아래가 첫 화면 대부분 비어 있고, 어떤 주소가 서비스 지역 밖인지(입력한 주소)가 보이지 않아 [주소 다시 입력]을 누를지 판단할 근거가 없다.",
+      "suggestion": "입력한 주소를 안내 아래에 보여 빈 공간을 과업 정보로 채운다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-28",
+      "at": "order-detail.loading",
+      "where": "Skeleton 3줄 (quote-checkout.loading · completion-review.loading · measure-request.loading 같음)",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:E"
+      ],
+      "observation": "Skeleton 면이 바탕과 거의 구분되지 않아 왼쪽 부분은 바탕처럼 보이고 오른쪽만 옅게 보인다. 불러오는 중이라는 자리 표시가 약하다.",
+      "suggestion": "바탕 위에서도 자리가 보이는 Skeleton 색 · 놓는 면을 정한다.",
+      "owner": "prototype-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-29",
+      "at": "order-detail.done",
+      "where": "상태 카드 본문 첫 줄",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙8"
+      ],
+      "observation": "'시공 전·후 사진은 이 주문에 기록돼 있어요'라고 적었지만 화면 어디에도 사진을 볼 수 있는 곳이 없다.",
+      "suggestion": "사진 보기 길을 두거나 문구를 화면에 있는 정보에 맞춘다.",
+      "owner": "ux-writer",
+      "status": "open"
+    },
+    {
+      "id": "rv-30",
+      "at": "order-detail.measure-scheduled",
+      "where": "상태 카드 [기사님께 전화] · 기사님 카드 [전화]",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H"
+      ],
+      "observation": "같은 전화 행동이 한 화면에 두 번(상태 카드 주 버튼 · 기사님 카드 보조 버튼) 있다 (measuring · quote-ready 이후 상태의 기사님 카드도 같음). 주 버튼이 있는 상태에서는 기사님 카드 [전화]가 같은 강조를 나눠 갖는다.",
+      "suggestion": "주 버튼이 전화인 상태에서는 기사님 카드 전화 버튼의 역할을 다시 정한다 (seed-map).",
+      "owner": "rules-builder",
+      "status": "open"
+    }
+  ],
+  "verdict": "FAIL",
+  "notes": "캡처 방식 현상으로 판정한 것(지적 아님): 전체 길이 한 장 캡처라 sticky 결제 바가 첫 화면 끝(y 767~844)에 찍혀 본문 위에 겹쳐 보이는 것, 시트가 캡처 아래 끝까지 늘어나 보이는 것, 스크롤된 뒤 연 겹침 화면에서 앱 바가 캡처 중간에 찍히고 가림막이 첫 화면 높이까지만 칠해진 것. PayBar 는 measure 로 첫 화면 바닥에 붙어 있음을 확인했다 (measure-payment y 767 · 높이 77 — design/04-build/evidence/rv-06--measure-payment--default--audit.json · quote-checkout y 741 · 높이 103 — design/04-build/evidence/rv-07--quote-checkout--default--audit.json). 단 앱 바가 가림막 위로 떠 있는 것은 스크롤하지 않은 겹침 화면(refund-confirm-dialog)에서도 같아 실제 결함으로 판정했다 (rv-01). / seed-map 과 다르게 만든 2건 판정: (1) schedule-confirmed 기사님 카드 전화 small→medium — design-rules §2 '보조 버튼은 medium 이상(글자 라벨 필수)'에 맞고 캡처에서 글자 라벨 [전화]와 함께 보여 규칙 부합. (2) PayBar fixed→sticky bottom:0 — design-rules §1 '하단 고정 요소는 본문 끝이 가려지지 않게'에 맞고, measure 로 첫 화면 바닥 고정과 본문 끝 여백을 확인해 규칙 부합. 둘 다 지적하지 않는다. seed-map 쪽을 규칙에 맞게 고치는 일은 rules-builder 몫으로 남는다. / completion-review default · no-photos 의 같은 크기 두 버튼은 design-rules §8 F 예외(사용자 결정)라 지적하지 않았다. rv-03 은 크기가 아니라 라벨 줄바꿈(G) 지적이다. / rv-10 은 결제 화면의 날짜 모순이라 ui-detail §6 기준 Critical 후보지만, mock 데이터에서 오고 과업 완료를 막지 않아 Major 로 한 단계 내렸다. / rv-02 · rv-06 · rv-03 · rv-23 · rv-30 은 확정 규칙 · seed-map 결정이 원인이라 담당을 rules-builder 로 두었다 — 고치면 승인 뒤 설계 파일 변경이 되어 재승인이 필요할 수 있다. / 통과 조건(모든 차원 4점 이상 · 미해결 Critical/Major 0) 미달: 위계 · 가독성 · 사용성 · 라이팅 2점, 미해결 Major 14개."
+}

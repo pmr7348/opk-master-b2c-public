@@ -1,0 +1,290 @@
+{
+  "tool": "measure",
+  "tag": "rv-156",
+  "phase": "audit",
+  "screen": "measure-request",
+  "state": "estimate-unsure",
+  "overlay": null,
+  "url": "/measure-request?state=estimate-unsure",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:542eea6d45646a21794da4b2ef0e4edcefb4096064c882b32af3c68744593482",
+  "measuredAt": "2026-11-13T02:17:04.291Z",
+  "screenshot": "design/04-build/evidence/rv-156--measure-request--estimate-unsure--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"book-measure\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "실측 예약하기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 776,
+        "width": 350,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(200, 80, 26)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-box.bottom-action-area"
+      },
+      "surface": "rgb(200, 80, 26)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 802
+          },
+          "rgb": "rgb(200, 80, 26)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 802
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.55,
+        "surfaceOnBackdrop": 4.55,
+        "pixelSurfaceOnBackdrop": 4.55
+      }
+    },
+    {
+      "selector": "[data-testid=\"install-structure-row\"]",
+      "index": 0,
+      "tag": "p.est-structure",
+      "text": "옆벽 양쪽 다 있음, 천장 석고",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 512,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.est-structure",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 523
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 523
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".est-note",
+      "index": 0,
+      "tag": "p.est-note",
+      "text": "천장 상태에 따라 추가 작업이 생길 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 538,
+        "width": 318,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.est-note",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 547.5
+          },
+          "rgb": "rgb(148, 118, 113)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 547.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.13
+      }
+    },
+    {
+      "selector": "[data-testid=\"price-note\"]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_neutral",
+      "text": "참고용 가격대예요 정확한 금액은 기사님이 실측한 뒤 견적으로 안내해요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 573.5,
+        "width": 318,
+        "height": 67
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_neutral",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 0.941,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(244, 245, 246)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 607
+          },
+          "rgb": "rgb(245, 246, 247)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 607
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.34,
+        "surfaceOnBackdrop": 1.09,
+        "pixelSurfaceOnBackdrop": 1.08
+      }
+    },
+    {
+      "selector": "[data-testid=\"unsure-reason-note\"]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_warning",
+      "text": "폭을 모르셔서 가격대가 넓어요. 실측하면 정확해져요",
+      "disabled": false,
+      "rect": {
+        "x": 24.9,
+        "y": 90.9,
+        "width": 340.3,
+        "height": 49.7
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-callout__description.seed-callout__description--tone_warning",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 0.909,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(254, 247, 224)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 30.9,
+            "y": 115.8
+          },
+          "rgb": "rgb(252, 246, 228)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 20.9,
+            "y": 115.8
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 7.41,
+        "surfaceOnBackdrop": 1.03,
+        "pixelSurfaceOnBackdrop": 1.02
+      }
+    },
+    {
+      "selector": "[data-testid=\"price-range\"]",
+      "index": 0,
+      "tag": "p.estimate__price",
+      "text": "2,240,000원~5,760,000원",
+      "disabled": false,
+      "rect": {
+        "x": 43.6,
+        "y": 179,
+        "width": 302.7,
+        "height": 29.8
+      },
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.estimate__price",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0.966,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 49.6,
+            "y": 193.9
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 39.6,
+            "y": 193.9
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.25,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

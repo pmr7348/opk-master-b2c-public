@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-87",
+  "phase": "after",
+  "screen": "login-start",
+  "state": "name-saving",
+  "overlay": "signup-name-sheet-saving",
+  "url": "/login-start?state=name-saving",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:10:36.561Z",
+  "screenshot": "design/04-build/evidence/rv-87--login-start--name-saving--signup-name-sheet-saving--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"signup-name-input\"]",
+      "index": 0,
+      "tag": "input#field:_r_5_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 666,
+        "width": 358,
+        "height": 52
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "input#field:_r_5_:input.seed-text-input__value.seed-text-input__value--variant_outline",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.seed-text-input__root.seed-text-input__root--variant_outline"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 692
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 692
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

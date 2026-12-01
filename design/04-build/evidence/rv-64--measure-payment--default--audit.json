@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-64",
+  "phase": "audit",
+  "screen": "measure-payment",
+  "state": "default",
+  "overlay": null,
+  "url": "/measure-payment?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bda52803c6645ed3bacd7ab7664d0373557f0f57ae1bb0cc3a63371df2288a18",
+  "measuredAt": "2026-11-05T17:55:59.607Z",
+  "screenshot": "design/04-build/evidence/rv-64--measure-payment--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=payment-method-select]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "변경",
+      "disabled": false,
+      "rect": {
+        "x": 303.5,
+        "y": 533,
+        "width": 50.5,
+        "height": 32
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 309.5,
+            "y": 549
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 299.5,
+            "y": 549
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

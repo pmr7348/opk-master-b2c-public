@@ -1,0 +1,22 @@
+/* OPK 브랜드 테마 — design-rules.md §0 · seed-inventory.md "브랜드 테마 덮어쓰기".
+   브랜드 진녹 값은 이 파일 한 곳에서만 --op-brand-* 로 정의하고, SEED 브랜드 의미 토큰의 이름은 그대로 둔 채
+   값만 거기에 꽂는다. 오렌지(SEED 기본 브랜드)는 쓰지 않는다. */
+:root {
+  --op-brand-solid: #2b8024;
+  --op-brand-solid-pressed: #226b1d;
+  --op-brand-fg-contrast: #1f6a1a;
+  --op-brand-weak: #edf6eb;
+  --op-brand-weak-pressed: #dcedd9;
+  --op-brand-stroke-weak: #b9dcb4;
+}
+
+:root:root:root {
+  --seed-color-bg-brand-solid: var(--op-brand-solid);
+  --seed-color-bg-brand-solid-pressed: var(--op-brand-solid-pressed);
+  --seed-color-fg-brand: var(--op-brand-solid);
+  --seed-color-fg-brand-contrast: var(--op-brand-fg-contrast);
+  --seed-color-stroke-brand-solid: var(--op-brand-solid);
+  --seed-color-bg-brand-weak: var(--op-brand-weak);
+  --seed-color-bg-brand-weak-pressed: var(--op-brand-weak-pressed);
+  --seed-color-stroke-brand-weak: var(--op-brand-stroke-weak);
+}

@@ -1,0 +1,518 @@
+{
+  "round": 9,
+  "reviewedAt": "2026-11-06",
+  "captureHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "currentHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "reviewed": [
+    "measure-request.default",
+    "measure-request.loading",
+    "measure-request.estimate",
+    "measure-request.schedule",
+    "measure-request.confirm",
+    "measure-request.error",
+    "measure-request.out-of-area",
+    "measure-request.out-of-area.open-alert-toast",
+    "measure-payment.default",
+    "measure-payment.default.login-method-sheet",
+    "measure-payment.default.sms-verify-sheet",
+    "measure-payment.default.sms-code-sheet",
+    "measure-payment.default.sms-verify-error",
+    "measure-payment.default.signup-terms-sheet",
+    "measure-payment.default.signup-name-sheet",
+    "measure-payment.default.kakao-terms-sheet",
+    "measure-payment.default.payment-method-sheet",
+    "measure-payment.default.account-linked-sheet",
+    "measure-payment.wallet-insufficient",
+    "measure-payment.existing-member",
+    "measure-payment.existing-member.existing-kakao-sms-verify-sheet",
+    "measure-payment.existing-member.existing-kakao-sms-code-sheet",
+    "measure-payment.name-saving",
+    "measure-payment.name-saving.signup-name-sheet-saving",
+    "measure-payment.name-save-error",
+    "measure-payment.name-save-error.signup-name-sheet-error",
+    "measure-payment.loading",
+    "measure-payment.error",
+    "order-detail.default",
+    "order-detail.default.cancel-refund-dialog",
+    "order-detail.payment-pending",
+    "order-detail.payment-pending.cancel-refund-dialog-payment-pending",
+    "order-detail.measure-scheduled",
+    "order-detail.measure-scheduled.cancel-refund-dialog-measure-scheduled",
+    "order-detail.quote-ready",
+    "order-detail.quote-ready.cancel-refund-dialog-quote-ready",
+    "order-detail.production",
+    "order-detail.production.cancel-refund-dialog-production",
+    "order-detail.measuring",
+    "order-detail.measuring.cancel-refund-dialog-measuring",
+    "order-detail.schedule-confirmed",
+    "order-detail.schedule-confirmed.cancel-refund-dialog-schedule-confirmed",
+    "order-detail.in-progress",
+    "order-detail.in-progress.support-guide-toast",
+    "order-detail.confirm-pending",
+    "order-detail.done",
+    "order-detail.as-requested",
+    "order-detail.closed",
+    "order-detail.unassigned-24h",
+    "order-detail.unassigned-24h.change-date-sheet",
+    "order-detail.unassigned-24h.refund-confirm-dialog",
+    "order-detail.issue-reported",
+    "order-detail.loading",
+    "order-detail.error",
+    "quote-checkout.default",
+    "quote-checkout.default.decline-reason-sheet",
+    "quote-checkout.default.payment-method-sheet",
+    "quote-checkout.recalculating",
+    "quote-checkout.loading",
+    "quote-checkout.paying",
+    "quote-checkout.pay-error",
+    "quote-checkout.wallet-insufficient",
+    "quote-checkout.expired",
+    "quote-checkout.error",
+    "completion-review.default",
+    "completion-review.default.issue-report-sheet",
+    "completion-review.default.issue-reported-toast",
+    "completion-review.default.deposit-info-sheet",
+    "completion-review.no-photos",
+    "completion-review.no-photos.issue-report-sheet-no-photos",
+    "completion-review.no-photos.deposit-info-sheet-no-photos",
+    "completion-review.review",
+    "completion-review.loading",
+    "completion-review.error",
+    "home.default",
+    "home.multiple",
+    "home.no-order",
+    "home.logged-out",
+    "home.logged-out.login-method-sheet",
+    "home.loading",
+    "home.error",
+    "my-orders.default",
+    "my-orders.finished",
+    "my-orders.empty",
+    "my-orders.logged-out",
+    "my-orders.logged-out.login-method-sheet",
+    "my-orders.loading",
+    "my-orders.error",
+    "issue-result.default",
+    "issue-result.reviewing",
+    "issue-result.revisit",
+    "issue-result.revisit.revisit-slot-sheet",
+    "issue-result.revisit.revisit-confirmed-toast",
+    "issue-result.compensation",
+    "issue-result.compensation.compensation-method-sheet",
+    "issue-result.compensation.compensation-received-toast",
+    "issue-result.rejected",
+    "issue-result.rejected.appeal-sheet",
+    "issue-result.rejected.appeal-submitted-toast",
+    "issue-result.appeal",
+    "issue-result.appeal-rejected",
+    "issue-result.appeal-rejected.support-guide-toast",
+    "issue-result.loading",
+    "issue-result.error",
+    "as-request.default",
+    "as-request.default.as-slot-sheet",
+    "as-request.default.as-leave-dialog",
+    "as-request.out-of-warranty",
+    "as-request.submitted",
+    "as-request.status",
+    "as-request.loading",
+    "as-request.error",
+    "chat.default",
+    "chat.default.photo-attach-sheet",
+    "chat.empty",
+    "chat.number-warning",
+    "chat.number-warning.number-warning-toast",
+    "chat.closed",
+    "chat.closed.support-guide-toast",
+    "chat.loading",
+    "chat.error",
+    "masked-call.default",
+    "masked-call.connecting",
+    "masked-call.out-of-hours",
+    "masked-call.error",
+    "my.default",
+    "my.default.logout-dialog",
+    "my.default.support-guide-toast",
+    "my.logged-out",
+    "my.logged-out.login-method-sheet",
+    "my.loading",
+    "my.error",
+    "profile-edit.default",
+    "profile-edit.default.profile-saved-toast",
+    "profile-edit.default.profile-leave-dialog",
+    "profile-edit.default.address-search-sheet",
+    "profile-edit.reauth",
+    "profile-edit.reauth.reauth-error-toast",
+    "profile-edit.loading",
+    "profile-edit.error",
+    "notification-settings.default",
+    "notification-settings.default.order-notify-locked-toast",
+    "notification-settings.loading",
+    "notification-settings.error",
+    "notification-settings.save-error",
+    "notification-settings.save-error.toggle-save-error-toast",
+    "wallet.default",
+    "wallet.default.charge-sheet",
+    "wallet.default.charge-done-toast",
+    "wallet.empty",
+    "wallet.empty.charge-sheet-empty",
+    "wallet.charging",
+    "wallet.charge-error",
+    "wallet.loading",
+    "wallet.error",
+    "deposit.default",
+    "deposit.default.deposit-row-sheet",
+    "deposit.default.deposit-info-sheet",
+    "deposit.released",
+    "deposit.released.deposit-row-sheet-released",
+    "deposit.compensated",
+    "deposit.compensated.deposit-row-sheet-compensated",
+    "deposit.empty",
+    "deposit.loading",
+    "deposit.error",
+    "withdraw.default",
+    "withdraw.default.withdraw-confirm-dialog",
+    "withdraw.blocked",
+    "withdraw.refund-account",
+    "withdraw.refund-account.bank-select-sheet",
+    "withdraw.refund-account.withdraw-confirm-dialog-refund",
+    "withdraw.loading",
+    "withdraw.error",
+    "splash.default",
+    "splash.error",
+    "onboarding.default",
+    "onboarding.page-2",
+    "onboarding.page-3",
+    "login-start.default",
+    "login-start.default.signup-terms-sheet",
+    "login-start.default.sms-verify-sheet",
+    "login-start.default.sms-code-sheet",
+    "login-start.default.sms-verify-error",
+    "login-start.default.signup-name-sheet",
+    "login-start.default.phone-sms-verify-sheet",
+    "login-start.default.phone-sms-code-sheet",
+    "login-start.default.phone-terms-sheet",
+    "login-start.default.phone-signup-name-sheet",
+    "login-start.default.account-linked-sheet",
+    "login-start.existing-member",
+    "login-start.existing-member.existing-sms-verify-sheet",
+    "login-start.existing-member.existing-sms-code-sheet",
+    "login-start.signing-in",
+    "login-start.name-saving",
+    "login-start.name-saving.signup-name-sheet-saving",
+    "login-start.name-save-error",
+    "login-start.name-save-error.signup-name-sheet-error",
+    "login-start.error"
+  ],
+  "scores": {
+    "hierarchy": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "login-start.error",
+          "where": "오류 안내 바로 아래 진녹 [다시 시도]",
+          "observation": "회색 보조 버튼이던 [다시 시도]가 brandSolid 전체 폭으로 바뀌어 오류 안내 → [다시 시도] → 방식 4개 → [둘러보기] 순서가 계약(retry-login single)과 같다. 360 에서도 첫 화면 안(문서 높이 844) — 측정: design/04-build/evidence/rv-checks.json(rv-89). 바로 아래 노란 카카오 버튼도 강하지만 공식 색이라 낮출 수 없고 회복 경로라 과업을 막지 않는다"
+        },
+        {
+          "at": "home.logged-out.login-method-sheet",
+          "where": "시트 전체",
+          "observation": "제목 · 부제 → 노란 카카오 → 흰 3방식 순. 뒤 홈은 딤으로 가려지고 닫기 원이 오른쪽 위"
+        },
+        {
+          "at": "onboarding.default",
+          "where": "카드 아래 하단 고정 [다음]",
+          "observation": "3D 그래픽 → 한 줄 제목 → 보조 두 줄 → 진행 점 → 진녹 [다음] 순서 유지(회귀 없음)"
+        }
+      ]
+    },
+    "readability": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "login-start.name-saving.signup-name-sheet-saving",
+          "where": "이름 입력칸",
+          "observation": "저장 중 이름 글자 대비 1.36 → 15.49:1, 면만 회색으로 바뀌어 잠긴 것이 보이고 이름은 그대로 읽힌다 — 측정: design/04-build/evidence/rv-checks.json(rv-87)"
+        },
+        {
+          "at": "splash.error",
+          "where": "로고 아래 안내 두 줄",
+          "observation": "「인터넷 연결을 확인하고 / 다시 시도해 주세요」로 두 줄 길이가 고르다(rv-85 해소)"
+        },
+        {
+          "at": "login-start.name-save-error.signup-name-sheet-error",
+          "where": "빨간 오류 안내",
+          "observation": "「… 다시 시도해 / 주세요」로 둘째 줄이 낱말 하나 — 오류 상자 높이 68 두 줄 — 측정: design/04-build/evidence/rv-92--login-start--name-save-error--signup-name-sheet-error--audit.json (rv-92, Minor)"
+        }
+      ]
+    },
+    "density": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "login-start.default.signup-name-sheet",
+          "where": "시트 맨 위 단계 표시 줄 · 닫기",
+          "observation": "단계 글자 끝 ↔ 닫기 간격 0 → 12(모든 단계 시트 · 360~520) — 측정: design/04-build/evidence/rv-checks.json(rv-86)"
+        },
+        {
+          "at": "completion-review.default.issue-report-sheet",
+          "where": "[문제 접수하기] 위 이유 줄",
+          "observation": "줄과 버튼 사이 8(규칙 x3 보다 좁음) — 측정: design/04-build/evidence/rv-93--completion-review--default--issue-report-sheet--audit.json (rv-93, Minor)"
+        },
+        {
+          "at": "home.logged-out",
+          "where": "첫 화면 카드 → 도어 종류 → 시공 사례 → 안심 카드",
+          "observation": "한 화면 정보량 변화 없음(회귀 없음)"
+        }
+      ]
+    },
+    "consistency": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "measure-payment.default.signup-terms-sheet",
+          "where": "[다음] 바로 위 이유 줄",
+          "observation": "약관 · 번호 · 이름 시트의 이유 줄이 모두 왼쪽 정렬 · 같은 크기 · 버튼 위 12 · 왼쪽 x 16 으로 맞음 — 측정: design/04-build/evidence/rv-checks.json(rv-91)"
+        },
+        {
+          "at": "home.logged-out.login-method-sheet",
+          "where": "시트 전체",
+          "observation": "my · my-orders · measure-payment 의 방식 시트와 같은 컴포넌트 · 같은 버튼 순서 · 같은 모양"
+        },
+        {
+          "at": "completion-review.default.issue-report-sheet",
+          "where": "[문제 접수하기] 위 이유 줄",
+          "observation": "같은 역할의 시트 이유 줄인데 이곳만 가운데 정렬로 남아 로그인 시트와 다시 갈림 (rv-93, Minor)"
+        }
+      ]
+    },
+    "usability": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "login-start.default.signup-name-sheet",
+          "where": "하단 [시작하기]",
+          "observation": "사용자 제보 버그 해소 유지 — e2e A~H(현재 해시) 모두 기대한 화면 도착 · 시트 닫힘 · lastEntry member, F 저장 실패는 오류 한 줄 + [다시 시도] + 이름 유지 — design/04-build/evidence/e2e-logout-login.json"
+        },
+        {
+          "at": "measure-payment.default.signup-name-sheet",
+          "where": "부제 · 하단 버튼",
+          "observation": "「확인이 끝나면 바로 결제로 이어져요」 + [가입하고 결제하기] + 이유 줄 「이름을 입력하면 가입하고 결제할 수 있어요」로 누른 뒤 결제가 이어진다는 것이 보인다(rv-90 해소)"
+        },
+        {
+          "at": "home.logged-out.login-method-sheet",
+          "where": "[로그인] 링크로 연 시트",
+          "observation": "계약 · 캡처 범위 안으로 들어옴, 로그인 끝 → /home(e2e H)"
+        }
+      ]
+    },
+    "writing": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "order-detail.schedule-confirmed",
+          "where": "상단 상태 제목 · 안내",
+          "observation": "「12월 1일(화) 오전 / 김도현 기사님이 시공해요」 · 「치수에 맞춰 만든 제품이라 / 단순 변심으로는 환불이 안 돼요」로 뜻 덩어리 경계에서 꺾인다(rv-84 해소)"
+        },
+        {
+          "at": "profile-edit.reauth",
+          "where": "제목",
+          "observation": "「문자로 받은 인증번호를 / 입력해 주세요」(rv-84 해소)"
+        },
+        {
+          "at": "wallet.charge-error",
+          "where": "충전 실패 시트 오류 안내",
+          "observation": "「… 다시 시도해 / 주세요」로 마지막 낱말 하나만 둘째 줄 (rv-92, Minor)"
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "rv-53",
+      "at": "my.default.logout-dialog",
+      "where": "확인창 본문",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙3"
+      ],
+      "observation": "v2 이월. content.json 전반에 U+00A0 묶음이 들어가 지적했던 자리(「로그아웃해도 주문 / 내역은」 · 「바꾼 / 내용이」 · 「줄어들 수」 · 「맡아 둬요」 · 「보내 드려요」 · 「오전 8시」 등)가 이번 캡처에서 모두 낱말 묶음 경계에서 꺾인다 — 로그아웃 확인창은 「로그아웃해도 주문 내역은 / 그대로예요」. 남은 같은 종류 자리는 rv-84, 묶음이 길어 생긴 빈 줄은 rv-85 로 따로 올림",
+      "suggestion": "해소 — 남은 자리는 rv-84 · rv-85",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-83",
+      "at": "completion-review.default.issue-reported-toast",
+      "where": "맨 위 안내 Callout 과 [접수 결과 보기] 사이",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:B",
+        "law:근접"
+      ],
+      "observation": "v2 이월. Callout 아래 끝 y 131(y 64 · 높이 67), 버튼 y 143 — 사이 12 로 띄워짐 — 측정: design/04-build/evidence/rv-83--completion-review--default--issue-reported-toast--audit.json",
+      "suggestion": "해소",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-84",
+      "at": "order-detail.schedule-confirmed",
+      "where": "상단 상태 제목 · 상태 안내 두 줄",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙3"
+      ],
+      "observation": "붙어 읽혀야 할 말이 줄끝에서 갈린다 — 상태 제목 「12월 1일(화) 오전 김도현 / 기사님이 시공해요」(order-detail.measure-scheduled 「… 김도현 / 기사님이 방문해요」도 같음), 상태 안내 「치수에 맞춰 만든 제품이라 단순 / 변심으로는 환불이 안 돼요」, production 취소 확인창 「제작을 시작해서 단순 / 변심으로는」. profile-edit.reauth 제목도 「문자로 받은 / 인증번호를 입력해 주세요」로 첫 줄이 짧다",
+      "suggestion": "해소 — content.json 이 「{master}⍽기사님이」 · 「단순⍽변심으로는」 · 「문자로⍽받은⍽인증번호를」로 묶임. 라운드 9 캡처: order-detail.schedule-confirmed 「12월 1일(화) 오전 / 김도현 기사님이 시공해요」 · 「치수에 맞춰 만든 제품이라 / 단순 변심으로는 환불이 안 돼요」, measure-scheduled 「11월 9일(월) 오전 / 김도현 기사님이 방문해요」, production 취소 확인창 「치수에 맞춰 제작을 시작해서 / 단순 변심으로는 환불이 안 돼요」, profile-edit.reauth 「문자로 받은 인증번호를 / 입력해 주세요」 — 모두 뜻 덩어리 경계에서 꺾인다",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-85",
+      "at": "splash.error",
+      "where": "로고 아래 안내 두 줄",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙3"
+      ],
+      "observation": "「다시 시도해 주세요」 세 낱말이 U+00A0 로 한 덩어리로 묶여 앞에서 일찍 꺾인다 — 스플래시 오류 「인터넷 연결을 / 확인하고 다시 시도해 주세요」(본문 폭 288 · 두 줄 — 측정: design/04-build/evidence/rv-85--splash--error--audit.json, 첫 줄이 둘째 줄보다 눈에 띄게 짧다), 알림 설정 토스트 「설정을 저장하지 못했어요. 잠시 후 / 다시 시도해 주세요」, 지갑 충전 실패 「카드 한도를 확인하고 / 다시 시도해 주세요」, 이름 저장 실패 「이름은 그대로 있으니 / 다시 시도해 주세요」(login-start · measure-payment). 첫 줄 오른쪽이 비어 덜 다듬어 보인다. 줄이 넘치거나 잘리지는 않는다(responsive-check 360~520 문제 0 — 넘침 검사라 이 경우는 잡지 않음)",
+      "suggestion": "해소(지적한 자리) — 묶음이 「다시⍽시도해 주세요」(두 낱말)로 줄어 splash.error 가 「인터넷 연결을 확인하고 / 다시 시도해 주세요」로 두 줄 길이가 고르다. 다만 같은 바꿈으로 「주세요」 한 낱말만 둘째 줄로 떨어지는 자리가 새로 생겨 rv-92 로 따로 올림",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-86",
+      "at": "login-start.default.signup-name-sheet",
+      "where": "시트 맨 위 단계 표시 줄 오른쪽 끝 · 닫기 버튼",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:B",
+        "law:근접"
+      ],
+      "observation": "단계 글자 「이름 확인 3/3」 x 256 · 폭 78(오른쪽 끝 334)이고 닫기 버튼이 x 334 에서 시작 — 사이 간격 0 으로 글자가 닫기 원에 붙어 보인다 — 측정: design/04-build/evidence/rv-86--login-start--default--signup-name-sheet--audit.json. 약관 · 인증 단계(「약관 1/3」 · 「인증 2/3」 · 「인증 1/1」)도 같은 줄 구조라 모든 로그인 시트에서 같은 모양",
+      "suggestion": "해소 — 단계 글자 오른쪽 끝 ↔ 닫기 왼쪽 끝 간격 0 → 12(이름 3/3 · 약관 2/3 · 약관 1/3, 360 · 390 · 430 · 520 모두) — 측정: design/04-build/evidence/rv-checks.json(rv-86) · rv-86--login-start--default--signup-name-sheet--after.json(현재 해시). 캡처에서도 「이름 확인 3/3」과 닫기 원이 떨어져 보임",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-87",
+      "at": "login-start.name-saving.signup-name-sheet-saving",
+      "where": "이름 입력칸",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:L",
+        "usability:변화제시성"
+      ],
+      "observation": "저장 중 잠긴 입력칸의 이름 글자가 rgb(209, 211, 216) · 바탕 대비 1.36:1 — 측정: design/04-build/evidence/rv-87--login-start--name-saving--signup-name-sheet-saving--audit.json. 입력한 「김도현」이 placeholder 처럼 흐려 이름이 지워진 것처럼 보인다. measure-payment.name-saving 도 같은 컴포넌트",
+      "suggestion": "해소 — 저장 중 입력칸이 readOnly(disabled 아님), 글자 rgb(26, 28, 32) · 면 rgb(243, 244, 245) · 대비 1.36 → 15.49, 눌러 입력해도 값 그대로(login-start 김도현 · measure-payment 김오픈), 안쪽 1px 테두리 rgb(220, 222, 227) 유지 — 측정: design/04-build/evidence/rv-checks.json(rv-87) · rv-87--login-start--name-saving--signup-name-sheet-saving--after.json(현재 해시). pv-39(잠금 빠짐 · 테두리)도 앱에서는 해소",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-88",
+      "at": "home.logged-out",
+      "where": "로그인 전 카드 주 버튼 아래 [로그인] 링크",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "usability:일관성"
+      ],
+      "observation": "[로그인](login-link)을 누르면 공통 로그인 시트(LoginSheets, 끝나면 home)가 열린다. screens.json home 은 「홈은 로그인 시트를 직접 열지 않는다 — 탭을 누르면 각 탭의 시트」이고 home 상태에 겹침 화면 계약이 없어 이 시트는 캡처 · 검수 범위 밖이다. 사용 면에서는 로그인 전 홈에서 바로 로그인할 길이 생겨 좋고(그 외에는 내 주문 · 마이 탭을 거쳐야 함), 열리는 시트는 my-orders · my 와 같은 컴포넌트라 모양 위험은 낮다",
+      "suggestion": "해소 — routes.json 에 home.logged-out 겹침 login-method-sheet 가 들어가 캡처 home--logged-out--login-method-sheet.png 로 검수 범위 안. 시트는 my · my-orders 와 같은 컴포넌트(카카오만 노란 면, 4방식 같은 폭). e2e H(홈 [로그인] → 휴대폰 신규 → 이름 → /home · 시트 0 · 로그인 전 안내 0 · lastEntry member)로 흐름 확인 — design/04-build/evidence/e2e-logout-login.json(현재 해시)",
+      "owner": "structure-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-89",
+      "at": "login-start.error",
+      "where": "오류 안내 아래 [다시 시도] · 그 아래 카카오 버튼",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:F",
+        "usability:회복"
+      ],
+      "observation": "계약의 주 행동은 retry-login(single)인데 [다시 시도]가 회색 보조 버튼이고 바로 아래 노란 카카오 버튼이 더 강하게 보인다. 방식 버튼도 회복 경로라 과업은 막히지 않는다(확신이 낮아 Minor)",
+      "suggestion": "해소 — [다시 시도]가 brandSolid medium 전체 폭, Callout 바로 아래 간격 8, 360 · 390 · 430 · 520 모두 [둘러보기] 아래 끝 832 · 문서 높이 844(스크롤 0) — 측정: design/04-build/evidence/rv-checks.json(rv-89) · rv-89--login-start--error--after.json(현재 해시). 캡처에서 오류 안내 → 진녹 [다시 시도] → 방식 4개 순으로 회복 행동이 먼저 읽힌다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-90",
+      "at": "measure-payment.default.signup-name-sheet",
+      "where": "하단 [시작하기] · 방식 시트 제목/부제",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "usability:예측가능성",
+        "writing:원칙6"
+      ],
+      "observation": "결제 중 가입 흐름의 마지막 버튼이 [시작하기]이고 부제도 「가입에 쓸 이름을 입력해 주세요」라, 누르면 30,000원 결제가 바로 이어진다는 것이 이 시트에서 보이지 않는다(옛 [가입하고 결제하기]). 방식 시트도 제목 「로그인 방법을 골라 주세요」 + 부제 「가입이 끝나면 바로 결제로 이어져요」로 로그인 · 가입이 한 시트에 섞여 있다",
+      "suggestion": "해소 — measure-payment 맥락만 방식 시트 부제 「로그인하면 바로 결제로 이어져요」, 이름 시트 부제 「확인이 끝나면 바로 결제로 이어져요」, 버튼 [가입하고 결제하기], 이유 줄 「이름을 입력하면 가입하고 결제할 수 있어요」가 content.json 과 같음 · login-start 는 [시작하기] 유지 — design/04-build/evidence/rv-checks.json(rv-90) · rv-90--measure-payment--default--signup-name-sheet--after.json(현재 해시)",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-91",
+      "at": "login-start.default.phone-sms-verify-sheet",
+      "where": "[인증번호 받기] 바로 위 안내 한 줄",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "usability:일관성"
+      ],
+      "observation": "버튼이 회색인 이유 한 줄(「동의하면 인증번호를 받을 수 있어요」 · 이름 시트 「이름을 입력하면 시작할 수 있어요」)은 가운데 정렬로 버튼 바로 위에 붙는데, 같은 흐름의 약관 시트 「필수 항목에 모두 동의하면 가입할 수 있어요」는 왼쪽 정렬로 목록 아래에 놓인다. 같은 역할의 줄이 시트마다 자리 · 정렬이 다르다",
+      "suggestion": "해소(로그인 시트) — 이유 줄 3개(terms-required-hint · sms-consent-reason · name-empty-reason)가 모두 왼쪽 정렬 · 14px · rgb(85, 93, 109) · 버튼 위 간격 12 · 왼쪽 x 16(버튼과 같은 선) — 측정: design/04-build/evidence/rv-checks.json(rv-91) · rv-91--measure-payment--default--signup-name-sheet--after.json(현재 해시). 같은 규칙(design-rules rv-91 행)을 벗어난 다른 시트 한 곳은 rv-93",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-92",
+      "at": "login-start.name-save-error.signup-name-sheet-error",
+      "where": "이름 입력칸 아래 빨간 오류 안내",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙3"
+      ],
+      "observation": "rv-85 반영으로 「다시⍽시도해」만 묶이고 「주세요」 앞은 보통 공백이라, 한 줄을 조금 넘는 문장에서 「주세요」 한 낱말만 둘째 줄로 떨어진다 — 이름 저장 실패 「저장하지 못했어요. 이름은 그대로 있으니 다시 시도해 / 주세요」(오류 상자 폭 358 · 높이 68 로 두 줄 — 측정: design/04-build/evidence/rv-92--login-start--name-save-error--signup-name-sheet-error--audit.json, measure-payment.name-save-error.signup-name-sheet-error 도 캡처 모양 같음), 지갑 충전 실패 「잔액은 그대로예요. 카드 한도를 확인하고 다시 시도해 / 주세요」(wallet.charge-error), 알림 설정 토스트 「설정을 저장하지 못했어요. 잠시 후 다시 시도해 / 주세요」(notification-settings.save-error.toggle-save-error-toast). 둘째 줄이 낱말 하나라 덜 다듬어 보인다. 넘침 · 잘림은 없다",
+      "suggestion": "세 키(common.login.name-save-error + login-start · measure-payment 사본, wallet charge-error-description, notification-settings toggle-save-error-toast)만 「시도해⍽주세요」(보조 용언 묶음)를 더해 「다시⍽시도해⍽주세요」가 덩어리째 넘어가게 한다. 한 줄에 들어가는 다른 키(error-callout 등)는 그대로. 바꾼 뒤 360 · 390 캡처로 「… 이름은 그대로 있으니 / 다시 시도해 주세요」처럼 갈리는지 확인",
+      "owner": "ux-writer",
+      "status": "open"
+    },
+    {
+      "id": "rv-93",
+      "at": "completion-review.default.issue-report-sheet",
+      "where": "시트 하단 [문제 접수하기] 바로 위 안내 한 줄",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "usability:일관성"
+      ],
+      "observation": "눌리지 않는 [문제 접수하기]의 이유 줄 「문제 유형을 골라 주세요」가 가운데 정렬(클래스 sheet-note hint-center)이고 버튼과의 사이가 8 — 줄 y 1035 · 높이 19 · 버튼 y 1062 — 측정: design/04-build/evidence/rv-93--completion-review--default--issue-report-sheet--audit.json. design-rules rv-91 행은 「시트 안 눌리지 않는 주 버튼의 이유 줄은 모두 왼쪽 정렬 · 버튼 위 x3 · text-align center 는 시트의 이유 줄에 쓰지 않는다」인데, 이번 라운드에 로그인 시트 3개만 바뀌어 같은 앱의 시트끼리 다시 갈렸다. completion-review.no-photos.issue-report-sheet-no-photos 도 같음",
+      "suggestion": "이 줄을 로그인 시트와 같은 .sheet-reason(왼쪽 · t4 · fg-neutral-muted · 버튼 위 x3)으로 바꾼다(src/screens/completion-review/index.tsx:268). 화면 하단 고정 CTA 의 이유 줄(measure-payment.wallet-insufficient 등, 시트 아님)은 규칙 밖이라 그대로. 덧: design-rules 의 휴대폰 동의 한 줄 행(「그 바로 위 가운데 이유 한 줄」)이 rv-91 행과 어긋나 있으니 rules-builder 가 문장만 맞추면 된다",
+      "owner": "prototype-builder",
+      "status": "open"
+    }
+  ],
+  "verdict": "PASS",
+  "notes": "v3 최종 검수 2회차(라운드 9 — 수정 라운드 뒤). 코드 해시 캡처 = 현재(sha256:21d05686…) · 20화면 · 화면×필수 상태 120 + 겹침 78 = 198장(screens.json 계약과 빠짐 0 · 남는 것 0)을 한 장씩 직접 열어 봄. 앞 판정(라운드 8 PASS)은 history/review-r8.json 으로 남김. [증거 해시] rv-86 · 87 · 89 · 90 · 91 after.json · e2e-logout-login.json · responsive-check.json 모두 현재 해시. rv-checks.json 은 파일 안에 해시 칸이 없으나 같은 빌드 라운드(build-log 라운드 10)에서 만든 것이고 값이 현재 해시 after.json 과 맞아 증거로 씀. [라운드 8 Minor] rv-84 · 85 · 86 · 87 · 88 · 89 · 90 · 91 모두 해소(각 지적 suggestion 칸에 근거). rv-85 해소 과정에서 「주세요」 한 낱말만 넘어가는 자리 3곳이 새로 생겨 rv-92(ux-writer). rv-91 규칙이 로그인 시트에만 반영돼 completion-review 문제 접수 시트 이유 줄이 가운데로 남아 rv-93(prototype-builder). [시안 지적] pv-38 — 앱 login-start.error Callout 이 「로그인이 끝나지 않았어요. / 다시 시도하거나 다른 방법을 골라 주세요」로 문장 경계에서 꺾임(앱은 content.json 키로 읽어 해소. 시안 src/preview/b 문구는 rules-builder 몫으로 남음). pv-39 — 앱에서는 입력 요소까지 readOnly(눌러 입력해도 값 그대로) · 안쪽 1px 테두리 유지(rv-checks.json rv-87)로 해소. preview-review.md 상태 표기는 rules-builder 가 바꿀 것. [빌더 미확인 NBSP 2개] measure 의 text 는 공백을 하나로 바꿔 기록해 NBSP 를 구분하지 못함(rv-84--quote-checkout--pay-error--audit.json 에도 보통 공백으로 찍힘) → 글자 코드 확인 불가. 대신 quote-checkout.pay-error 캡처에서 pay-error-guide 두 문장이 「… 다시 시도해 주세요. / 11월 17일(화)까지는 같은 견적으로 다시 결제할 수 있어요」로 문장 경계에서 꺾여 화면상 문제 없음. review-submit-error-hint 는 상태 주소로 열리지 않는 제출 실패 때만 떠서 캡처로도 볼 수 없음 — 같은 t() 경로라 위험은 낮다고 봄(확인 못 함으로 남김). [회귀] 기존 17화면 금액 · 지갑 합계(50,000 + 20,000 + 3,000 − 30,000 − 31,000 = 12,000) · 연도 · 상태별 시트 · 확인창 · 토스트 모양 변화 없음. [반응형] responsive-check.json(현재 해시) 360 · 390 · 430 · 520 × 198곳 = 792건 문제 0, login-start.error 360 첫 화면 안. [지적하지 않은 것] 전체 길이 캡처에서 하단 고정 CTA · 탭 바가 본문 가운데 찍힘 · 시트 아래 흰 여백(캡처 잔상, 앞 회차와 같음) · wallet 충전 시트 5만원 칩의 옅은 회색 면(캡처 때 마우스 위치로 보임) · 소셜 심볼(임시 SVG, 공식 파일 대기) · home 에서 연 로그인 시트 부제 「로그인하면 내 주문을 바로 볼 수 있어요」(홈 진입에도 뜻이 통해 지적하지 않음, ux-writer 가 원하면 홈 전용 문구 검토). design/rules/audit-checks.project.md 없음 — 고정 점검 없음. 판정: 위계 4 · 가독성 4 · 밀도 4 · 일관성 4 · 사용성 4 · 라이팅 4 · 미해결 Critical 0 · Major 0 · Minor 2(rv-92 ux-writer · rv-93 prototype-builder) → PASS. Minor 는 막지 않는다 — G5 때 함께 보여 줄 것."
+}

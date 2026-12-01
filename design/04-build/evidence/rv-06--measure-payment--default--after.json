@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-06",
+  "phase": "after",
+  "screen": "measure-payment",
+  "state": "default",
+  "overlay": null,
+  "url": "/measure-payment?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:4a3208a3b2067dd5d0d915209e4809ecf139e1ab0cc2da97c8d372a3105dfd92",
+  "measuredAt": "2026-11-05T07:45:02.307Z",
+  "screenshot": "design/04-build/evidence/rv-06--measure-payment--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=auto-cancel-timer]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_warning",
+      "text": "25분 안에 결제해 주세요결제하지 않으면 의뢰가 자동으로 취소돼요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 68,
+        "width": 358,
+        "height": 68
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(79, 62, 31)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_warning",
+      "backgroundColor": "rgb(255, 247, 222)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.screen"
+      },
+      "surface": "rgb(255, 247, 222)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 102
+          },
+          "rgb": "rgb(255, 247, 222)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 102
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 9.61,
+        "surfaceOnBackdrop": 1.03,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": "[data-testid=cancel-rule]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_neutral",
+      "text": "취소 규칙 방문 전날까지 취소하면 전액 환불해요 방문 당일에 취소하면 환",
+      "disabled": false,
+      "rect": {
+        "x": 33,
+        "y": 548,
+        "width": 324,
+        "height": 90
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.seed-callout__title.seed-callout__title--tone_neutral",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 39,
+            "y": 593
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 29,
+            "y": 593
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=pay-bar]",
+      "index": 0,
+      "tag": "div.pb",
+      "text": "30,000원 결제하고 기사님 찾기",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 767,
+        "width": 390,
+        "height": 77
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 805.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 805.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

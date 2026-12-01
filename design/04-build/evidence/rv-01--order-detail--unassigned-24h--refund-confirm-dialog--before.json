@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-01",
+  "phase": "before",
+  "screen": "order-detail",
+  "state": "unassigned-24h",
+  "overlay": "refund-confirm-dialog",
+  "url": "/order-detail?state=unassigned-24h",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:469210c76c9b6c27d1f7a1dbb589d58b6092ac298bc8c700f436958ba260289c",
+  "measuredAt": "2026-11-05T07:30:51.456Z",
+  "screenshot": "design/04-build/evidence/rv-01--order-detail--unassigned-24h--refund-confirm-dialog--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=app-bar]",
+      "index": 0,
+      "tag": "header.appbar",
+      "text": "주문 상세",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 56
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.seed-text.seed-text--textStyle_t6Bold",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 28
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 28
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=refund-confirm-dialog]",
+      "index": 0,
+      "tag": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false",
+      "text": "환불을 요청할까요 기사님이 배정되지 않은 주문이라 실측비를 전액 환불해요",
+      "disabled": false,
+      "rect": {
+        "x": 59,
+        "y": 260,
+        "width": 272,
+        "height": 324
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_1_-title.seed-dialog__title.seed-dialog__title--skipAnimation_false",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.screen"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 65,
+            "y": 422
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 55,
+            "y": 422
+          },
+          "rgb": "rgb(139, 139, 139)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 3.41
+      }
+    }
+  ]
+}

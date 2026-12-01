@@ -1,0 +1,131 @@
+.stile {
+  position: relative;
+  display: flex !important;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--seed-dimension-x14);
+  cursor: pointer;
+  box-shadow: inset 0 0 0 var(--seed-dimension-x0_5) transparent;
+}
+.stile__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x0_5);
+  min-width: 0;
+  width: 100%;
+}
+.stile__title {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral);
+  text-wrap: balance;
+}
+.stile__alias,
+.stile__desc {
+  font-size: var(--seed-font-size-t4);
+  line-height: 1.4;
+  color: var(--seed-color-fg-neutral-muted);
+  text-wrap: pretty;
+}
+.stile__icon {
+  flex: none;
+  display: block;
+  /* 큰 타일 아이콘 88 = x16 × 1.375 · 몸체 왼쪽 끝을 제목 왼쪽 선에 맞추는 보정(margin-left)은 TSX 가 파일별 측정값으로 준다 (design-rules §14) */
+  width: calc(var(--seed-dimension-x16) * 1.375);
+  height: calc(var(--seed-dimension-x16) * 1.375);
+  margin-top: calc(var(--seed-dimension-x1) * -1);
+}
+.stile__icon img {
+  object-fit: contain;
+}
+
+/* 2열 큰 선택 타일 */
+.stile--choice {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--seed-dimension-x2_5);
+  padding: var(--seed-dimension-x4);
+  border-radius: var(--seed-radius-r4);
+  background: var(--seed-color-bg-layer-default);
+  overflow: visible;
+}
+.stile--choice.stile--plain .stile__text {
+  padding-right: var(--seed-dimension-x8);
+}
+/* 라디오는 모든 칸 오른쪽 위 같은 자리 */
+.stile .seed-radiomark__root {
+  position: absolute;
+  top: var(--seed-dimension-x4);
+  right: var(--seed-dimension-x4);
+  margin: 0;
+}
+/* 2열 전체 폭 칸(모르겠어요) — 아이콘 56 왼쪽 + 제목 한 줄, 가운데 세로 정렬 */
+.stile--wide {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--seed-dimension-x3_5);
+  padding: var(--seed-dimension-x4);
+  border-radius: var(--seed-radius-r4);
+  background: var(--seed-color-bg-layer-default);
+}
+.stile--wide .stile__icon {
+  width: var(--seed-dimension-x14);
+  height: var(--seed-dimension-x14);
+  margin-top: 0;
+}
+.stile--wide .stile__text {
+  width: auto;
+  padding-right: var(--seed-dimension-x8);
+}
+/* 3열 옵션 타일 */
+.stile--option {
+  align-items: center;
+  justify-content: center;
+  gap: var(--seed-dimension-x1);
+  padding: 0 var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-r3);
+  background: var(--seed-color-bg-layer-basement);
+  text-align: center;
+}
+.stile__check {
+  display: none;
+  flex: none;
+  color: var(--seed-color-fg-brand-contrast);
+}
+/* 선택됨 */
+.stile:has(input:checked),
+.stile[data-checked] {
+  background: var(--seed-color-bg-brand-weak);
+  box-shadow: inset 0 0 0 var(--seed-dimension-x0_5) var(--seed-color-stroke-brand-solid);
+}
+.stile:has(input:checked) .stile__title,
+.stile[data-checked] .stile__title {
+  font-weight: var(--seed-font-weight-bold);
+}
+.stile--option:has(input:checked) .stile__title,
+.stile--option[data-checked] .stile__title {
+  color: var(--seed-color-fg-brand-contrast);
+}
+.stile--option:has(input:checked) .stile__check,
+.stile--option[data-checked] .stile__check {
+  display: inline-flex;
+}
+/* 타일 격자 */
+.tile-grid {
+  display: grid;
+  gap: var(--seed-dimension-x2_5);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.tile-grid--option {
+  gap: var(--seed-dimension-x2);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.tile-grid--option2 {
+  gap: var(--seed-dimension-x2);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}

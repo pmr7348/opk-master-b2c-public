@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-66",
+  "phase": "after",
+  "screen": "chat",
+  "state": "number-warning",
+  "overlay": "number-warning-toast",
+  "url": "/chat?state=number-warning",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:41.701Z",
+  "screenshot": "design/04-build/evidence/rv-66--chat--number-warning--number-warning-toast--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=send-message]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "보내기",
+      "disabled": false,
+      "rect": {
+        "x": 283.7,
+        "y": 788,
+        "width": 90.3,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(238, 239, 241)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.inputbar"
+      },
+      "surface": "rgb(238, 239, 241)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 289.7,
+            "y": 808
+          },
+          "rgb": "rgb(238, 239, 241)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 279.7,
+            "y": 808
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 14.83,
+        "surfaceOnBackdrop": 1.15,
+        "pixelSurfaceOnBackdrop": 1.15
+      }
+    }
+  ]
+}

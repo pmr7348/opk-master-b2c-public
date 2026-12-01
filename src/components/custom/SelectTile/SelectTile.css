@@ -1,0 +1,217 @@
+.stile {
+  position: relative;
+  display: flex !important;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: var(--seed-dimension-x14);
+  cursor: pointer;
+  box-shadow: inset 0 0 0 var(--seed-dimension-x0_5) transparent;
+}
+.stile__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x0_5);
+  min-width: 0;
+  width: 100%;
+}
+.stile__title {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral);
+  text-wrap: balance;
+}
+.stile__alias,
+.stile__desc {
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  word-break: keep-all;
+}
+/* ui-29 보충 줄 — 설명(muted)보다 한 단계 진하게: fg-neutral · 중간 굵기 */
+.stile__alias {
+  color: var(--seed-color-fg-neutral);
+  font-weight: var(--seed-font-weight-medium);
+}
+/* §20.11 칸 짜임 고정 — 별칭 1줄 · 설명은 1줄이어도 2줄 높이 자리(빈 줄 숨김 · 짝 칸 패딩 분기 없음) */
+.stile__alias {
+  white-space: nowrap;
+}
+.stile__desc {
+  min-height: calc(var(--seed-line-height-t4) * 2);
+  text-wrap: balance;
+}
+.stile__icon {
+  flex: none;
+  display: block;
+  /* 고정 칸 72 = x16 + x2 (SEED 에 x18 토큰 없음) · 칸 왼쪽 끝 = 제목 시작선 · 아이콘별 보정 없음 (design-rules §14) */
+  width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x2));
+  height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x2));
+}
+.stile__icon img {
+  object-fit: contain;
+}
+
+/* 2열 큰 선택 타일 */
+.stile--choice {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: var(--seed-dimension-x2_5);
+  padding: var(--seed-dimension-x4);
+  border-radius: var(--seed-radius-r4);
+  background: var(--seed-color-bg-layer-default);
+  overflow: visible;
+}
+/* 라디오는 제목 첫 줄과 같은 줄 오른쪽 끝 — 제목 줄 높이(t5) 안에서 세로 중심 (design-rules §29.7) */
+.stile__titlerow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--seed-dimension-x2);
+  min-width: 0;
+}
+.stile__titlerow > .stile__title {
+  min-width: 0;
+}
+.stile__titlerow > .seed-radiomark__root {
+  flex: none;
+  position: static;
+  margin: calc((var(--seed-line-height-t5) - var(--seed-dimension-x6)) / 2) 0 0;
+}
+/* 2열 전체 폭 칸(모르겠어요) — 아이콘 56 왼쪽 + 제목 한 줄, 가운데 세로 정렬 */
+.stile--wide {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--seed-dimension-x2_5);
+  padding: var(--seed-dimension-x4);
+  border-radius: var(--seed-radius-r4);
+  background: var(--seed-color-bg-layer-default);
+}
+
+.stile--wide .stile__icon {
+  /* §29.7 「모르겠어요」 그림 칸도 같은 질문의 다른 타일과 같은 크기 72 = x16 + x2 */
+  width: calc(var(--seed-dimension-x16) + var(--seed-dimension-x2));
+  height: calc(var(--seed-dimension-x16) + var(--seed-dimension-x2));
+}
+.stile--wide .stile__text {
+  flex: 1;
+  width: auto;
+}
+/* 3열 옵션 타일 */
+.stile--option {
+  align-items: center;
+  justify-content: center;
+  gap: var(--seed-dimension-x1);
+  padding: 0 var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-r3);
+  background: var(--seed-color-bg-layer-basement);
+  text-align: center;
+}
+.stile__check {
+  display: none;
+  flex: none;
+  color: var(--seed-color-fg-positive-contrast);
+}
+/* 흰 시트 · 흰 카드 안 — 미선택 면을 연회색으로 (바탕과 달라야 타일로 보인다) */
+.stile.stile--on-sheet {
+  background: var(--seed-color-bg-neutral-weak);
+}
+/* 선택됨 */
+.stile:has(input:checked),
+.stile[data-checked] {
+  background: var(--seed-color-bg-positive-weak);
+  box-shadow: inset 0 0 0 var(--seed-dimension-x0_5) var(--seed-color-stroke-positive-solid);
+}
+.stile:has(input:checked) .stile__title,
+.stile[data-checked] .stile__title {
+  font-weight: var(--seed-font-weight-bold);
+}
+.stile--option:has(input:checked) .stile__title,
+.stile--option[data-checked] .stile__title {
+  color: var(--seed-color-fg-positive-contrast);
+}
+.stile--option:has(input:checked) .stile__check,
+.stile--option[data-checked] .stile__check {
+  display: inline-flex;
+}
+/* §20.16 · §20.17 compact — 높이 x10 · 글자 t4 · 한 줄 */
+.stile--option.stile--compact {
+  min-height: var(--seed-dimension-x10);
+  padding: 0 var(--seed-dimension-x1);
+}
+.stile--compact .stile__title {
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  white-space: nowrap;
+  text-wrap: nowrap;
+}
+/* 3열(quote-checkout): 체크는 칸 오른쪽 위 모서리 x4 그린 원 — 글자 위치 선택 전후 동일 */
+.tile-grid--option .stile--compact .stile__check {
+  position: absolute;
+  top: calc(var(--seed-dimension-x1_5) * -1);
+  right: calc(var(--seed-dimension-x1_5) * -1);
+  align-items: center;
+  justify-content: center;
+  width: var(--seed-dimension-x4);
+  height: var(--seed-dimension-x4);
+  border-radius: 50%;
+  background: var(--seed-color-fg-positive);
+  color: var(--seed-color-fg-neutral-inverted);
+}
+.tile-grid--option .stile--compact .stile__check svg {
+  width: var(--seed-dimension-x3);
+  height: var(--seed-dimension-x3);
+}
+/* 타일 격자 */
+.tile-grid {
+  display: grid;
+  gap: var(--seed-dimension-x2_5);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+.tile-grid--option {
+  gap: var(--seed-dimension-x2);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.tile-grid--option2 {
+  gap: var(--seed-dimension-x2);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* §24.2 그림 칸 — wide 왼쪽 72x56 (옆벽 · 천장 선 그림) */
+.stile__figure {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* 옆벽 · 천장 「모르겠어요」 — 다른 타일의 그림 칸(9:7)과 같은 칸에 물음표 그림 */
+.stile__figure-img {
+  display: block;
+  aspect-ratio: 9 / 7;
+  object-fit: contain;
+}
+/* §24.3 추천 배지 — 아이콘 줄(72) 오른쪽 아래 고정 자리. 배지가 없는 타일도 같은 높이 */
+.stile--choice .stile__badge {
+  position: absolute;
+  right: var(--seed-dimension-x4);
+  top: calc(var(--seed-dimension-x4) + var(--seed-dimension-x16) + var(--seed-dimension-x2) - var(--seed-dimension-x6));
+  display: inline-flex;
+  pointer-events: none;
+}
+/* §24.8 어려움 타일 — 면은 다른 타일과 같은 흰색(rv-155) · 옅은 점선 테두리 + 이유 줄로만 말한다. 선택되면 연그린 면 + 그린 선이 우선 */
+.stile.stile--hard {
+  background: var(--seed-color-bg-layer-default);
+  outline: 1px dashed var(--seed-color-stroke-neutral-muted);
+  outline-offset: calc(var(--seed-dimension-x0_5) * -0.5);
+}
+.stile.stile--hard:has(input:checked),
+.stile.stile--hard[data-checked] {
+  outline: none;
+}
+.stile--hard .stile__desc {
+  color: var(--seed-color-fg-warning-contrast);
+}

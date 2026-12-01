@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "door-motion",
+  "phase": "after",
+  "screen": "door-detail",
+  "state": "motion-reduced",
+  "overlay": null,
+  "url": "/door-detail?state=motion-reduced",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:11c5b7acfd63763805e392ff7bac02fb3edf4907ac8106f64a6ebdcc703e44bc",
+  "measuredAt": "2026-11-13T04:58:32.304Z",
+  "screenshot": "design/04-build/evidence/door-motion--door-detail--motion-reduced--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=door-motion-card]",
+      "index": 0,
+      "tag": "section.card",
+      "text": "닫힌 모습 열린 모습 정면 위에서 본 모습",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 195,
+        "width": 358,
+        "height": 282.7
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.dm__col-label",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 336.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 336.3
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=door-motion-front-closed] .dm-wall >> nth=0",
+      "index": 0,
+      "tag": "rect",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 277,
+        "width": 38.3,
+        "height": 72.7
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "rect",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "svg"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 313.3
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 313.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "[data-testid=door-motion-front-closed] .dm-door",
+      "index": 0,
+      "tag": "rect",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 73.3,
+        "y": 283.7,
+        "width": 40.2,
+        "height": 66
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "rect",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "svg"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 79.3,
+            "y": 316.7
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 69.3,
+            "y": 316.7
+          },
+          "rgb": "rgb(85, 93, 109)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.01
+      }
+    },
+    {
+      "selector": "[data-testid=door-motion-top-open] .dm-spot__edge",
+      "index": 0,
+      "tag": "path",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 276.5,
+        "y": 424,
+        "width": 43,
+        "height": 6.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "path",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "svg"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 282.5,
+            "y": 427.2
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 272.5,
+            "y": 427.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=door-motion-top-open] .dm-spot__fill",
+      "index": 0,
+      "tag": "path",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 276.5,
+        "y": 424,
+        "width": 43,
+        "height": 6.2
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "path",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "svg"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 282.5,
+            "y": 427.2
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 272.5,
+            "y": 427.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "script": "check-coverage",
+  "gate": "G4",
+  "verdict": "PASS",
+  "exitCode": 0,
+  "passed": 8,
+  "total": 8,
+  "failed": [],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-05T23:25:11+09:00"
+}

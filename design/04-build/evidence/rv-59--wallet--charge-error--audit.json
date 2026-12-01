@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-59",
+  "phase": "audit",
+  "screen": "wallet",
+  "state": "charge-error",
+  "overlay": null,
+  "url": "/wallet?state=charge-error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bda52803c6645ed3bacd7ab7664d0373557f0f57ae1bb0cc3a63371df2288a18",
+  "measuredAt": "2026-11-05T17:51:23.984Z",
+  "screenshot": "design/04-build/evidence/rv-59--wallet--charge-error--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=charge-error-callout]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_critical",
+      "text": "잔액은 그대로예요. 카드 한도를 확인하고 다시 시도해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 590.7,
+        "width": 358,
+        "height": 68
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.seed-callout__description.seed-callout__description--tone_critical",
+      "backgroundColor": "rgb(253, 240, 240)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 624.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 624.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=retry-charge]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "다시 시도",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 665.9,
+        "width": 358,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(43, 128, 36)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(43, 128, 36)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 691.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 691.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.98,
+        "surfaceOnBackdrop": 4.98,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

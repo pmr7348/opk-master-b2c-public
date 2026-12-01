@@ -1,0 +1,18 @@
+import { chromium } from "playwright";
+import fs from "node:fs";
+const b = await chromium.launch();
+const ctx = await b.newContext({ viewport: { width: 390, height: 844 } });
+const page = await ctx.newPage();
+await page.goto("http://localhost:5412/home?state=default");
+await page.waitForTimeout(1200);
+await page.locator('[data-testid="case-1"]').scrollIntoViewIfNeeded();
+const box = await page.locator('[data-testid="case-1"]').boundingBox();
+await page.mouse.move(box.x + 20, box.y + 20);
+await page.mouse.down();
+await page.waitForTimeout(400);
+const r = await page.evaluate(() => { const s = getComputedStyle(document.querySelector('[data-testid="case-1"]')); return { scale: s.scale, bg: s.backgroundColor, tag: document.querySelector('[data-testid="case-1"]').tagName }; });
+await page.mouse.up();
+await page.keyboard.press("Tab");
+const rest = await page.evaluate(() => { const s = getComputedStyle(document.querySelector('[data-testid="case-1"]')); return { scale: s.scale, bg: s.backgroundColor }; });
+fs.writeFileSync("design/04-build/evidence/round12-press.json", JSON.stringify({ pressed: r, released: rest }, null, 1));
+await b.close();

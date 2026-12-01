@@ -1,0 +1,50 @@
+{
+  "script": "lint-tokens",
+  "gate": "G4",
+  "verdict": "FAIL",
+  "exitCode": 1,
+  "passed": 5,
+  "total": 7,
+  "failed": [
+    {
+      "label": "프로젝트 변수 (design/stack.json projectVars: --op-brand-solid ← src/styles/brand.css · --op-brand-solid-pressed ← src/styles/brand.css · --op-brand-fg-contrast ← src/styles/brand.css · --op-brand-weak ← src/styles/brand.css · --op-brand-weak-pressed ← src/styles/brand.css · --op-brand-stroke-weak ← src/styles/brand.css · --op-social-kakao-bg ← src/styles/brand.css · --op-social-kakao-fg ← src/styles/brand.css · --op-social-naver-mark ← src/styles/brand.css · brandFile src/styles/brand.css)",
+      "errors": [
+        "src/styles/brand.css: --op-brand-solid 정의 없음 (design/stack.json projectVars 에 적힌 정의 파일)",
+        "src/styles/brand.css: --op-brand-solid-pressed 정의 없음 (design/stack.json projectVars 에 적힌 정의 파일)",
+        "src/styles/brand.css: --op-brand-fg-contrast 정의 없음 (design/stack.json projectVars 에 적힌 정의 파일)",
+        "src/styles/brand.css: --op-brand-weak 정의 없음 (design/stack.json projectVars 에 적힌 정의 파일)",
+        "src/styles/brand.css: --op-brand-weak-pressed 정의 없음 (design/stack.json projectVars 에 적힌 정의 파일)",
+        "src/styles/brand.css: --op-brand-stroke-weak 정의 없음 (design/stack.json projectVars 에 적힌 정의 파일)"
+      ]
+    },
+    {
+      "label": "토큰 밖 색 직접값 0 (파일 122개)",
+      "errors": [
+        "src/styles/brand.css:12  \"#c8501a\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:13  \"#a8410f\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:14  \"#c8501a\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:15  \"#a8430f\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:16  \"#c8501a\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:17  \"#feefe7\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:18  \"#fcddcb\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:19  \"#f8c3a5\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:21  \"#51b95e\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:22  \"#3f9f4d\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:23  \"#eaf7ec\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:24  \"#d5efd9\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:25  \"#2a7f3a\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:26  \"#1f6a2e\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:27  \"#3b9a4a\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:28  \"#bfe5c5\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:30  \"#be123c\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:31  \"#9f0f2f\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:32  \"#be123c\" — SEED 색 토큰(var(--seed-color-…))으로",
+        "src/styles/brand.css:33  \"#be123c\" — SEED 색 토큰(var(--seed-color-…))으로"
+      ]
+    }
+  ],
+  "waiting": [],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-24T17:27:19+09:00"
+}

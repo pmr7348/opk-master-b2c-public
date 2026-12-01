@@ -1,0 +1,290 @@
+{
+  "tool": "measure",
+  "tag": "rv-34",
+  "phase": "audit",
+  "screen": "measure-payment",
+  "state": "default",
+  "overlay": null,
+  "url": "/measure-payment?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:318ff5d360bdd650c86890adfae5556b1a4a0adb60a9bf66861647a423b60708",
+  "measuredAt": "2026-11-05T13:21:40.602Z",
+  "screenshot": "design/04-build/evidence/rv-34--measure-payment--default--audit.png",
+  "elements": [
+    {
+      "selector": ".incl__icon",
+      "index": 0,
+      "tag": "img.incl__icon",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 364,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.incl__icon",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 384
+          },
+          "rgb": "rgb(252, 253, 254)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 384
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.02
+      }
+    },
+    {
+      "selector": ".incl__icon",
+      "index": 1,
+      "tag": "img.incl__icon",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 414,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.incl__icon",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 434
+          },
+          "rgb": "rgb(141, 216, 244)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 434
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.58
+      }
+    },
+    {
+      "selector": ".incl__icon",
+      "index": 2,
+      "tag": "img.incl__icon",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 464,
+        "width": 40,
+        "height": 40
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.incl__icon",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 484
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 484
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".incl li span",
+      "index": 0,
+      "tag": "span",
+      "text": "기사님 방문과 현장 치수 실측",
+      "disabled": false,
+      "rect": {
+        "x": 84,
+        "y": 373,
+        "width": 182,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 90,
+            "y": 384
+          },
+          "rgb": "rgb(240, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 80,
+            "y": 384
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": ".incl li span",
+      "index": 1,
+      "tag": "span",
+      "text": "현장에 맞는 제품·옵션 추천",
+      "disabled": false,
+      "rect": {
+        "x": 84,
+        "y": 423,
+        "width": 168.2,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 90,
+            "y": 434
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 80,
+            "y": 434
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".incl li span",
+      "index": 2,
+      "tag": "span",
+      "text": "금액 내역이 담긴 견적",
+      "disabled": false,
+      "rect": {
+        "x": 84,
+        "y": 473,
+        "width": 136.5,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 90,
+            "y": 484
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 80,
+            "y": 484
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

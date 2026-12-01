@@ -1,0 +1,771 @@
+{
+ "360": {
+  "rv-89": {
+   "retry": {
+    "x": 20,
+    "y": 466,
+    "w": 320,
+    "h": 52,
+    "right": 340,
+    "bottom": 518
+   },
+   "calloutBottom": 458,
+   "gapToCallout": 8,
+   "retryWidthEqCallout": true,
+   "kakaoY": 534,
+   "browseBottom": 832,
+   "scrollH": 844,
+   "inner": 844,
+   "variant": "variant_brandSolid",
+   "size": "size_large",
+   "scroll0": true
+  },
+  "rv-86": {
+   "name": {
+    "labelRight": 292,
+    "closeLeft": 304,
+    "gap": 12,
+    "text": "이름 확인 3/3"
+   },
+   "terms-phone": {
+    "labelRight": 292,
+    "closeLeft": 304,
+    "gap": 12,
+    "text": "약관 2/3"
+   },
+   "terms-kakao": {
+    "labelRight": 292,
+    "closeLeft": 304,
+    "gap": 12,
+    "text": "약관 1/3"
+   },
+   "phone-number": {
+    "labelRight": 112,
+    "closeLeft": 304,
+    "gap": 192,
+    "text": "휴대폰 인증"
+   },
+   "code": {
+    "labelRight": 112,
+    "closeLeft": 304,
+    "gap": 192,
+    "text": "휴대폰 인증"
+   }
+  },
+  "rv-91": {
+   "name-empty-reason": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 16,
+    "buttonLeft": 16,
+    "titleLeft": 0,
+    "lines": 1,
+    "text": "이름을 입력하면 시작할 수 있어요"
+   },
+   "terms-required-hint": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 16,
+    "buttonLeft": 16,
+    "titleLeft": 0,
+    "lines": 1,
+    "text": "필수 항목에 모두 동의하면 다음으로 넘어갈 수 있어요"
+   },
+   "sms-consent-reason": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 16,
+    "buttonLeft": 16,
+    "titleLeft": 0,
+    "lines": 1,
+    "text": "동의하면 인증번호를 받을 수 있어요"
+   }
+  }
+ },
+ "390": {
+  "rv-89": {
+   "retry": {
+    "x": 20,
+    "y": 466,
+    "w": 350,
+    "h": 52,
+    "right": 370,
+    "bottom": 518
+   },
+   "calloutBottom": 458,
+   "gapToCallout": 8,
+   "retryWidthEqCallout": true,
+   "kakaoY": 534,
+   "browseBottom": 832,
+   "scrollH": 844,
+   "inner": 844,
+   "variant": "variant_brandSolid",
+   "size": "size_large",
+   "scroll0": true
+  },
+  "rv-86": {
+   "name": {
+    "labelRight": 322,
+    "closeLeft": 334,
+    "gap": 12,
+    "text": "이름 확인 3/3"
+   },
+   "terms-phone": {
+    "labelRight": 322,
+    "closeLeft": 334,
+    "gap": 12,
+    "text": "약관 2/3"
+   },
+   "terms-kakao": {
+    "labelRight": 322,
+    "closeLeft": 334,
+    "gap": 12,
+    "text": "약관 1/3"
+   },
+   "phone-number": {
+    "labelRight": 112,
+    "closeLeft": 334,
+    "gap": 222,
+    "text": "휴대폰 인증"
+   },
+   "code": {
+    "labelRight": 112,
+    "closeLeft": 334,
+    "gap": 222,
+    "text": "휴대폰 인증"
+   }
+  },
+  "rv-91": {
+   "name-empty-reason": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 16,
+    "buttonLeft": 16,
+    "titleLeft": 0,
+    "lines": 1,
+    "text": "이름을 입력하면 시작할 수 있어요"
+   },
+   "terms-required-hint": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 16,
+    "buttonLeft": 16,
+    "titleLeft": 0,
+    "lines": 1,
+    "text": "필수 항목에 모두 동의하면 다음으로 넘어갈 수 있어요"
+   },
+   "sms-consent-reason": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 11.99993896484375,
+    "left": 16,
+    "buttonLeft": 16,
+    "titleLeft": 0,
+    "lines": 1,
+    "text": "동의하면 인증번호를 받을 수 있어요"
+   }
+  }
+ },
+ "430": {
+  "rv-89": {
+   "retry": {
+    "x": 20,
+    "y": 466,
+    "w": 390,
+    "h": 52,
+    "right": 410,
+    "bottom": 518
+   },
+   "calloutBottom": 458,
+   "gapToCallout": 8,
+   "retryWidthEqCallout": true,
+   "kakaoY": 534,
+   "browseBottom": 832,
+   "scrollH": 844,
+   "inner": 844,
+   "variant": "variant_brandSolid",
+   "size": "size_large",
+   "scroll0": true
+  },
+  "rv-86": {
+   "name": {
+    "labelRight": 362,
+    "closeLeft": 374,
+    "gap": 12,
+    "text": "이름 확인 3/3"
+   },
+   "terms-phone": {
+    "labelRight": 362,
+    "closeLeft": 374,
+    "gap": 12,
+    "text": "약관 2/3"
+   },
+   "terms-kakao": {
+    "labelRight": 362,
+    "closeLeft": 374,
+    "gap": 12,
+    "text": "약관 1/3"
+   },
+   "phone-number": {
+    "labelRight": 112,
+    "closeLeft": 374,
+    "gap": 262,
+    "text": "휴대폰 인증"
+   },
+   "code": {
+    "labelRight": 112,
+    "closeLeft": 374,
+    "gap": 262,
+    "text": "휴대폰 인증"
+   }
+  },
+  "rv-91": {
+   "name-empty-reason": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 16,
+    "buttonLeft": 16,
+    "titleLeft": 0,
+    "lines": 1,
+    "text": "이름을 입력하면 시작할 수 있어요"
+   },
+   "terms-required-hint": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 16,
+    "buttonLeft": 16,
+    "titleLeft": 0,
+    "lines": 1,
+    "text": "필수 항목에 모두 동의하면 다음으로 넘어갈 수 있어요"
+   },
+   "sms-consent-reason": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 16,
+    "buttonLeft": 16,
+    "titleLeft": 0,
+    "lines": 1,
+    "text": "동의하면 인증번호를 받을 수 있어요"
+   }
+  }
+ },
+ "520": {
+  "rv-89": {
+   "retry": {
+    "x": 40,
+    "y": 466,
+    "w": 440,
+    "h": 52,
+    "right": 480,
+    "bottom": 518
+   },
+   "calloutBottom": 458,
+   "gapToCallout": 8,
+   "retryWidthEqCallout": true,
+   "kakaoY": 534,
+   "browseBottom": 832,
+   "scrollH": 844,
+   "inner": 844,
+   "variant": "variant_brandSolid",
+   "size": "size_large",
+   "scroll0": true
+  },
+  "rv-86": {
+   "name": {
+    "labelRight": 432,
+    "closeLeft": 444,
+    "gap": 12,
+    "text": "이름 확인 3/3"
+   },
+   "terms-phone": {
+    "labelRight": 432,
+    "closeLeft": 444,
+    "gap": 12,
+    "text": "약관 2/3"
+   },
+   "terms-kakao": {
+    "labelRight": 432,
+    "closeLeft": 444,
+    "gap": 12,
+    "text": "약관 1/3"
+   },
+   "phone-number": {
+    "labelRight": 132,
+    "closeLeft": 444,
+    "gap": 312,
+    "text": "휴대폰 인증"
+   },
+   "code": {
+    "labelRight": 132,
+    "closeLeft": 444,
+    "gap": 312,
+    "text": "휴대폰 인증"
+   }
+  },
+  "rv-91": {
+   "name-empty-reason": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 36,
+    "buttonLeft": 36,
+    "titleLeft": 20,
+    "lines": 1,
+    "text": "이름을 입력하면 시작할 수 있어요"
+   },
+   "terms-required-hint": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 36,
+    "buttonLeft": 36,
+    "titleLeft": 20,
+    "lines": 1,
+    "text": "필수 항목에 모두 동의하면 다음으로 넘어갈 수 있어요"
+   },
+   "sms-consent-reason": {
+    "textAlign": "left",
+    "fontSize": "14px",
+    "color": "rgb(85, 93, 109)",
+    "gapToButton": 12,
+    "left": 36,
+    "buttonLeft": 36,
+    "titleLeft": 20,
+    "lines": 1,
+    "text": "동의하면 인증번호를 받을 수 있어요"
+   }
+  }
+ },
+ "rv-87": {
+  "login-start": {
+   "valueBefore": "홍길동",
+   "afterTyping": "홍길동",
+   "unchanged": true,
+   "action": "typed",
+   "readOnlyProp": true,
+   "disabledProp": false,
+   "color": "rgb(26, 28, 32)",
+   "inputBg": "rgb(243, 244, 245)",
+   "rootBg": "rgb(243, 244, 245)",
+   "cursor": "progress",
+   "rootCursor": "progress",
+   "rootBorder": "0px none rgb(26, 28, 32)",
+   "rootBoxShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+   "rootClass": "seed-text-input__root seed-text-input__root--variant_outline seed-text-input__root--size_large seed-text-input__root--variant_outline-size_large name-field name-field--saving",
+   "contrast": 15.49
+  },
+  "measure-payment": {
+   "valueBefore": "김오픈",
+   "afterTyping": "김오픈",
+   "unchanged": true,
+   "action": "typed",
+   "readOnlyProp": true,
+   "disabledProp": false,
+   "color": "rgb(26, 28, 32)",
+   "inputBg": "rgb(243, 244, 245)",
+   "rootBg": "rgb(243, 244, 245)",
+   "cursor": "progress",
+   "rootCursor": "progress",
+   "rootBorder": "0px none rgb(26, 28, 32)",
+   "rootBoxShadow": "rgb(220, 222, 227) 0px 0px 0px 1px inset",
+   "rootClass": "seed-text-input__root seed-text-input__root--variant_outline seed-text-input__root--size_large seed-text-input__root--variant_outline-size_large name-field name-field--saving",
+   "contrast": 15.49
+  }
+ },
+ "rv-90": {
+  "methodTitle": {
+   "shown": "로그인 방법을 골라 주세요",
+   "expected": "로그인 방법을 골라 주세요",
+   "ok": true
+  },
+  "name": {
+   "description": {
+    "shown": "확인이 끝나면 바로 결제로 이어져요",
+    "expected": "확인이 끝나면 바로 결제로 이어져요",
+    "ok": true
+   },
+   "button": {
+    "shown": "가입하고 결제하기",
+    "expected": "가입하고 결제하기",
+    "ok": true
+   },
+   "reason": {
+    "shown": "이름을 입력하면 가입하고 결제할 수 있어요",
+    "expected": "이름을 입력하면 가입하고 결제할 수 있어요",
+    "ok": true
+   }
+  },
+  "loginStartKeepsCommon": {
+   "button": "시작하기",
+   "expected": "시작하기"
+  }
+ },
+ "rv-84-85": {
+  "nbspStringsInContent": 325,
+  "candidateCount": 57,
+  "checks": [
+   {
+    "key": "screens.measure-request.error.error-callout",
+    "expect": "고른 내용은 그대로 있으니 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.measure-request.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.measure-payment.error.pay-error-callout",
+    "expect": "카드 한도나 계좌 잔액을 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.measure-payment.error.pay-error-callout-wallet",
+    "expect": "지갑 잔액을 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": false,
+    "where": null
+   },
+   {
+    "key": "screens.measure-payment.name-save-error.name-save-error",
+    "expect": "저장하지 못했어요. 이름은 그대로 있으니 다시<NBSP>시도해<NBSP>주세요",
+    "inDom": true,
+    "where": "signup-name-sheet-error"
+   },
+   {
+    "key": "screens.measure-payment.name-save-error.name-save-retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "signup-name-sheet-error"
+   },
+   {
+    "key": "screens.order-detail.production.cancel-refund-dialog-production-description",
+    "expect": "치수에 맞춰 제작을 시작해서 단순<NBSP>변심으로는 환불이 안 돼요",
+    "inDom": true,
+    "where": "cancel-refund-dialog-production"
+   },
+   {
+    "key": "screens.order-detail.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요. 주문 내용은 그대로 있어요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.order-detail.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.order-detail.schedule-confirmed.status-meta",
+    "expect": "치수에 맞춰 만든 제품이라 단순<NBSP>변심으로는 환불이 안 돼요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.order-detail.schedule-confirmed.cancel-refund-dialog-schedule-confirmed-description",
+    "expect": "치수에 맞춰 만든 주문 제작 상품이라 단순<NBSP>변심으로는 환불이 안 돼요",
+    "inDom": true,
+    "where": "cancel-refund-dialog-schedule-confirmed"
+   },
+   {
+    "key": "screens.quote-checkout.default.refund-notice-line-2",
+    "expect": "제작이 시작되면 단순<NBSP>변심으로는 환불이 안 돼요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.quote-checkout.default.refund-notice-line-2-tail",
+    "expect": "단순<NBSP>변심으로는 환불이 안 돼요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.quote-checkout.pay-error.pay-error-description",
+    "expect": "카드 한도나 계좌 잔액을 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.quote-checkout.pay-error.pay-error-guide",
+    "expect": "카드 한도나 계좌 잔액을 확인하고 다시<NBSP>시도해 주세요. {date}까지는 같은<NBSP>견적으로 다시<NBSP>결제할<NBSP>수<NBSP>있어요",
+    "inDom": false,
+    "where": null
+   },
+   {
+    "key": "screens.quote-checkout.pay-error.pay-error-description-wallet",
+    "expect": "지갑 잔액을 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": false,
+    "where": null
+   },
+   {
+    "key": "screens.quote-checkout.pay-error.pay-error-guide-wallet",
+    "expect": "지갑 잔액을 확인하고 다시<NBSP>시도해 주세요. {date}까지는 같은<NBSP>견적으로 다시<NBSP>결제할<NBSP>수<NBSP>있어요",
+    "inDom": false,
+    "where": null
+   },
+   {
+    "key": "screens.quote-checkout.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요. 주문 내용은 그대로 있어요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.quote-checkout.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.completion-review.review.review-submit-error-hint",
+    "expect": "쓴 내용은 그대로 남아 있어요. 잠시 후 다시<NBSP>시도해 주세요",
+    "inDom": false,
+    "where": null
+   },
+   {
+    "key": "screens.completion-review.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.completion-review.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.home.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.home.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.my-orders.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요. 주문 내용은 그대로 있어요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.my-orders.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.issue-result.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요. 접수한 내용은 그대로 있어요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.issue-result.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.as-request.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.as-request.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.as-request.pay-error.pay-error-description",
+    "expect": "카드 한도나 계좌 잔액을 확인하고 다시<NBSP>시도해 주세요. 작성한 내용은 그대로 있어요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.as-request.pay-error.pay-error-description-wallet",
+    "expect": "지갑 잔액을 확인하고 다시<NBSP>시도해 주세요. 작성한 내용은 그대로 있어요",
+    "inDom": false,
+    "where": null
+   },
+   {
+    "key": "screens.chat.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요. 보낸 대화는 그대로 있어요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.chat.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.masked-call.error.error-callout",
+    "expect": "잠시 후 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.masked-call.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.my.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.my.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.profile-edit.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.profile-edit.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.notification-settings.save-error.toggle-save-error-toast",
+    "expect": "설정을 저장하지 못했어요. 잠시 후 다시<NBSP>시도해<NBSP>주세요",
+    "inDom": true,
+    "where": "toggle-save-error-toast"
+   },
+   {
+    "key": "screens.notification-settings.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.notification-settings.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.wallet.charge-error.charge-error-description",
+    "expect": "잔액은 그대로예요. 카드 한도를 확인하고 다시<NBSP>시도해<NBSP>주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.wallet.charge-error.retry-charge",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.wallet.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요. 잔액은 그대로예요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.wallet.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.wallet.refund-error.refund-error-message",
+    "expect": "잔액은 그대로예요. 입력한 계좌 정보는 그대로 있으니 다시 시도해<NBSP>주세요",
+    "inDom": true,
+    "where": "refund-account-sheet-error"
+   },
+   {
+    "key": "screens.deposit.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.deposit.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.withdraw.error.error-callout",
+    "expect": "연결 상태를 확인하고 다시<NBSP>시도해 주세요. 탈퇴는 아직 진행되지 않았어요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.withdraw.error.retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.splash.error.splash-error-text",
+    "expect": "인터넷 연결을 확인하고 다시<NBSP>시도해 주세요",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.splash.error.retry-splash",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   },
+   {
+    "key": "screens.login-start.name-save-error.name-save-error",
+    "expect": "저장하지 못했어요. 이름은 그대로 있으니 다시<NBSP>시도해<NBSP>주세요",
+    "inDom": true,
+    "where": "signup-name-sheet-error"
+   },
+   {
+    "key": "screens.login-start.name-save-error.name-save-retry",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "signup-name-sheet-error"
+   },
+   {
+    "key": "screens.login-start.error.retry-login",
+    "expect": "다시<NBSP>시도",
+    "inDom": true,
+    "where": "(기본 화면)"
+   }
+  ]
+ },
+ "pageErrors": []
+}

@@ -1,0 +1,56 @@
+.sp + .sp {
+  margin-top: var(--seed-dimension-x6);
+  padding-top: var(--seed-dimension-x5);
+  border-top: 1px solid var(--seed-color-stroke-neutral-subtle);
+}
+.sp__title {
+  margin: 0 0 var(--seed-dimension-x3_5);
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+}
+.sp--locked .sp__title {
+  color: var(--seed-color-fg-neutral-muted);
+}
+.sp__bars {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--seed-dimension-x2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sp__col {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+  min-width: 0;
+}
+.sp__bar {
+  height: var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-full);
+  background: var(--seed-color-stroke-neutral-muted);
+}
+.sp__col[data-state="done"] .sp__bar,
+.sp__col[data-state="current"] .sp__bar {
+  background: var(--seed-color-bg-positive-solid);
+}
+/* 단계 이름 (§29.2 · §29.3) — t4 · 지난 단계 본문색 · 지금 단계 브랜드 굵게 · 아직 안 온 단계 보조색 · 이름 영역은 두 줄 높이 고정 · 위 정렬 */
+.sp__name {
+  min-height: calc(var(--seed-line-height-t4) * 2);
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  color: var(--seed-color-fg-neutral-muted);
+  text-align: center;
+  text-wrap: pretty;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+.sp__col[data-state="done"] .sp__name {
+  color: var(--seed-color-fg-neutral);
+}
+.sp__col[data-state="current"] .sp__name {
+  color: var(--seed-color-fg-positive-contrast);
+  font-weight: var(--seed-font-weight-bold);
+}

@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "ui-tap",
+  "phase": "audit",
+  "screen": "masked-call",
+  "state": "connecting",
+  "overlay": null,
+  "url": "/masked-call?state=connecting",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:47:55.475Z",
+  "screenshot": "design/04-build/evidence/ui-tap--masked-call--connecting--audit.png",
+  "elements": [
+    {
+      "selector": "button:has-text('취소')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "취소",
+      "disabled": false,
+      "rect": {
+        "x": 166.9,
+        "y": 454,
+        "width": 56.2,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 172.9,
+            "y": 474
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 162.9,
+            "y": 474
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "LQ-058",
+  "phase": "after",
+  "screen": "chat",
+  "state": "number-warning",
+  "overlay": null,
+  "url": "/chat?state=number-warning",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ccf37a19be1a12611ef7519e8e3fe877953ca6fe0df8647d8f3544a92ef2e325",
+  "measuredAt": "2026-11-24T07:17:50.472Z",
+  "screenshot": "design/04-build/evidence/LQ-058--chat--number-warning--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=edit-message]",
+      "index": 0,
+      "tag": "button.seed-callout__link.seed-callout__link--tone_critical",
+      "text": "내용 고치기",
+      "disabled": false,
+      "rect": {
+        "x": 30,
+        "y": 720.5,
+        "width": 64,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "button.seed-callout__link.seed-callout__link--tone_critical",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(253, 240, 240)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_critical"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36,
+            "y": 740.5
+          },
+          "rgb": "rgb(253, 240, 240)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 26,
+            "y": 740.5
+          },
+          "rgb": "rgb(253, 240, 240)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

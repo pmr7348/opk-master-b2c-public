@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "r26-addr",
+  "phase": "audit",
+  "screen": "profile-edit",
+  "state": "default",
+  "overlay": null,
+  "url": "/profile-edit?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:178c4535ba6f934e25656aa9b7d63e705d621df5885207a43017c0ca634012ae",
+  "measuredAt": "2026-11-10T08:33:00.637Z",
+  "screenshot": "design/04-build/evidence/r26-addr--profile-edit--default--audit.png",
+  "elements": [
+    {
+      "selector": ".addressfield__action",
+      "index": 0,
+      "tag": "span.addressfield__action",
+      "text": "주소 검색",
+      "disabled": false,
+      "rect": {
+        "x": 254.2,
+        "y": 520,
+        "width": 51.8,
+        "height": 16
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(168, 67, 15)",
+      "textFrom": "span.addressfield__action",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "button.addressfield"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 260.2,
+            "y": 528
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 250.2,
+            "y": 528
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

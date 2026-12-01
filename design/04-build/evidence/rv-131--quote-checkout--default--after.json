@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-131",
+  "phase": "after",
+  "screen": "quote-checkout",
+  "state": "default",
+  "overlay": null,
+  "url": "/quote-checkout?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:004c73a2e3845a5a8ee81b1aa6f7a9fb84dfd81c24c5d603c3be9ee73276cff0",
+  "measuredAt": "2026-11-11T04:45:46.711Z",
+  "screenshot": "design/04-build/evidence/rv-131--quote-checkout--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"cancel-deadline-line\"]",
+      "index": 0,
+      "tag": "p.refund__deadline",
+      "text": "11월 12일⁠(목)⁠ 오후 3시까지는 전액 취소할 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 2060.3,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.refund__deadline",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 2082.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 2082.3
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

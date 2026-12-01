@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-61",
+  "phase": "audit",
+  "screen": "deposit",
+  "state": "default",
+  "overlay": null,
+  "url": "/deposit?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bda52803c6645ed3bacd7ab7664d0373557f0f57ae1bb0cc3a63371df2288a18",
+  "measuredAt": "2026-11-05T17:52:11.767Z",
+  "screenshot": "design/04-build/evidence/rv-61--deposit--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=deposit-total]",
+      "index": 0,
+      "tag": "p.bignum",
+      "text": "302,000원",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 136,
+        "width": 318,
+        "height": 30
+      },
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.bignum",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 151
+          },
+          "rgb": "rgb(104, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 151
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 11.83
+      }
+    },
+    {
+      "selector": "[data-testid=deposit-info]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "품질보증금이 뭔가요?",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 201,
+        "width": 151.7,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(31, 106, 26)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 221
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 221
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.7,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=open-deposit-row]",
+      "index": 0,
+      "tag": "button.deprow",
+      "text": "2연동 슬라이딩 지급 예정 12월 15일⁠(화)⁠ 302,000원 보관 ",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 301,
+        "width": 318,
+        "height": 70
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.deprow__name",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 336
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 336
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "rv-188",
+  "phase": "before",
+  "screen": "home",
+  "state": "default",
+  "overlay": null,
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:56608a97564da3eb13bf1969bfaed33ade8729c465d95b8ddff69ec4e4eeedeb",
+  "measuredAt": "2026-11-16T00:54:59.155Z",
+  "screenshot": "design/04-build/evidence/rv-188--home--default--before.png",
+  "elements": [
+    {
+      "selector": "[data-testid=trust-card] .facts-list li",
+      "index": 0,
+      "tag": "li",
+      "text": "문제가 생기면 품질보증금으로 먼저 보상해요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1729.2,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1740.2
+          },
+          "rgb": "rgb(31, 106, 46)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1740.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.65
+      }
+    },
+    {
+      "selector": "[data-testid=trust-card] .facts-list li",
+      "index": 1,
+      "tag": "li",
+      "text": "실측비는 시공 대금에서 빼 드려요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1765.2,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1776.2
+          },
+          "rgb": "rgb(31, 106, 46)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1776.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.65
+      }
+    },
+    {
+      "selector": "[data-testid=trust-card] .facts-list li",
+      "index": 2,
+      "tag": "li",
+      "text": "시공 뒤 1년 동안 A/S를 무료로 받을 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 1801.2,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1812.2
+          },
+          "rgb": "rgb(31, 106, 46)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1812.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.65
+      }
+    },
+    {
+      "selector": "[data-testid=price-entry-card]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "우리 집 중문, 얼마일까요? 로그인 없이 예상 가격대를 바로 알려 드려요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 263.2,
+        "width": 358,
+        "height": 242
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2.card__title.card__title--lg",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 384.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 384.2
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=order-card]",
+      "index": 0,
+      "tag": "section.seed-box.card",
+      "text": "견적이 도착했어요 11월 18일⁠(수)⁠까지 견적을 확인해 주세요 김도현",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 64,
+        "width": 358,
+        "height": 187.2
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.ordercard__status",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 157.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 157.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-40",
+  "phase": "audit",
+  "screen": "order-detail",
+  "state": "production",
+  "overlay": "cancel-refund-dialog-production",
+  "url": "/order-detail?state=production",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7941eee32b5927e22c3bac77b72c15c3f1bac8fd156fc64b34dbe8aa49df29df",
+  "measuredAt": "2026-11-05T14:12:21.527Z",
+  "screenshot": "design/04-build/evidence/rv-40--order-detail--production--cancel-refund-dialog-production--audit.png",
+  "elements": [
+    {
+      "selector": ".dialog-note--warn",
+      "index": 0,
+      "tag": "p.dialog-note.dialog-note--warn",
+      "text": "취소하면 주문을 되돌릴 수 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 79,
+        "y": 1991.5,
+        "width": 232,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.dialog-note.dialog-note--warn",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 85,
+            "y": 2002.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 75,
+            "y": 2002.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[role=dialog] button",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "계속 진행하기",
+      "disabled": false,
+      "rect": {
+        "x": 79,
+        "y": 2029.5,
+        "width": 112,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 85,
+            "y": 2055.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 75,
+            "y": 2055.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[role=dialog] button",
+      "index": 1,
+      "tag": "button.seed-action-button.seed-action-button--variant_criticalSolid",
+      "text": "주문 취소하기",
+      "disabled": false,
+      "rect": {
+        "x": 199,
+        "y": 2029.5,
+        "width": 112,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_criticalSolid",
+      "backgroundColor": "rgb(250, 52, 44)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(250, 52, 44)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 205,
+            "y": 2055.5
+          },
+          "rgb": "rgb(250, 52, 44)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 195,
+            "y": 2055.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.76,
+        "surfaceOnBackdrop": 3.76,
+        "pixelSurfaceOnBackdrop": 3.76
+      }
+    }
+  ]
+}

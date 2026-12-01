@@ -1,0 +1,335 @@
+{
+  "tool": "measure",
+  "tag": "rv-165",
+  "phase": "audit",
+  "screen": "measure-request",
+  "state": "estimate",
+  "overlay": null,
+  "url": "/measure-request?state=estimate",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:e25391ef7aeeb7654786c42a2f4c0bf7e613902b7e1fded8a890429a4ccc4122",
+  "measuredAt": "2026-11-16T00:24:52.293Z",
+  "screenshot": "design/04-build/evidence/rv-165--measure-request--estimate--audit.png",
+  "elements": [
+    {
+      "selector": "main p",
+      "index": 0,
+      "tag": "p.estimate__price",
+      "text": "2,800,000원~3,600,000원",
+      "disabled": false,
+      "rect": {
+        "x": 44.3,
+        "y": 103.3,
+        "width": 301.3,
+        "height": 29.7
+      },
+      "fontSize": "24px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.estimate__price",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0.935,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 50.3,
+            "y": 118.2
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 40.3,
+            "y": 118.2
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 13.05,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "main p",
+      "index": 1,
+      "tag": "p",
+      "text": "제품 · 시공비 · 부가세가 포함된 가격대예요",
+      "disabled": false,
+      "rect": {
+        "x": 25.7,
+        "y": 141,
+        "width": 338.7,
+        "height": 18.8
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0.935,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 31.7,
+            "y": 150.4
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 21.7,
+            "y": 150.4
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.18,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "main p",
+      "index": 2,
+      "tag": "p",
+      "text": "철거 · 전기 · 천장 보강 등 추가 작업은 실측 뒤 견적에 따로 표시해",
+      "disabled": false,
+      "rect": {
+        "x": 25.7,
+        "y": 161.8,
+        "width": 338.7,
+        "height": 37.6
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 0.935,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 31.7,
+            "y": 180.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 21.7,
+            "y": 180.6
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.18,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "main p",
+      "index": 3,
+      "tag": "p.fee-note__title",
+      "text": "실측 예약할 때 실측비 30,000원을 결제해요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 662,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.fee-note__title",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.fee-note"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 673
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 673
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": "main p",
+      "index": 4,
+      "tag": "p.fee-note__line",
+      "text": "방문 전날까지 취소하면 전액 환불해요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 688,
+        "width": 318,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.fee-note__line",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.fee-note"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 697.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 697.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "main p",
+      "index": 5,
+      "tag": "p.fee-note__line",
+      "text": "시공하지 않으면 실측비는 환불되지 않아요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 711,
+        "width": 318,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.fee-note__line",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.fee-note"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 720.5
+          },
+          "rgb": "rgb(180, 229, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 720.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.35
+      }
+    },
+    {
+      "selector": "main p",
+      "index": 6,
+      "tag": "p.fee-note__line",
+      "text": "시공 대금을 결제하면 실측비 30,000원을 빼고 계산해요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 734,
+        "width": 318,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.fee-note__line",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.fee-note"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 743.5
+          },
+          "rgb": "rgb(180, 229, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 743.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.35
+      }
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "tool": "measure",
+  "tag": "ui-cal",
+  "phase": "audit",
+  "screen": "measure-request",
+  "state": "schedule",
+  "overlay": null,
+  "url": "/measure-request?state=schedule",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:48:32.043Z",
+  "screenshot": "design/04-build/evidence/ui-cal--measure-request--schedule--audit.png",
+  "elements": [
+    {
+      "selector": ":text-is('6') >> nth=0",
+      "index": 0,
+      "tag": "span",
+      "text": "6",
+      "disabled": false,
+      "rect": {
+        "x": 280.8,
+        "y": 402,
+        "width": 10,
+        "height": 42
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#_r_0_.seed-date-picker__root.seed-date-picker__root--visibleRange_month"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 283.3,
+            "y": 423
+          },
+          "rgb": "rgb(209, 213, 223)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 276.8,
+            "y": 423
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.5,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.33
+      }
+    },
+    {
+      "selector": ":text-is('5') >> nth=0",
+      "index": 0,
+      "tag": "span",
+      "text": "5",
+      "disabled": false,
+      "rect": {
+        "x": 235.4,
+        "y": 402,
+        "width": 10,
+        "height": 42
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#_r_0_.seed-date-picker__root.seed-date-picker__root--visibleRange_month"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 237.9,
+            "y": 423
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 231.4,
+            "y": 423
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.5,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ":text-is('8') >> nth=0",
+      "index": 0,
+      "tag": "span",
+      "text": "8",
+      "disabled": false,
+      "rect": {
+        "x": 53.7,
+        "y": 450,
+        "width": 10,
+        "height": 42
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div#_r_0_.seed-date-picker__root.seed-date-picker__root--visibleRange_month"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 56.2,
+            "y": 471
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 49.7,
+            "y": 471
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": ":text-is('월') >> nth=0",
+      "index": 0,
+      "tag": "span",
+      "text": "월",
+      "disabled": false,
+      "rect": {
+        "x": 98.1,
+        "y": 365.5,
+        "width": 12.1,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(134, 139, 148)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-date-picker__weekdayRow.seed-date-picker__weekdayRow--visibleRange_month"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 101.1,
+            "y": 375
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 94.1,
+            "y": 375
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 3.42,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

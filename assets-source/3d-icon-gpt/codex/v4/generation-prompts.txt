@@ -1,0 +1,13 @@
+Mode: built-in image_gen. One generation call per icon.
+Use case: stylized-concept. Generate ONE separate square 1024x1024 PNG 3D UI icon. Match attached wallet and price-tag references: chubby rounded glossy soft plastic, inflated bevels, clean smooth surfaces, soft studio highlights, three-quarter view. Strict palette deep green #2B8024, warm cream/ivory, soft warm yellow, white, light warm gray; black slim aluminum frame and light-blue glass ONLY for doors. No blue objects, lavender, mint, orange, rainbow, metal/silver. Pure solid #FFFFFF background edge to edge, no floor, no background shadow plane, no cast shadow on background. Centered object group fills about 80% canvas. No text, letters, numbers, logos or watermark. 
+my-deposit.png
+masked-call.png
+empty-history.png
+empty-orders.png
+network-error.png
+celebrate.png
+withdraw-wave.png
+closed-x.png
+out-of-area.png
+issue-received.png
+Subjects: used the user's per-file object descriptions, with checks and plus signs rendered as raised symbols and blank document lines without text.

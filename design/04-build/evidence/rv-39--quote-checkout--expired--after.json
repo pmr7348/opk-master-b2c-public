@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-39",
+  "phase": "after",
+  "screen": "quote-checkout",
+  "state": "expired",
+  "overlay": null,
+  "url": "/quote-checkout?state=expired",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:a939b6cb94c780aa060c1ee171dcaf182e51355897716728149f565730025938",
+  "measuredAt": "2026-11-05T13:54:57.813Z",
+  "screenshot": "design/04-build/evidence/rv-39--quote-checkout--expired--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=expired-callout] .line-block",
+      "index": 0,
+      "tag": "span.line-block",
+      "text": "11월 17일⁠(화)⁠까지 결제하지 않아 실측이 종료됐어요.",
+      "disabled": false,
+      "rect": {
+        "x": 30,
+        "y": 197,
+        "width": 286.7,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.line-block",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(253, 240, 240)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_critical"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36,
+            "y": 206.5
+          },
+          "rgb": "rgb(253, 240, 240)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 26,
+            "y": 206.5
+          },
+          "rgb": "rgb(253, 240, 240)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=expired-callout] .line-block",
+      "index": 1,
+      "tag": "span.line-block",
+      "text": "이 견적으로는 더 이상 결제할 수 없어요",
+      "disabled": false,
+      "rect": {
+        "x": 30,
+        "y": 216,
+        "width": 286.7,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.line-block",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(253, 240, 240)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_critical"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36,
+            "y": 225.5
+          },
+          "rgb": "rgb(152, 23, 8)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 26,
+            "y": 225.5
+          },
+          "rgb": "rgb(253, 240, 240)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 7.68
+      }
+    }
+  ]
+}

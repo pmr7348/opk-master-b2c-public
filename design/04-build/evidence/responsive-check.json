@@ -1,0 +1,47 @@
+{
+  "when": "2026-11-06T08:26:32.955Z",
+  "codeHash": "sha256:f0de2de2d29b84f0bf8dfc0e2bf34b33a8e48a224ca7d961acf7bae28b16e755",
+  "widths": [
+    360,
+    390,
+    430,
+    520
+  ],
+  "height": 844,
+  "cases": 936,
+  "problems": [],
+  "loginStartError360": {
+    "fits": true,
+    "documentHeight": 844,
+    "elements": {
+      "login-error": {
+        "top": 390,
+        "bottom": 458
+      },
+      "retry-login": {
+        "top": 466,
+        "bottom": 518
+      },
+      "login-kakao": {
+        "top": 534,
+        "bottom": 586
+      },
+      "login-naver": {
+        "top": 596,
+        "bottom": 648
+      },
+      "login-apple": {
+        "top": 658,
+        "bottom": 710
+      },
+      "login-phone": {
+        "top": 720,
+        "bottom": 772
+      },
+      "browse-around": {
+        "top": 784,
+        "bottom": 832
+      }
+    }
+  }
+}

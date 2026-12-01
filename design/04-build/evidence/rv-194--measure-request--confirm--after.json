@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-194",
+  "phase": "after",
+  "screen": "measure-request",
+  "state": "confirm",
+  "overlay": null,
+  "url": "/measure-request?state=confirm",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:18a60bcbc8a1290620faa0a7217e57ac5d7b6ca30f45913028c876cce6c94340",
+  "measuredAt": "2026-11-16T01:43:52.718Z",
+  "screenshot": "design/04-build/evidence/rv-194--measure-request--confirm--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=confirm-fee-note]",
+      "index": 0,
+      "tag": "section.seed-box.fee-note",
+      "text": "실측비 30,000원 안내 시공을 진행하지 않으면 실측비는 돌려드리지 않",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 586,
+        "width": 358,
+        "height": 154
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.fee-note__title",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 663
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 663
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=confirm-fee-note] p:last-child",
+      "index": 0,
+      "tag": "p.sent",
+      "text": "시공을 진행하지 않으면 실측비는 돌려드리지 않아요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 628,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.sent",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.fee-note"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 650
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 650
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=confirm-fee-note] p:last-child",
+      "index": 1,
+      "tag": "p.sent",
+      "text": "견적을 받은 날부터 30일 안에 다시 의뢰하면 실측비는 면제돼요",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 676,
+        "width": 318,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.sent",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.fee-note"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 698
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 698
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

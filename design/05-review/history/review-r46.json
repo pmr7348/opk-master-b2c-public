@@ -1,0 +1,1750 @@
+{
+  "round": 46,
+  "reviewedAt": "2026-11-13",
+  "captureHash": "sha256:6d06e639277dca01fc1c9f65252432251dc0acfddbfa9e26db5a6e32322a0d82",
+  "currentHash": "sha256:6d06e639277dca01fc1c9f65252432251dc0acfddbfa9e26db5a6e32322a0d82",
+  "viewports": {
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "reviewed": [
+    "measure-request.default",
+    "measure-request.door-preselected",
+    "measure-request.step-width",
+    "measure-request.step-sidewall",
+    "measure-request.step-ceiling",
+    "measure-request.step-wallwork",
+    "measure-request.door-recommended",
+    "measure-request.door-picked",
+    "measure-request.door-fit-ok",
+    "measure-request.door-fit-hard",
+    "measure-request.door-fit-unsure",
+    "measure-request.step-existing",
+    "measure-request.step-address",
+    "measure-request.step-extra",
+    "measure-request.loading",
+    "measure-request.estimate",
+    "measure-request.estimate-unsure",
+    "measure-request.schedule",
+    "measure-request.confirm",
+    "measure-request.error",
+    "measure-request.out-of-area",
+    "measure-request.out-of-area.open-alert-toast",
+    "measure-request.out-of-area-applied",
+    "measure-payment.default",
+    "measure-payment.default.login-method-sheet",
+    "measure-payment.default.sms-verify-sheet",
+    "measure-payment.default.sms-code-sheet",
+    "measure-payment.default.sms-verify-error",
+    "measure-payment.default.signup-terms-sheet",
+    "measure-payment.default.signup-name-sheet",
+    "measure-payment.default.kakao-terms-sheet",
+    "measure-payment.default.payment-method-sheet",
+    "measure-payment.default.account-linked-sheet",
+    "measure-payment.wallet-insufficient",
+    "measure-payment.existing-member",
+    "measure-payment.existing-member.existing-kakao-sms-verify-sheet",
+    "measure-payment.existing-member.existing-kakao-sms-code-sheet",
+    "measure-payment.name-saving",
+    "measure-payment.name-saving.signup-name-sheet-saving",
+    "measure-payment.name-save-error",
+    "measure-payment.name-save-error.signup-name-sheet-error",
+    "measure-payment.loading",
+    "measure-payment.error",
+    "measure-payment.error.payment-method-sheet",
+    "order-detail.default",
+    "order-detail.default.cancel-refund-dialog",
+    "order-detail.default-notif-off",
+    "order-detail.default-notif-off.cancel-refund-dialog-notif-off",
+    "order-detail.payment-pending",
+    "order-detail.payment-pending.cancel-refund-dialog-payment-pending",
+    "order-detail.measure-scheduled",
+    "order-detail.measure-scheduled.cancel-refund-dialog-measure-scheduled",
+    "order-detail.quote-ready",
+    "order-detail.quote-ready.cancel-refund-dialog-quote-ready",
+    "order-detail.production",
+    "order-detail.production.cancel-refund-dialog-production",
+    "order-detail.schedule-pick",
+    "order-detail.schedule-pick.install-slot-sheet",
+    "order-detail.schedule-pick.install-slot-confirmed-toast",
+    "order-detail.schedule-pick.cancel-refund-dialog-schedule-pick",
+    "order-detail.schedule-pick.install-slot-none-sheet",
+    "order-detail.schedule-pick.install-slot-none-requested-toast",
+    "order-detail.measuring",
+    "order-detail.measuring.cancel-refund-dialog-measuring",
+    "order-detail.schedule-confirmed",
+    "order-detail.schedule-confirmed.cancel-refund-dialog-schedule-confirmed",
+    "order-detail.schedule-confirmed.install-change-sheet",
+    "order-detail.schedule-confirmed.install-change-requested-toast",
+    "order-detail.in-progress",
+    "order-detail.in-progress.customer-support-sheet",
+    "order-detail.confirm-pending",
+    "order-detail.done",
+    "order-detail.done.warranty-sheet",
+    "order-detail.done-review-pending",
+    "order-detail.done-review-pending.unpublish-confirm-dialog",
+    "order-detail.done-review-pending.unpublished-toast",
+    "order-detail.done-review-pending.warranty-sheet-review-pending",
+    "order-detail.done-review-published",
+    "order-detail.done-review-published.unpublish-confirm-dialog",
+    "order-detail.done-review-published.unpublished-toast",
+    "order-detail.done-review-published.warranty-sheet-review-published",
+    "order-detail.done-review-private",
+    "order-detail.done-review-private.warranty-sheet-review-private",
+    "order-detail.as-requested",
+    "order-detail.as-requested.warranty-sheet-as-requested",
+    "order-detail.closed",
+    "order-detail.closed.customer-support-sheet",
+    "order-detail.cancelled",
+    "order-detail.cancelled.customer-support-sheet",
+    "order-detail.unassigned-24h",
+    "order-detail.unassigned-24h.change-date-sheet",
+    "order-detail.unassigned-24h.refund-confirm-dialog",
+    "order-detail.issue-reported",
+    "order-detail.issue-reported.customer-support-sheet",
+    "order-detail.loading",
+    "order-detail.schedule-change-requested",
+    "order-detail.schedule-change-requested.cancel-refund-dialog-schedule-change-requested",
+    "order-detail.error",
+    "quote-checkout.default",
+    "quote-checkout.default.decline-reason-sheet",
+    "quote-checkout.default.payment-method-sheet",
+    "quote-checkout.recalculating",
+    "quote-checkout.loading",
+    "quote-checkout.paying",
+    "quote-checkout.pay-error",
+    "quote-checkout.pay-error.payment-method-sheet",
+    "quote-checkout.wallet-insufficient",
+    "quote-checkout.expired",
+    "quote-checkout.error",
+    "completion-review.default",
+    "completion-review.default.issue-report-sheet",
+    "completion-review.default.issue-reported-toast",
+    "completion-review.default.deposit-info-sheet",
+    "completion-review.no-photos",
+    "completion-review.no-photos.issue-report-sheet-no-photos",
+    "completion-review.no-photos.deposit-info-sheet-no-photos",
+    "completion-review.review",
+    "completion-review.review.privacy-guide-sheet",
+    "completion-review.review.review-submitted-toast",
+    "completion-review.review.review-private-saved-toast",
+    "completion-review.loading",
+    "completion-review.error",
+    "home.default",
+    "home.default.case-detail-sheet",
+    "home.default.case-detail-sheet-example",
+    "home.multiple",
+    "home.multiple.case-detail-sheet",
+    "home.no-order",
+    "home.no-order.case-detail-sheet",
+    "home.logged-out",
+    "home.logged-out.login-method-sheet",
+    "home.logged-out.case-detail-sheet",
+    "home.loading",
+    "home.error",
+    "case-list.default",
+    "case-list.default.case-detail-sheet",
+    "case-list.default.case-detail-sheet-example",
+    "case-list.filtered",
+    "case-list.filtered.case-detail-sheet",
+    "case-list.from-measure",
+    "case-list.from-measure.case-detail-sheet",
+    "case-list.loading",
+    "case-list.empty",
+    "case-list.error",
+    "door-detail.default",
+    "door-detail.default.case-detail-sheet",
+    "door-detail.icon-open",
+    "door-detail.loading",
+    "door-detail.error",
+    "my-orders.default",
+    "my-orders.finished",
+    "my-orders.empty",
+    "my-orders.logged-out",
+    "my-orders.logged-out.login-method-sheet",
+    "my-orders.loading",
+    "my-orders.error",
+    "issue-result.default",
+    "issue-result.reviewing",
+    "issue-result.revisit",
+    "issue-result.revisit.revisit-slot-sheet",
+    "issue-result.revisit.revisit-confirmed-toast",
+    "issue-result.compensation",
+    "issue-result.compensation.compensation-method-sheet",
+    "issue-result.compensation.compensation-received-toast",
+    "issue-result.compensation-received",
+    "issue-result.rejected",
+    "issue-result.rejected.appeal-sheet",
+    "issue-result.rejected.appeal-submitted-toast",
+    "issue-result.appeal",
+    "issue-result.appeal-rejected",
+    "issue-result.appeal-rejected.customer-support-sheet",
+    "issue-result.loading",
+    "issue-result.error",
+    "as-request.default",
+    "as-request.default.as-slot-sheet",
+    "as-request.default.as-leave-dialog",
+    "as-request.out-of-warranty",
+    "as-request.out-of-warranty.payment-method-sheet",
+    "as-request.paying",
+    "as-request.pay-error",
+    "as-request.wallet-insufficient",
+    "as-request.submitted",
+    "as-request.submitted-paid",
+    "as-request.status",
+    "as-request.loading",
+    "as-request.error",
+    "chat.default",
+    "chat.default.photo-attach-sheet",
+    "chat.empty",
+    "chat.number-warning",
+    "chat.number-warning.number-warning-toast",
+    "chat.closed",
+    "chat.closed.customer-support-sheet",
+    "chat.loading",
+    "chat.error",
+    "masked-call.default",
+    "masked-call.connecting",
+    "masked-call.out-of-hours",
+    "masked-call.error",
+    "my.default",
+    "my.default.logout-dialog",
+    "my.default.customer-support-sheet",
+    "my.default.customer-support-sheet-test-notice",
+    "my.logged-out",
+    "my.logged-out.login-method-sheet",
+    "my.logged-out.customer-support-sheet",
+    "my.support-after-hours",
+    "my.support-after-hours.customer-support-sheet-after-hours",
+    "my.loading",
+    "my.error",
+    "profile-edit.default",
+    "profile-edit.default.profile-saved-toast",
+    "profile-edit.default.profile-leave-dialog",
+    "profile-edit.default.address-search-sheet",
+    "profile-edit.reauth",
+    "profile-edit.reauth.reauth-error-toast",
+    "profile-edit.loading",
+    "profile-edit.error",
+    "notification-settings.default",
+    "notification-settings.default.order-notify-locked-toast",
+    "notification-settings.loading",
+    "notification-settings.error",
+    "notification-settings.save-error",
+    "notification-settings.save-error.toggle-save-error-toast",
+    "wallet.default",
+    "wallet.default.charge-sheet",
+    "wallet.default.charge-done-toast",
+    "wallet.default.refund-account-sheet",
+    "wallet.default.refund-bank-select-sheet",
+    "wallet.default.refund-requested-toast",
+    "wallet.empty",
+    "wallet.empty.charge-sheet-empty",
+    "wallet.charging",
+    "wallet.charge-error",
+    "wallet.refund-zero",
+    "wallet.refund-requesting",
+    "wallet.refund-error",
+    "wallet.refund-error.refund-account-sheet-error",
+    "wallet.refund-requested",
+    "wallet.loading",
+    "wallet.error",
+    "deposit.default",
+    "deposit.default.deposit-row-sheet",
+    "deposit.default.deposit-info-sheet",
+    "deposit.released",
+    "deposit.released.deposit-row-sheet-released",
+    "deposit.compensated",
+    "deposit.compensated.deposit-row-sheet-compensated",
+    "deposit.empty",
+    "deposit.loading",
+    "deposit.error",
+    "withdraw.default",
+    "withdraw.default.withdraw-confirm-dialog",
+    "withdraw.blocked",
+    "withdraw.refund-account",
+    "withdraw.refund-account.bank-select-sheet",
+    "withdraw.refund-account.withdraw-confirm-dialog-refund",
+    "withdraw.loading",
+    "withdraw.error",
+    "splash.default",
+    "splash.error",
+    "onboarding.default",
+    "onboarding.page-2",
+    "onboarding.page-3",
+    "login-start.default",
+    "login-start.default.signup-terms-sheet",
+    "login-start.default.sms-verify-sheet",
+    "login-start.default.sms-code-sheet",
+    "login-start.default.sms-verify-error",
+    "login-start.default.signup-name-sheet",
+    "login-start.default.phone-sms-verify-sheet",
+    "login-start.default.phone-sms-code-sheet",
+    "login-start.default.phone-terms-sheet",
+    "login-start.default.phone-signup-name-sheet",
+    "login-start.default.account-linked-sheet",
+    "login-start.existing-member",
+    "login-start.existing-member.existing-sms-verify-sheet",
+    "login-start.existing-member.existing-sms-code-sheet",
+    "login-start.signing-in",
+    "login-start.name-saving",
+    "login-start.name-saving.signup-name-sheet-saving",
+    "login-start.name-save-error",
+    "login-start.name-save-error.signup-name-sheet-error",
+    "login-start.error"
+  ],
+  "scores": {
+    "hierarchy": {
+      "score": 3,
+      "evidence": [
+        {
+          "at": "measure-request.step-width",
+          "where": "360×640 첫 선택지",
+          "observation": "첫 선택지가 하단 [다음] 영역 뒤에 가려짐 (rv-181)"
+        },
+        {
+          "at": "measure-request.step-width",
+          "where": "390×844 폭 재는 법 카드",
+          "observation": "카드 폭 가득 3D 그림 · 첫 선택지 663.7 까지 [다음] 776 위에 보임"
+        }
+      ]
+    },
+    "readability": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "door-detail.default",
+          "where": "설치 조건 첫 줄 라벨",
+          "observation": "rv-178 — '열릴 자리' 두 줄(dt 높이 44)"
+        },
+        {
+          "at": "measure-request.estimate",
+          "where": "가격 아래 안내",
+          "observation": "rv-165 그대로(범위 밖)"
+        }
+      ]
+    },
+    "density": {
+      "score": 5,
+      "evidence": [
+        {
+          "at": "door-detail.default",
+          "where": "아이콘 안내 ↔ 이름 카드",
+          "observation": "rv-168 해결 — 간격 28 — 측정: design/04-build/evidence/rv-168--door-detail--default--audit.json"
+        },
+        {
+          "at": "door-detail.default",
+          "where": "이 문 시공 사례",
+          "observation": "사례 1장이 블록 폭 가득(318) — 빈 절반 없음"
+        }
+      ]
+    },
+    "consistency": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "measure-request.step-sidewall",
+          "where": "모르겠어요 칸",
+          "observation": "제목 시작 x 100 vs 그림 칸 140 (rv-180, Minor)"
+        },
+        {
+          "at": "door-detail.loading",
+          "where": "맨 위 스켈레톤",
+          "observation": "rv-171 해결 — 아이콘 자리 카드 밖 160×160"
+        },
+        {
+          "at": "door-detail.default",
+          "where": "이름 카드",
+          "observation": "이름 · 한 줄 설명이 카드 왼쪽 안쪽(x 36)에서 시작해 다른 카드 제목과 같은 왼쪽 기준선 — 측정: design/04-build/evidence/rv-168--door-detail--default--audit.json"
+        },
+        {
+          "at": "deposit.default",
+          "where": "보관금 줄 도어 이름",
+          "observation": "rv-167 그대로(범위 밖)"
+        }
+      ]
+    },
+    "usability": {
+      "score": 4,
+      "evidence": [
+        {
+          "at": "door-detail.default",
+          "where": "설치 조건 3D 그림",
+          "observation": "rv-179 — 이름표 '위에서 본 모습' 과 그림 시점 불일치 · 머리 아이콘과 비슷"
+        },
+        {
+          "at": "door-detail.default",
+          "where": "맞춤 옵션 6줄 · 설치 조건 3줄 선 아이콘",
+          "observation": "아이콘 20×20 보조색 · 배경 · 테두리 · 화살표 없음, 글자 앞 작은 장식으로 읽히고 눌러질 것처럼 보이지 않는다 — 측정: design/04-build/evidence/rv-178--door-detail--default--audit.json"
+        },
+        {
+          "at": "door-detail.default.case-detail-sheet",
+          "where": "시트",
+          "observation": "닫기만 있고 [이 문으로 가격 알아보기] 없음 — 계약대로"
+        },
+        {
+          "at": "measure-request.default",
+          "where": "설치 장소 타일 · 비활성 [다음]",
+          "observation": "회귀 없음"
+        }
+      ]
+    },
+    "writing": {
+      "score": 5,
+      "evidence": [
+        {
+          "at": "door-detail.icon-open",
+          "where": "아이콘 안내",
+          "observation": "'눌러서 닫기' = content.json screens.door-detail.icon-open.door-icon-hint-open"
+        },
+        {
+          "at": "door-detail.default",
+          "where": "설치 조건 그림 이름표",
+          "observation": "'위에서 본 모습' = content.json door-requirements-top-label (시점 불일치는 rv-179, 사용성으로 판정)"
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "id": "rv-53",
+      "at": "my.default.logout-dialog",
+      "where": "확인창 본문",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙3"
+      ],
+      "observation": "v2 이월. content.json 전반에 U+00A0 묶음이 들어가 지적했던 자리(「로그아웃해도 주문 / 내역은」 · 「바꾼 / 내용이」 · 「줄어들 수」 · 「맡아 둬요」 · 「보내 드려요」 · 「오전 8시」 등)가 이번 캡처에서 모두 낱말 묶음 경계에서 꺾인다 — 로그아웃 확인창은 「로그아웃해도 주문 내역은 / 그대로예요」. 남은 같은 종류 자리는 rv-84, 묶음이 길어 생긴 빈 줄은 rv-85 로 따로 올림",
+      "suggestion": "해소 — 남은 자리는 rv-84 · rv-85",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-83",
+      "at": "completion-review.default.issue-reported-toast",
+      "where": "맨 위 안내 Callout 과 [접수 결과 보기] 사이",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:B",
+        "law:근접"
+      ],
+      "observation": "v2 이월. Callout 아래 끝 y 131(y 64 · 높이 67), 버튼 y 143 — 사이 12 로 띄워짐 — 측정: design/04-build/evidence/rv-83--completion-review--default--issue-reported-toast--audit.json",
+      "suggestion": "해소",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-84",
+      "at": "order-detail.schedule-confirmed",
+      "where": "상단 상태 제목 · 상태 안내 두 줄",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙3"
+      ],
+      "observation": "붙어 읽혀야 할 말이 줄끝에서 갈린다 — 상태 제목 「12월 1일(화) 오전 김도현 / 기사님이 시공해요」(order-detail.measure-scheduled 「… 김도현 / 기사님이 방문해요」도 같음), 상태 안내 「치수에 맞춰 만든 제품이라 단순 / 변심으로는 환불이 안 돼요」, production 취소 확인창 「제작을 시작해서 단순 / 변심으로는」. profile-edit.reauth 제목도 「문자로 받은 / 인증번호를 입력해 주세요」로 첫 줄이 짧다",
+      "suggestion": "해소 — content.json 이 「{master}⍽기사님이」 · 「단순⍽변심으로는」 · 「문자로⍽받은⍽인증번호를」로 묶임. 라운드 9 캡처: order-detail.schedule-confirmed 「12월 1일(화) 오전 / 김도현 기사님이 시공해요」 · 「치수에 맞춰 만든 제품이라 / 단순 변심으로는 환불이 안 돼요」, measure-scheduled 「11월 9일(월) 오전 / 김도현 기사님이 방문해요」, production 취소 확인창 「치수에 맞춰 제작을 시작해서 / 단순 변심으로는 환불이 안 돼요」, profile-edit.reauth 「문자로 받은 인증번호를 / 입력해 주세요」 — 모두 뜻 덩어리 경계에서 꺾인다",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-85",
+      "at": "splash.error",
+      "where": "로고 아래 안내 두 줄",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙3"
+      ],
+      "observation": "「다시 시도해 주세요」 세 낱말이 U+00A0 로 한 덩어리로 묶여 앞에서 일찍 꺾인다 — 스플래시 오류 「인터넷 연결을 / 확인하고 다시 시도해 주세요」(본문 폭 288 · 두 줄 — 측정: design/04-build/evidence/rv-85--splash--error--audit.json, 첫 줄이 둘째 줄보다 눈에 띄게 짧다), 알림 설정 토스트 「설정을 저장하지 못했어요. 잠시 후 / 다시 시도해 주세요」, 지갑 충전 실패 「카드 한도를 확인하고 / 다시 시도해 주세요」, 이름 저장 실패 「이름은 그대로 있으니 / 다시 시도해 주세요」(login-start · measure-payment). 첫 줄 오른쪽이 비어 덜 다듬어 보인다. 줄이 넘치거나 잘리지는 않는다(responsive-check 360~520 문제 0 — 넘침 검사라 이 경우는 잡지 않음)",
+      "suggestion": "해소(지적한 자리) — 묶음이 「다시⍽시도해 주세요」(두 낱말)로 줄어 splash.error 가 「인터넷 연결을 확인하고 / 다시 시도해 주세요」로 두 줄 길이가 고르다. 다만 같은 바꿈으로 「주세요」 한 낱말만 둘째 줄로 떨어지는 자리가 새로 생겨 rv-92 로 따로 올림",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-86",
+      "at": "login-start.default.signup-name-sheet",
+      "where": "시트 맨 위 단계 표시 줄 오른쪽 끝 · 닫기 버튼",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:B",
+        "law:근접"
+      ],
+      "observation": "단계 글자 「이름 확인 3/3」 x 256 · 폭 78(오른쪽 끝 334)이고 닫기 버튼이 x 334 에서 시작 — 사이 간격 0 으로 글자가 닫기 원에 붙어 보인다 — 측정: design/04-build/evidence/rv-86--login-start--default--signup-name-sheet--audit.json. 약관 · 인증 단계(「약관 1/3」 · 「인증 2/3」 · 「인증 1/1」)도 같은 줄 구조라 모든 로그인 시트에서 같은 모양",
+      "suggestion": "해소 — 단계 글자 오른쪽 끝 ↔ 닫기 왼쪽 끝 간격 0 → 12(이름 3/3 · 약관 2/3 · 약관 1/3, 360 · 390 · 430 · 520 모두) — 측정: design/04-build/evidence/rv-checks.json(rv-86) · rv-86--login-start--default--signup-name-sheet--after.json(현재 해시). 캡처에서도 「이름 확인 3/3」과 닫기 원이 떨어져 보임",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-87",
+      "at": "login-start.name-saving.signup-name-sheet-saving",
+      "where": "이름 입력칸",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:L",
+        "usability:변화제시성"
+      ],
+      "observation": "저장 중 잠긴 입력칸의 이름 글자가 rgb(209, 211, 216) · 바탕 대비 1.36:1 — 측정: design/04-build/evidence/rv-87--login-start--name-saving--signup-name-sheet-saving--audit.json. 입력한 「김도현」이 placeholder 처럼 흐려 이름이 지워진 것처럼 보인다. measure-payment.name-saving 도 같은 컴포넌트",
+      "suggestion": "해소 — 저장 중 입력칸이 readOnly(disabled 아님), 글자 rgb(26, 28, 32) · 면 rgb(243, 244, 245) · 대비 1.36 → 15.49, 눌러 입력해도 값 그대로(login-start 김도현 · measure-payment 김오픈), 안쪽 1px 테두리 rgb(220, 222, 227) 유지 — 측정: design/04-build/evidence/rv-checks.json(rv-87) · rv-87--login-start--name-saving--signup-name-sheet-saving--after.json(현재 해시). pv-39(잠금 빠짐 · 테두리)도 앱에서는 해소",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-88",
+      "at": "home.logged-out",
+      "where": "로그인 전 카드 주 버튼 아래 [로그인] 링크",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "usability:일관성"
+      ],
+      "observation": "[로그인](login-link)을 누르면 공통 로그인 시트(LoginSheets, 끝나면 home)가 열린다. screens.json home 은 「홈은 로그인 시트를 직접 열지 않는다 — 탭을 누르면 각 탭의 시트」이고 home 상태에 겹침 화면 계약이 없어 이 시트는 캡처 · 검수 범위 밖이다. 사용 면에서는 로그인 전 홈에서 바로 로그인할 길이 생겨 좋고(그 외에는 내 주문 · 마이 탭을 거쳐야 함), 열리는 시트는 my-orders · my 와 같은 컴포넌트라 모양 위험은 낮다",
+      "suggestion": "해소 — routes.json 에 home.logged-out 겹침 login-method-sheet 가 들어가 캡처 home--logged-out--login-method-sheet.png 로 검수 범위 안. 시트는 my · my-orders 와 같은 컴포넌트(카카오만 노란 면, 4방식 같은 폭). e2e H(홈 [로그인] → 휴대폰 신규 → 이름 → /home · 시트 0 · 로그인 전 안내 0 · lastEntry member)로 흐름 확인 — design/04-build/evidence/e2e-logout-login.json(현재 해시)",
+      "owner": "structure-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-89",
+      "at": "login-start.error",
+      "where": "오류 안내 아래 [다시 시도] · 그 아래 카카오 버튼",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:F",
+        "usability:회복"
+      ],
+      "observation": "계약의 주 행동은 retry-login(single)인데 [다시 시도]가 회색 보조 버튼이고 바로 아래 노란 카카오 버튼이 더 강하게 보인다. 방식 버튼도 회복 경로라 과업은 막히지 않는다(확신이 낮아 Minor)",
+      "suggestion": "해소 — [다시 시도]가 brandSolid medium 전체 폭, Callout 바로 아래 간격 8, 360 · 390 · 430 · 520 모두 [둘러보기] 아래 끝 832 · 문서 높이 844(스크롤 0) — 측정: design/04-build/evidence/rv-checks.json(rv-89) · rv-89--login-start--error--after.json(현재 해시). 캡처에서 오류 안내 → 진녹 [다시 시도] → 방식 4개 순으로 회복 행동이 먼저 읽힌다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-90",
+      "at": "measure-payment.default.signup-name-sheet",
+      "where": "하단 [시작하기] · 방식 시트 제목/부제",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "usability:예측가능성",
+        "writing:원칙6"
+      ],
+      "observation": "결제 중 가입 흐름의 마지막 버튼이 [시작하기]이고 부제도 「가입에 쓸 이름을 입력해 주세요」라, 누르면 30,000원 결제가 바로 이어진다는 것이 이 시트에서 보이지 않는다(옛 [가입하고 결제하기]). 방식 시트도 제목 「로그인 방법을 골라 주세요」 + 부제 「가입이 끝나면 바로 결제로 이어져요」로 로그인 · 가입이 한 시트에 섞여 있다",
+      "suggestion": "해소 — measure-payment 맥락만 방식 시트 부제 「로그인하면 바로 결제로 이어져요」, 이름 시트 부제 「확인이 끝나면 바로 결제로 이어져요」, 버튼 [가입하고 결제하기], 이유 줄 「이름을 입력하면 가입하고 결제할 수 있어요」가 content.json 과 같음 · login-start 는 [시작하기] 유지 — design/04-build/evidence/rv-checks.json(rv-90) · rv-90--measure-payment--default--signup-name-sheet--after.json(현재 해시)",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-91",
+      "at": "login-start.default.phone-sms-verify-sheet",
+      "where": "[인증번호 받기] 바로 위 안내 한 줄",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "usability:일관성"
+      ],
+      "observation": "버튼이 회색인 이유 한 줄(「동의하면 인증번호를 받을 수 있어요」 · 이름 시트 「이름을 입력하면 시작할 수 있어요」)은 가운데 정렬로 버튼 바로 위에 붙는데, 같은 흐름의 약관 시트 「필수 항목에 모두 동의하면 가입할 수 있어요」는 왼쪽 정렬로 목록 아래에 놓인다. 같은 역할의 줄이 시트마다 자리 · 정렬이 다르다",
+      "suggestion": "해소(로그인 시트) — 이유 줄 3개(terms-required-hint · sms-consent-reason · name-empty-reason)가 모두 왼쪽 정렬 · 14px · rgb(85, 93, 109) · 버튼 위 간격 12 · 왼쪽 x 16(버튼과 같은 선) — 측정: design/04-build/evidence/rv-checks.json(rv-91) · rv-91--measure-payment--default--signup-name-sheet--after.json(현재 해시). 같은 규칙(design-rules rv-91 행)을 벗어난 다른 시트 한 곳은 rv-93",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-92",
+      "at": "login-start.name-save-error.signup-name-sheet-error",
+      "where": "이름 입력칸 아래 빨간 오류 안내",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙3"
+      ],
+      "observation": "rv-85 반영으로 「다시⍽시도해」만 묶이고 「주세요」 앞은 보통 공백이라, 한 줄을 조금 넘는 문장에서 「주세요」 한 낱말만 둘째 줄로 떨어진다 — 이름 저장 실패 「저장하지 못했어요. 이름은 그대로 있으니 다시 시도해 / 주세요」(오류 상자 폭 358 · 높이 68 로 두 줄 — 측정: design/04-build/evidence/rv-92--login-start--name-save-error--signup-name-sheet-error--audit.json, measure-payment.name-save-error.signup-name-sheet-error 도 캡처 모양 같음), 지갑 충전 실패 「잔액은 그대로예요. 카드 한도를 확인하고 다시 시도해 / 주세요」(wallet.charge-error), 알림 설정 토스트 「설정을 저장하지 못했어요. 잠시 후 다시 시도해 / 주세요」(notification-settings.save-error.toggle-save-error-toast). 둘째 줄이 낱말 하나라 덜 다듬어 보인다. 넘침 · 잘림은 없다",
+      "suggestion": "세 키(common.login.name-save-error + login-start · measure-payment 사본, wallet charge-error-description, notification-settings toggle-save-error-toast)만 「시도해⍽주세요」(보조 용언 묶음)를 더해 「다시⍽시도해⍽주세요」가 덩어리째 넘어가게 한다. 한 줄에 들어가는 다른 키(error-callout 등)는 그대로. 바꾼 뒤 360 · 390 캡처로 「… 이름은 그대로 있으니 / 다시 시도해 주세요」처럼 갈리는지 확인 · [라운드 11] 해소 — 234장에서 「주세요」 한 낱말만 다음 줄로 넘어간 자리 없음",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-93",
+      "at": "completion-review.default.issue-report-sheet",
+      "where": "시트 하단 [문제 접수하기] 바로 위 안내 한 줄",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "usability:일관성"
+      ],
+      "observation": "눌리지 않는 [문제 접수하기]의 이유 줄 「문제 유형을 골라 주세요」가 가운데 정렬(클래스 sheet-note hint-center)이고 버튼과의 사이가 8 — 줄 y 1035 · 높이 19 · 버튼 y 1062 — 측정: design/04-build/evidence/rv-93--completion-review--default--issue-report-sheet--audit.json. design-rules rv-91 행은 「시트 안 눌리지 않는 주 버튼의 이유 줄은 모두 왼쪽 정렬 · 버튼 위 x3 · text-align center 는 시트의 이유 줄에 쓰지 않는다」인데, 이번 라운드에 로그인 시트 3개만 바뀌어 같은 앱의 시트끼리 다시 갈렸다. completion-review.no-photos.issue-report-sheet-no-photos 도 같음",
+      "suggestion": "이 줄을 로그인 시트와 같은 .sheet-reason(왼쪽 · t4 · fg-neutral-muted · 버튼 위 x3)으로 바꾼다(src/screens/completion-review/index.tsx:268). 화면 하단 고정 CTA 의 이유 줄(measure-payment.wallet-insufficient 등, 시트 아님)은 규칙 밖이라 그대로. 덧: design-rules 의 휴대폰 동의 한 줄 행(「그 바로 위 가운데 이유 한 줄」)이 rv-91 행과 어긋나 있으니 rules-builder 가 문장만 맞추면 된다 · [라운드 11] 해소 — 문제 접수 시트 이유 줄 왼쪽 정렬 · 버튼과 간격 12 (build-log 라운드 11 rv-93 after 증거)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-94",
+      "at": "wallet.refund-error.refund-account-sheet-error",
+      "where": "환불 실패 시트 예금주 칸 아래 · 빨간 안내 상자",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:B",
+        "usability:가시성"
+      ],
+      "observation": "[라운드 10 후보 → 라운드 11 해소] 예금주 칸 → 입금 시기 줄 → 빨간 안내 상자 → [다시 시도] 순으로 겹침 없이 보임. 빌더 측정 예금주 아래 695 · 안내 위 760 — 측정: design/04-build/evidence/round12-checks.json (rv94)",
+      "suggestion": "해소",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-95",
+      "at": "login-start.default.phone-sms-verify-sheet",
+      "where": "시트 머리 「휴대폰 인증」 라벨",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D"
+      ],
+      "observation": "[라운드 11 해소] 막대 없는 단계 라벨이 제목과 같은 왼쪽 시작선. 빌더 측정 라벨 x 16 — 측정: design/04-build/evidence/round12-checks.json (rv95)",
+      "suggestion": "해소",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-96",
+      "at": "completion-review.default.issue-reported-toast",
+      "where": "맨 위 접수 안내",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:H"
+      ],
+      "observation": "[라운드 11 해소] 파랑 Callout 이 흰 카드 안 본문으로 바뀜 (design/04-build/evidence/round12-checks.json rv96 — SECTION · Callout 아님)",
+      "suggestion": "해소",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-97",
+      "at": "measure-payment.error",
+      "where": "예외 머리글",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "ui-detail:E"
+      ],
+      "observation": "[라운드 11 해소] 카드 아이콘 → 「결제하지 못했어요」 → 빨간 안내 → 타이머 안내가 세로 가운데, as-request.pay-error 와 같은 모양 (round12-checks.json rv97 — 두 화면 모두 exception-fill · 아이콘 96)",
+      "suggestion": "해소",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-98",
+      "at": "home.default.case-detail-sheet",
+      "where": "예시 사례 시트 — 사진 아래 별점 줄 · 후기 자리 두 줄",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:정확성",
+        "pyramid-2",
+        "prd",
+        "writing:원칙8"
+      ],
+      "observation": "예시(실제 후기 아님) 사례 시트에 별 다섯 개 + 숫자 「5」가 실제 후기와 같은 모양으로 보이고, 바로 아래 「남겨진 한 줄 후기가 없는 사례예요」 「실제 후기가 아닌 예시 사례예요」 두 줄이 같은 뜻을 반복한다 (design/04-build/evidence/round12--case-detail-sheet-example.png · 목 데이터 case-2 · case-4 stars 5). 고객이 매기지 않은 별점이 신뢰 근거처럼 읽힌다 — 홈 4상태의 같은 시트 공통, 빌더 반송 ⑤와 같은 곳",
+      "suggestion": "예시 사례는 별점 줄을 그리지 않고 후기 자리에 「실제 후기가 아닌 예시 사례예요」 한 줄만. design-rules §20.13 사례 시트 행에 예시 분기 한 줄 추가(rules-builder) → 문구 정리(ux-writer, case-detail-review-empty 와 example-note 하나로) → 코드 분기(prototype-builder)",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "resolution": "라운드 12: 캡처 home.default/logged-out/multiple/no-order .case-detail-sheet 는 실제 후기 사례(case-1)라 별 5 + 「5」 + 후기 한 줄이 그대로 보임(맞음 — 측정: design/04-build/evidence/rv-98--home--default--case-detail-sheet--after.json, case-detail-rating 높이 22 · case-detail-quote 높이 24). 예시 사례 분기는 계약 캡처에 없어 화면으로는 못 봄 → 코드(src/screens/home/CaseDetailSheet.tsx)에서 item.example 이면 별점 줄 · 후기 줄 대신 case-detail-example-note 한 줄만 그리는 것 확인 · 목 데이터 case-2 · case-4 example:true · stars 0. 빌더 임시 측정(예시 안내 한 줄, 별점 0개)은 참고. 캡처 범위 공백은 rv-105 로 따로 둠"
+    },
+    {
+      "id": "rv-99",
+      "at": "order-detail.cancelled",
+      "where": "카드 [취소 이유 · 환불 내용] 아래 세 줄",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "usability:정확성",
+        "writing:원칙8",
+        "ui-detail:I",
+        "pyramid-2"
+      ],
+      "observation": "「실측비 30,000원을 전액 환불했어요 / 지갑 환불금으로 들어왔어요 / 영업일 기준 3~5일 안에 입금돼요」 — 이미 들어왔다는 문장 바로 아래 앞으로 3~5일 걸린다는 문장이 붙어 돈이 들어왔는지 모순. RefundInfo 가 done 일 때도 common.refund.timing-note 를 그대로 붙임 (src/screens/_common/RefundInfo.tsx)",
+      "suggestion": "끝난 환불(done)이고 받는 곳이 지갑이면 입금 시기 줄을 빼고, 카드 환불(done)이면 과거·진행형 새 문장 키(ux-writer)로. 앞으로의 환불(취소 확인창 7 · 환불 확인창 · A/S 방문비)은 그대로",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "resolution": "라운드 12: order-detail.cancelled 캡처 — 환불 내용이 「실측비 30,000원을 전액 환불했어요 / 지갑 환불금으로 들어왔어요」 두 줄만, 「3~5일」 줄 없음(측정: design/04-build/evidence/rv-99--order-detail--cancelled--after.json, refund-info 텍스트 두 문장 · 높이 54). 결제 내역 상태 「환불 완료」와도 맞음. 코드 RefundInfo 는 done+wallet 에서만 timing 줄을 빼고 카드 done 은 timing-note-done 키 — 앞으로의 환불 경로는 그대로"
+    },
+    {
+      "id": "rv-100",
+      "at": "order-detail.issue-reported",
+      "where": "상태 머리글 아이콘 · 노란 안내 상자 안 링크",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:M",
+        "usability:일관성"
+      ],
+      "observation": "정상 접수 상태(「문제를 접수했어요 / 지금은 따로 할 일이 없어요」)에 노란 경고 삼각형이 쓰임 — §20.1 은 경고 삼각형을 실제 경고(withdraw.blocked)에만 둔다. 같은 상자 안 [문제 접수 결과 보기]만 밑줄 글자 버튼(ui-33 에서 밑줄을 없앤 다른 글자 버튼과 다름)",
+      "suggestion": "아이콘을 issue-received(서류 + 진녹 체크)로 · 링크는 밑줄 없는 ghost 글자 버튼으로 (§20.1 배치표에 order-detail.issue-reported 한 줄은 rules-builder)",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "resolution": "라운드 12: order-detail.issue-reported 캡처 — 머리글 아이콘이 서류 + 진녹 체크(issue-received)로 바뀜, 경고 삼각형 없음. 노란 상자 안 [문제 접수 결과 보기]는 밑줄 링크가 아니라 테두리 있는 작은 버튼. 지적 제안은 ghost 였으나 design-rules §16/§20 표(view-issue-result: ActionButton neutralOutline small · 밑줄 링크 금지 · 누르는 영역 x10 이상) · seed-map 이 neutralOutline small 로 정해져 있어 규칙 기준 충족(측정: design/04-build/evidence/rv-100--order-detail--issue-reported--after.json, 버튼 높이 40 · 폭 136.5 · 글자 14px 700 · status-icon 64×64)"
+    },
+    {
+      "id": "rv-101",
+      "at": "completion-review.review.review-submitted-toast",
+      "where": "공개 사진 고르기 아래 공개 범위 안내 줄",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙10"
+      ],
+      "observation": "「… 지역(시· / 구까지) · 공간이 보여요」 — 괄호 안 「시·구」가 가운뎃점에서 꺾임(390 캡처). 공개 동의를 켠 completion-review.review 에 늘 보이는 줄",
+      "suggestion": "「시·구까지」를 U+00A0 / 한 덩어리로 (문구 ux-writer · 덩어리 처리가 코드면 prototype-builder)",
+      "owner": "ux-writer",
+      "status": "resolved",
+      "resolution": "라운드 12: completion-review.review.review-submitted-toast 캡처 — 공개 범위 줄이 「…도어 종류 · 지역 / (시와 구까지) · 공간이 보여요. 이름 · 동 · 단지는 / 보이지 않아요」로 괄호 안이 한 줄, 꺾임 없음(390). 문구가 「시·구까지」→「시와 구까지」(U+00A0 묶음, content.json showcase-scope-note) 로 바뀐 것은 ux-writer 몫으로 반영됨. 360 은 build-log 라운드 12 참고 값(증거 아님)"
+    },
+    {
+      "id": "rv-102",
+      "at": "wallet.default",
+      "where": "내역 카드 칩 줄",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:B",
+        "ui-detail:G"
+      ],
+      "observation": "칩 「전체 · 충전 · 결제 · 환불 입금」 다음 「보상」 칩 하나만 둘째 줄로 내려감(390). 한 줄 필터가 두 줄로 갈라짐 — wallet 칩이 보이는 모든 상태 공통",
+      "suggestion": "칩 줄을 가로 스크롤 한 줄로, 또는 칩 간격 · 안쪽 여백을 줄여 390 · 360 에서 한 줄",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "resolution": "라운드 12: wallet.default · wallet.refund-requested 캡처 — 칩 「전체 · 충전 · 결제 · 환불 입금 · 보상」 다섯 개가 한 줄(측정: design/04-build/evidence/rv-102--wallet--default--after.json, history-chips 높이 88 → 40 · 다섯 칩 y 363 같음 · 마지막 칩 오른쪽 끝 323.8, 칩 줄 폭 318 안). 360 한 줄은 build-log 라운드 12 참고 값(증거 아님)"
+    },
+    {
+      "id": "rv-103",
+      "at": "order-detail.done-review-pending",
+      "where": "내 후기 카드 · 홈 사례 시트 · A/S 방문비 카드",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "usability:일관성"
+      ],
+      "observation": "빌더 반송: seed-map 과 화면 요소가 어긋남 — 후기 카드 review-visibility-note · review-private-reason-* 를 요소 없이 한 줄(t4 보조색)로 그림, done 에 my-review 요소가 남음(done 은 후기 없는 주문으로 구현), case-detail-close 는 머리 닫기로 대체, as-request.out-of-warranty 방문비 카드 · 결제 수단 줄 요소 없음. 화면에서는 규칙과 맞게 보이나 계약이 화면을 설명하지 못함",
+      "suggestion": "seed-map 에 해당 요소 추가 · 남은 요소 정리 (화면 변경 없음)",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 12: 반송 유지 — profile-edit.reauth 의 testid 변경에 screens.json reauth-error-toast steps 수정이 먼저 필요(structure-builder · rules-builder). open 유지 / 라운드 13: 모션 라운드 — 해당 없음, open 유지 / 라운드 14: 막던 조건(reauth 오류 토스트 여는 방법) 해결 — routes.json reauth-error-toast steps 가 screens.json 의 reauth-code-input · verify-phone-code 로 맞춰졌고, 캡처 profile-edit--reauth--reauth-error-toast.png 에 토스트 「인증번호가 맞지 않아요. 숫자를 다시 확인해 주세요」가 입력 카드 아래 · 하단 [인증하기] 위에 열린 채 찍힘. 본 지적의 seed-map 어긋남도 반영됨 — seed-map.json 에 review-visibility-note · review-private-reason-{no-consent|no-photo|rejected|unpublished} · case-detail-close(머리 X) · visit-fee-card · payment-method-* 가 있고 design-rules §20 내 후기 카드 · 사례 시트 · done 은 후기 카드 없음(rv-103) 으로 화면을 설명함. 측정: design/04-build/evidence/rv-103--profile-edit--reauth--reauth-error-toast--after.json (sms-resend 폭 318 · 높이 40)"
+    },
+    {
+      "id": "rv-104",
+      "at": "my.default.customer-support-sheet",
+      "where": "고객센터 시트 [카카오톡 채널로 상담하기] · [전화로 상담하기]",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:오류회복성",
+        "prd"
+      ],
+      "observation": "알려진 미결(사용자 결정 대기) — 두 버튼에 이동 주소 · 전화번호 값이 없어 눌러도 이동하지 않음 (build-log 라운드 11 · 12 반송). 진입점 10곳 공통. 시제품 단계라 막지 않음",
+      "suggestion": "사용자가 카카오 채널 주소 · 대표 번호를 정하면 content 값(ux-writer) → 링크 · tel: 연결(prototype-builder)",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "notes": "라운드 12: 고객센터 이동 값 사용자 결정 대기. open 유지 / 라운드 13: 모션 라운드 — 해당 없음, open 유지 / 라운드 14: 고객센터 이동 값 사용자 결정 대기 — open 유지 / 라운드 17: 가짜 값 연결됨 — src/lib/support.ts KAKAO_CHANNEL_URL(pf.kakao.com/_opk_placeholder) · SUPPORT_TEL(tel:1588-0000)을 SupportSheet.tsx 두 버튼이 window.open · location.href 로 씀. 눌렀을 때 동작은 생겼으나 이동처가 실제 상담 창구가 아니라 사용자는 상담에 닿지 못함 — 실제 값이 들어오기 전까지 open 유지(Minor, 사용자 결정 「우선 가짜 데이터」). 실제 값 받으면 support.ts 두 상수만 교체 / 라운드 24: 시공 사례 라운드 — 해당 없음, open 유지 / 라운드 26: 브랜드 색 라운드 — 해당 없음. src/lib/support.ts 두 상수가 아직 가짜 값(pf.kakao.com/_opk_placeholder · tel:1588-0000), open 유지 / 라운드 27: 정리 라운드 — 해당 없음. src/lib/support.ts 두 상수 가짜 값 그대로, open 유지 / 라운드 28: 브랜드 마무리 라운드 — 해당 없음, open 유지 / 라운드 31: 아이콘 마무리 라운드 — 해당 없음, open 유지 / 라운드 32: 아이콘 마지막 정리 라운드 — 해당 없음, open 유지 / 라운드 33: 해소 — P-15(policy-applied)로 프로토타입은 실제 연결 대신 안내. my.default.customer-support-sheet-test-notice 캡처에서 두 버튼을 누르면 ContentDialog \"테스트 버전이라 상담 연결은 되지 않아요\" + 안심번호(오전 8시~오후 9시) 길 안내 + [닫기], 시트는 남음. 출시 전 실제 연결은 policy-to-decide 몫"
+    },
+    {
+      "id": "rv-105",
+      "at": "home.default.case-detail-sheet",
+      "where": "시공 사례 시트 — 예시 사례(case-2 · case-4) 분기",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "usability:정확성",
+        "llm-inferred"
+      ],
+      "observation": "screens.json 의 case-detail-sheet 겹침 화면 4곳(default · logged-out · multiple · no-order)이 모두 첫 사례(case-1, 실제 후기)로만 열려, rv-98 에서 고친 예시 사례 시트(별점 없음 · 예시 안내 한 줄)가 정식 캡처 · measure 범위 밖에 있다. 이번 판정은 코드 읽기와 빌더 임시 측정에 기댐 — 다음 회귀가 생겨도 게이트가 못 잡는다",
+      "suggestion": "screens.json home 에 예시 사례를 여는 겹침 화면(예: case-detail-sheet-example — 예시 배지 칸 testid 클릭) 하나 추가(structure-builder) → routes · 캡처(prototype-builder). 화면 변경 없음",
+      "owner": "structure-builder",
+      "status": "resolved",
+      "notes": "라운드 13: 모션 라운드 — 해당 없음, open 유지 / 라운드 14: screens.json home.default 에 case-detail-sheet-example 겹침 화면이 추가되고 정식 캡처(home--default--case-detail-sheet-example.png) 에 예시 사례 시트가 찍힘 — 사진 왼쪽 위 「예시」 배지 · 사진 아래 안내 「실제 후기가 아닌 예시 사례예요」 한 줄 · 별점 줄 · 후기 한 줄 없음 · 정보 3줄 · [이 문으로 가격 알아보기]. 안내 높이 22 · 글자 16px · 폭 358, 시작 버튼 높이 52 — 측정: design/04-build/evidence/rv-105--home--default--case-detail-sheet-example--audit.json. 별점 칸(star-rating*) 선택자는 0개 걸림(측정 FAIL 이라 기록 없음 = 요소 없음). 참고: 빌더 after.json 의 [data-testid*=star] 358×52 는 case-detail-start 버튼에 걸린 값이라 별점 0개 증거가 아님"
+    },
+    {
+      "id": "rv-106",
+      "at": "masked-call.connecting",
+      "where": "앱 전체 — 모션 줄이기 · 모션 토큰",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "llm-inferred"
+      ],
+      "observation": "design-rules §6.7 · §6.3 「줄이기」 열은 이동·확대만 0 으로 하고 페이드(예: mo-02 150)를 남기라고 했으나, 구현은 길이 0.01ms 로 모든 모션을 즉시 끝냄(build-log 라운드 13 「검사 때문에 바꾼 값」). 또 §6.2 별칭 --mo-* · --op-motion-slow 대신 SEED 토큰과 500ms 직접값을 씀. 끝 상태 화면은 같고 모션에 민감한 사용자에게 더 정지된 쪽이라 과업 영향 없음",
+      "suggestion": "rules-builder 가 §6.7 을 「즉시 끝(페이드 없음)」으로 고치거나, stack.json projectVars 에 --op-motion-slow 를 더해 설계대로 되돌릴지 결정 → 필요하면 prototype-builder 반영",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 14: app-motion.css 의 @media (prefers-reduced-motion: reduce) 가 §6.7 과 맞음 — 길이 --seed-duration-d3 · 지연 0 · 반복 1, 키프레임 mo-fwd/back/rise/rise-photo/pop/celebrate/fill 을 투명도만으로 재정의(transform 없음), mo-shake 움직임 없음, 눌림 scale none, .mo-confetti · .mo-ring 숨김, ProgressCircle 제외. §6.2 · §6.7 이 별칭 변수 없음 · 500ms 는 mo-33 직접값으로 고쳐져 구현(SEED 토큰 직접 · 500ms mo-33 만)과 맞음. 남은 것(막지 않음): 파일 첫 줄 주석 「500ms = --op-motion-slow」가 옛 설명으로 남음 · §6.3 줄이기 열의 「즉시」(mo-06 · mo-13 · mo-31) 는 구현상 150ms 페이드 — §6.7 앱 전체 규칙이 우선이라 지적 안 함"
+    },
+    {
+      "id": "rv-107",
+      "at": "quote-checkout.pay-error",
+      "where": "안내 박스 · 입력 오류 · 값 바뀜 · 지역 밖 적용 · 연결 완료",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "llm-inferred"
+      ],
+      "observation": "build-log 라운드 13 미구현·축소: mo-07 안내 박스는 아래를 밀어 내리는 펼침 대신 올라옴+페이드(뒤 내용은 처음부터 제자리) · mo-08 흔들기는 충전 금액 입력에만(sms-verify-error · name-save-error · reauth 는 입력칸 오류가 아니라 시트·토스트) · mo-12 deposit 상태 줄 미적용 · mo-26 회색→진녹 면 변화 없음(체크만) · mo-38 연결 완료 체크는 connected 상태가 계약에 없어 미적용 · mo-06 은 useResource 화면만. 캡처 끝 상태에는 영향 없고 과업도 막지 않음",
+      "suggestion": "rules-builder 가 §6.3 해당 줄을 구현 범위에 맞게 고칠지(또는 남길지) 정함. 남기면 prototype-builder 가 mo-12 deposit · mo-26 면 색을 더함. mo-38 연결 완료는 상태가 생길 때",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 14: design-rules §6.3 이 build-log 라운드 13 구현 범위로 고쳐짐 — mo-06 데이터 loading 화면만 · mo-07 8px 올라옴+페이드(높이 펼침 아님) · mo-08 입력칸 있는 오류(충전 금액)만 · mo-12 deposit 줄 제외 · mo-26 체크 튀어 오름만(면 색 변화 없음) · mo-38 연결 완료 체크 없음(connected 상태 없음). 남은 어긋남 없음"
+    },
+    {
+      "id": "rv-108",
+      "at": "issue-result.rejected",
+      "where": "맨 아래 노란 자동 완료 안내 상자(auto-complete-note)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "llm-inferred"
+      ],
+      "observation": "design-rules §6.4 는 issue-result.rejected 를 「mo-02 와 SEED 기본만」 정지 유지로 정했으나, app-motion.css 의 .seed-callout__root:not([data-still]) 규칙이 이 상자에도 걸려 mo-07 올라옴이 재생됨(코드 읽기). 캡처 끝 상태는 깨짐 없음 · 첫 화면 아래라 거의 안 보임",
+      "suggestion": "rejected(및 appeal-rejected) 안내 상자에 data-still 을 붙여 모션 제외",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "notes": "라운드 14: issue-result 의 auto-complete-note 에 rejected · appeal-rejected 일 때 data-still(코드 읽기: src/screens/issue-result/index.tsx), 같은 원인인 hours-callout · blocked-callout · expired-callout 선택자를 .seed-callout__root[data-testid=…] 로 올려 :not([data-still]) 규칙(명시도 같음)보다 뒤에서 이김 → §6.4 정지 유지와 맞음. 캡처 4장(issue-result.rejected · withdraw.blocked · masked-call.out-of-hours · quote-checkout.expired) 모두 안내 상자가 제자리 끝 상태, 배치 깨짐 없음. 자동 완료 안내 상자 폭 358 · 높이 66 — 측정: design/04-build/evidence/rv-108--issue-result--rejected--after.json"
+    },
+    {
+      "id": "rv-109",
+      "at": "completion-review.review",
+      "where": "머리글 3D 아이콘 아래",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:B",
+        "usability:일관성",
+        "llm-inferred"
+      ],
+      "observation": "라운드 14 수정(Celebrate 칸 아래 여백 4px 제거)이 반대로 감 — 지금 completion-review.review 는 아이콘 칸(64×64, y 64 → 아래 끝 128) 과 제목(y 140) 사이가 12 인데, 같은 예외 머리글인 issue-result.rejected · withdraw.blocked 는 아이콘(64×64, y 64) 과 제목(y 144) 사이가 16. 고치기 전 값(제목 y 144)이 다른 머리글과 같았음. 측정: design/04-build/evidence/rv-109--completion-review--review--audit.json · rv-109--issue-result--rejected--audit.json · rv-109--withdraw--blocked--audit.json (before: rv-109--completion-review--review--before.json). 보기에는 어색하지 않고 과업 영향 없음",
+      "suggestion": "아이콘–제목 간격을 다른 예외 머리글(.hero)과 같은 16 으로 되돌림(Celebrate 칸 여백 4px 복원 또는 .review-head 간격을 .hero 와 같게). 라운드 12 증거와의 차이는 .review-head 자체 간격에서 찾을 것",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "notes": "라운드 14: 수정 반영됐으나 간격이 다른 머리글보다 4 좁아짐 — open 유지 / 라운드 15: .review-head 간격 x4 로 되돌림 — 아이콘 아래 끝 128 → 제목 위 144, 간격 16 으로 issue-result.rejected · withdraw.blocked 와 같음. 측정: design/04-build/evidence/r15-chips--completion-review--review--after.json. 캡처에서도 아이콘·제목·설명 배치 깨짐 없음"
+    },
+    {
+      "id": "rv-110",
+      "at": "completion-review.review",
+      "where": "두 번째 카드 「기사님의 장점을 골라 주세요」 선택 묶음 (공통 SlotPicker 오전/오후 포함)",
+      "dimension": "density",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:G",
+        "usability:일관성",
+        "prd"
+      ],
+      "observation": "사용자 지적(라운드 14 뒤): 장점 태그가 3열 같은 폭 타일이라 빠듯하고, 글자 길이에 따라 타일마다 줄 수가 1~2줄로 들쭉날쭉, 360 폭에서 더 나빠짐. design-rules §20.15 로 여러 개 고르기를 SEED Chip 한 줄 칩으로 정함",
+      "suggestion": "여러 개 고르기를 SEED Chip(outlineWeak · large) 글자 길이 폭 + flex-wrap · 칩 안 줄바꿈 금지 · 간격 x2 로 교체 (§20.15)",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "notes": "라운드 15: 캡처 completion-review.review 에서 장점 태그 6개가 글자 길이만큼 폭의 둥근 칩 3줄(2·2·2)로 흐르고 칩마다 글자 한 줄 — 줄 수 들쭉날쭉 해소, 카드 안 여백 안에 들어감. 측정(390): 칩 6개 높이 모두 40 · 글자 14px · 가로 간격 8(116.4 → 124.4) · 세로 간격 8(줄 위치 492 · 540 · 588) · 묶음 폭 318(카드 안쪽 x 36~354, 넘침 없음) — 측정: design/04-build/evidence/r15-chips--completion-review--review--after.json. 360 폭은 build-log 라운드 15 playwright 참고값(높이 40 · 간격 8/8 · 가로 넘침 없음)뿐이라 증거 아님 — 참고로만 둠. 오전/오후 칩은 날짜를 고른 뒤에만 나타나 계약 캡처(measure-request.schedule · as-request.default.as-slot-sheet · order-detail.unassigned-24h.change-date-sheet)에는 보이지 않음 — 세 캡처 모두 달력·안내·주 행동 배치 깨짐 없음, 칩은 코드 읽기(SlotPicker → 같은 ChipPick 부품)로만 확인"
+    },
+    {
+      "id": "rv-111",
+      "at": "home.default",
+      "where": "화면 이동 직후 본문(.main) — 앱 바 아래 전체",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:반응성",
+        "usability:예측가능성",
+        "prd"
+      ],
+      "observation": "사용자 신고(라운드 16 전): 화면을 옮길 때 깜빡임. 빌더 증거 before — 처음 여는 화면은 lazy 빈 화면으로 앱 바까지 최대 311ms(19프레임) 비고, 이동 중 불러오기 페이드·방향 표시 제거로 본문 투명도가 다시 떨어지는 프레임 3 (design-rules §6 mo-02 「본문만 · 한 번」 위반)",
+      "suggestion": "이동 전 화면 코드 미리 불러오기 · 이동 중 불러오기 페이드(mo-06) 끄기 · 뼈대→내용 교체 때 이동 모션을 이어서 진행",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "notes": "라운드 16: 빌더 증거 design/04-build/evidence/r16-nav-flicker.json(+ .after.json 프레임 기록) — 4건 모두 빈 프레임 0 · 재하락 0 · 앱 바 투명도 최소 1. 프레임 기록에서 본문 투명도가 0 → 0.54 → 0.78 → 0.92 → 0.98 → 1 로 약 250ms 동안 한 번만 오르고, 앞으로는 mo-fwd · 뒤로(home)는 mo-back 으로 방향이 맞음 → mo-02(본문만 · 한 번 · 250) 와 일치. 이 값은 빌더 playwright 측정(measure 아님)이라 참고 증거. 대표성: 경로 3개 · 이동 4건(앞으로 3 · 뒤로 1, 처음 방문 wallet 포함)으로 원인 세 가지(lazy 빈 화면 · 불러오기 페이드 재시작 · 뼈대 교체 재시작)를 각각 건드리긴 하나, (1) 이름이 home→order-detail 인 건은 실제로 /quote-checkout 에 도착해 order-detail 은 재지 않았고 (2) 하단 탭 전환 · 시트 안에서 이동 · 모션 줄이기(150 페이드만) · 네트워크 느림(배포판에서 화면 코드 대기 = 누른 뒤 멈춤 시간) · 사파리/iOS 는 재지 않음. 로컬 크로미움 · 빠른 서버 기준이라 사용자가 신고한 기기와 같은 조건인지는 확인되지 않음 → 해소로 두되 실기·배포판 확인 권장"
+    },
+    {
+      "id": "rv-112",
+      "at": "order-detail.as-requested",
+      "where": "상태 머리글 아이콘 칸(64)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일관성",
+        "usability:이해가능성"
+      ],
+      "observation": "코드 읽기: Celebrate 는 영상을 화면과 상관없이 하나(celebrate.webm)만 쓰는데, order-detail.as-requested 의 정지 아이콘은 as-repair(공구). 영상 재생 환경에서는 끝 프레임이 선물 리본 문 + 체크(celebrate-end.png)로 멈춰, 캡처·모션 줄이기 화면(공구)과 다른 그림이 남는다. A/S 접수 상태에 「완료 축하」 그림이 남는 셈. done · completion-review · as-request.submitted 는 정지 아이콘도 celebrate 라 맞음",
+      "suggestion": "정지 아이콘이 celebrate 가 아닌 칸(as-requested)은 코드판(mo-33)으로 두거나 Celebrate 에 video 사용 여부를 넘기기 — 끝 프레임 = 정지 아이콘 (§6.6 「정지 대체 = 마지막 프레임」)",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "notes": "라운드 17: resolved — 코드 읽기 order-detail/index.tsx 190줄 Celebrate video={s === \"done\"} 라 as-requested 는 코드판(영상 없음). 측정: design/04-build/evidence/rv-112--order-detail--as-requested--after.json — [data-testid=\"status-icon\"] > img 하나가 64×64 칸에 그대로, 증거에 video 요소 없음 (끝 프레임 = 정지 아이콘 공구)"
+    },
+    {
+      "id": "rv-113",
+      "at": "completion-review.review",
+      "where": "머리글 아이콘 칸(64)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:반응성",
+        "llm-inferred"
+      ],
+      "observation": "코드 읽기: 영상 판에서는 처음부터 정지 아이콘을 visibility hidden 으로 숨기고 영상만 둔다. design-rules §6.6 은 「재생 전 첫 칸은 정지 PNG」인데, 영상이 받아지기 전(배포판 · 느린 망)에는 칸이 비어 보이고, 받기가 멈춰 error 가 오지 않으면 계속 빈 칸. 로컬에서는 바로 받아져 드러나지 않음(확신 낮아 Minor)",
+      "suggestion": "영상이 첫 프레임을 그릴 수 있을 때(loadeddata · playing)까지 정지 아이콘을 보이게 두고 그 뒤에 숨기기",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "notes": "라운드 17: resolved — 코드 읽기만(자동화 브라우저는 영상 경로를 타지 않아 측정 불가). Celebrate.tsx: onPlaying 에서만 celebrate--playing 을 붙이고, app-motion.css 는 .celebrate--video 에서 영상 opacity 0 · 정지 img 보임, .celebrate--playing 에서만 img visibility hidden. 재생 전·받기 멈춤 때 정지 아이콘이 남음. 실기(느린 망 · 사파리) 확인은 안 됨"
+    },
+    {
+      "id": "rv-114",
+      "at": "completion-review.review",
+      "where": "머리글 아이콘 둘레",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "캡처가 「캡처 모드 = 정지 아이콘」이 아니다. completion-review--review.png · as-request--submitted.png 의 아이콘 둘레에 분홍·청록 조각이 보이고(영상 중간 프레임), order-detail--done.png 에는 없다. 같은 화면을 __HARNESS_CAPTURE__ 를 넣고 열면 조각이 없다. 하네스 capture 는 stack 이 vite 이고 config.capture.freezeMotion 이 없으면 __HARNESS_CAPTURE__ 를 넣지 않아(lib/browser.mjs motionOptions) Celebrate 가 영상 판을 고른다 — 축하 칸 캡처는 찍는 순간에 따라 달라진다. r16-celebrate.json 의 still 은 측정 스크립트가 직접 표시를 넣은 값",
+      "suggestion": "design/config.json 에 capture.freezeMotion: true 를 두거나(설정 담당 확인) Celebrate 가 캡처 표시 없이도 판별되게 — 축하 칸 5곳 다시 캡처",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "notes": "라운드 17: resolved — Celebrate pickMode 가 navigator.webdriver 면 코드판. 새 캡처(해시 sha256:c048c8bf…) completion-review--review.png · as-request--submitted.png · order-detail--done.png 직접 열어 봄 — 세 장 모두 아이콘 둘레에 분홍·청록 조각 없음, 선물 리본 문 + 체크 정지 아이콘. 측정: design/04-build/evidence/rv-114--as-request--submitted--after.json · rv-114--as-request--submitted-paid--after.json · rv-114--order-detail--done--after.json (.celebrate > img · status-icon img 64×64, 칸 자리 x163 y64)"
+    },
+    {
+      "id": "rv-115",
+      "at": "order-detail.default",
+      "where": "머리글 아래 안내 묶음 (default-notif-off 도 같음)",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:A",
+        "ui-detail:D",
+        "usability:시스템 상태 가시성"
+      ],
+      "observation": "핵심 답인 match-wait-notice(「앱을 닫아도 괜찮아요…」)가 14px 보통 굵기인데 그 아래 보조 줄 match-eta-note 는 16px — 덜 중요한 줄이 글자가 더 큼. 또 Callout neutral 면 색이 페이지 바탕과 같아(면/바탕 대비 1) 상자가 보이지 않고, 글 시작이 아래 줄보다 안쪽으로 들어가 두 줄의 왼쪽 기준선이 어긋나 보임. 내용은 첫 줄에 진한 글자(대비 15.49)로 있어 과업에는 영향 없음 — 측정: design/04-build/evidence/r20-match--order-detail--default--after.json",
+      "suggestion": "안내 줄이 위계 위에 오도록: match-wait-notice 를 eta 와 같거나 큰 글자로 하거나 eta 를 t4(14)로 낮춤. Callout 을 쓸 거면 바탕과 구분되는 면(예: 흰 면)으로, 아니면 Callout 을 빼고 두 줄을 같은 왼쪽 기준선의 글로",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 21: resolved — 안내 두 줄이 흰 카드 match-notice-group 한 장(페이지 바탕과 구분됨, 면/바탕 대비 1.1 — 다른 흰 카드와 같은 방식)으로 묶였고, 핵심 줄 match-wait-notice 16px 500 진한 글자(대비 17.06)가 보조 줄 match-eta-note 14px 400 회색(대비 6.62)보다 크다. 두 줄 왼쪽 시작 x 32 로 같음. default · default-notif-off 같음 (design-rules §20.18 대로) — 측정: design/04-build/evidence/rv-115-default--order-detail--default--after.json · design/04-build/evidence/rv-115-default-notif-off--order-detail--default-notif-off--after.json"
+    },
+    {
+      "id": "rv-116",
+      "at": "order-detail.default-notif-off",
+      "where": "경고 Callout 바로 아래 안내 줄",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙8",
+        "usability:시스템 상태 가시성"
+      ],
+      "observation": "「배정 알림을 받으려면 알림을 켜 주세요」 바로 아래에 「앱을 닫아도 괜찮아요. 기사님이 배정되면 알림으로 알려 드려요」가 그대로 나옴 — 알림이 꺼진 상태에서 알림 약속을 해 앞뒤가 어긋남. 경고가 위에 있어 순서대로 읽으면 뜻은 통하므로 Minor",
+      "suggestion": "default-notif-off 전용 match-wait-notice 값을 조건형으로(예: 알림을 켜면 앱을 닫아도 배정 소식을 알려 드린다는 뜻) 바꾸거나, 이 상태에선 경고 줄과 한 문장으로 합침",
+      "owner": "ux-writer",
+      "status": "resolved",
+      "notes": "라운드 21: resolved — default-notif-off 의 안내 줄이 「앱을 닫아도 괜찮아요. 배정되면 내 주문에서 바로 확인할 수 있어요」로 바뀌어 알림 약속이 사라짐. 위 경고 「배정 알림을 받으려면 알림을 켜 주세요」 · 주 버튼 [알림 켜기]와 어긋나지 않음. content.json 값과 같음. default 는 알림 약속 문구 유지(알림 켜진 상태라 맞음)"
+    },
+    {
+      "id": "rv-117",
+      "at": "case-list.from-measure",
+      "where": "카드 그리드 첫 줄 (case-list.default 에서는 1행 왼쪽 ↔ 3행 왼쪽 · 1행 오른쪽 ↔ 3행 오른쪽)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "prd",
+        "usability:정확성",
+        "pyramid-2",
+        "law:사회적 증거"
+      ],
+      "observation": "유일한 실제 후기(case-1 마포구 · 별 5)의 사진이 예시 사례 case-5(용산구 · 「예시」 배지)에 그대로 다시 쓰였다. 실측 의뢰에서 퍼펙트 슬라이딩으로 들어오면 첫 화면에 같은 사진 두 장이 「실제 마포구」 · 「예시 용산구」로 나란히 보여, 실제 후기까지 지어낸 사진처럼 읽힌다. 예시 2연동 case-2 성동구 · case-6 광진구도 같은 사진(src/mocks/data/app.ts caseCatalog). PRD 시공 사례 = 그 고객이 공개 동의한 사진. 목업 데이터라 실제 서비스에선 사라질 수 있어 Critical 대신 Major",
+      "suggestion": "실제 후기 사진은 그 사례에만 쓴다 — case-5 에 다른 사진을 주거나 case-5 를 빼고, case-6 도 case-2 와 다른 사진으로. 사진이 모자라면 예시 사례 수를 줄인다(같은 종류 사례가 0건이 되면 empty 계약 그대로)",
+      "owner": "prototype-builder",
+      "status": "resolved",
+      "notes": "라운드 24: 중복 해소 — case-5 = door-types/perfect-sliding-2 · case-6 = door-types/two-sliding-2 로 바뀌어 case-list.from-measure 첫 줄 두 장(마포구 실제 · 용산구 예시)이 서로 다른 사진, case-list.default 8장 · home.default 4장에도 같은 사진 두 번 없음(캡처 확인). 다만 case-6 사진이 2연동이 아님 → 새 지적 rv-121(Major)"
+    },
+    {
+      "id": "rv-118",
+      "at": "measure-request.door-picked",
+      "where": "규칙 문서 (화면 아님) — visual-spec.json · seed-map.json",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성",
+        "prd"
+      ],
+      "observation": "화면은 design-rules §20.20 대로인데 다른 규칙 문서가 옛 결정을 들고 있다: visual-spec.json 은 view-door-cases 를 「그리드 아래 가운데」, case-list empty [전체 사례 보기]를 「ghost medium 글자 행동」으로 적었고, seed-map.json view-door-cases note 도 「그리드(+ 모르겠어요) 바로 아래」. 실제는 제목 아래 · 그리드 위 · show-all-cases neutralOutline (build-log 라운드 23 메모) — 라운드 24: view-door-cases 는 고쳐짐, show-all-cases(visual-spec ghost medium) 만 남음",
+      "suggestion": "visual-spec.json measure-request stateNotes.door-picked 값을 「질문 제목 아래 · 도어 종류 그리드 위 가운데 보조 글자 행동 [이 문 사례 보기 ›]」로 (260행 결정과 같게)",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 24: 일부 해소 — visual-spec.json view-door-cases 결정(제목 아래 · 그리드 위 · › 화살표)과 seed-map view-door-cases note 는 §20.20 과 같아짐. 남음: visual-spec.json case-list 결정 「empty 의 [전체 사례 보기] = ghost medium 글자 행동 하나」가 그대로 — §20 empty 행 · seed-map show-all-cases(props neutralOutline)와 다름. seed-map show-all-cases note 첫머리 「글자 행동」도 neutralOutline 과 어긋남. open 유지 / 라운드 26: 브랜드 색 라운드 — 손대지 않음. visual-spec.json case-list 결정 「empty 의 [전체 사례 보기] = ghost medium 글자 행동 하나」 · seed-map show-all-cases note 「글자 행동」 그대로, open 유지 / 라운드 27: 대부분 해소 — visual-spec case-list empty 결정 = neutralOutline medium, seed-map show-all-cases note = 「선 있는 버튼(neutralOutline medium)」. 남은 한 줄: visual-spec.json screens.measure-request.stateNotes.door-picked(375행 근처)가 아직 「도어 종류 그리드(+ 모르겠어요) 아래 가운데 보조 글자 행동 [이 문 사례 보기]」 — §20.20 · 같은 파일 260행 결정(제목 아래 · 그리드 위)과 다름. 화면 영향 없음, open 유지 / 라운드 28: 해소 — visual-spec.json screens.measure-request.stateNotes.door-picked = 「질문 제목 아래 · 도어 종류 그리드(+ 모르겠어요) 위 가운데」 로 §20.20 · 260행 결정과 같아짐"
+    },
+    {
+      "id": "rv-119",
+      "at": "measure-request.door-picked",
+      "where": "계약 문서 (화면 아님) — flows.md F18 1",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성",
+        "prd"
+      ],
+      "observation": "flows.md F18 1 이 「종류 하나를 고르면 그리드 아래에 보조 [이 문 사례 보기]가 나타난다」로 남아 있다 — 화면 · §20.20 은 질문 제목 아래 · 그리드 위",
+      "suggestion": "F18 1 의 위치 문구를 「질문 제목 아래 · 그리드 위」로",
+      "owner": "structure-builder",
+      "status": "resolved",
+      "notes": "라운드 24: 이번 라운드 손대지 않음(G2 재승인을 피해 다음 라운드로 — 코디네이터 결정). 화면 영향 없음, open 유지 / 라운드 26: 브랜드 색 라운드 — 손대지 않음. flows.md F18 1 「그리드 아래에 보조 [이 문 사례 보기]」 그대로, open 유지 (화면 영향 없음) / 라운드 27: 해소(문서) — flows.md F18 1 이 「질문 제목 아래 · 도어 종류 그리드 위 가운데에 보조 [이 문 사례 보기 ›]」"
+    },
+    {
+      "id": "rv-120",
+      "at": "measure-request.door-picked",
+      "where": "질문 제목 바로 아래 가운데",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H",
+        "usability:행동유도성"
+      ],
+      "observation": "(시안 pv-53 이어받음) 실제 화면에서도 [이 문 사례 보기]가 면 · 선 · 화살표 없는 14px 회색 글자 한 줄로 「6단계 중 1단계」 · 제목과 같은 가운데 글 묶음 끝에 붙어, 누를 곳보다 질문 부제로 읽힌다 — 측정: design/04-build/evidence/r23-door--measure-request--door-picked--audit.json. 주 행동 [다음]과 다투지 않는 강도는 맞다",
+      "suggestion": "강도는 그대로 두고 누름 단서 하나만 — 끝에 작은 › 화살표, 또는 제목과의 간격을 더 벌려 별개 요소로. §20.20 결정이라 rules-builder 판단",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 24: 글자 끝에 › 화살표가 붙어 누를 곳으로 읽힘 · 강도 그대로(면 없음 · 보조색) — 글자 14px · rgb(85,93,109) · 누름 136.3×40 · 화살표 16×16 — 측정: design/04-build/evidence/rv-120--measure-request--door-picked--after.json (코드 해시 = 현재)"
+    },
+    {
+      "id": "rv-121",
+      "at": "case-list.filtered",
+      "where": "카드 그리드 첫 줄 오른쪽 (case-list.default 3행 오른쪽 「2연동 슬라이딩 · 광진구」)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "prd",
+        "usability:정확성",
+        "pyramid-2"
+      ],
+      "observation": "[라운드 25 해소] case-6(2연동 · 광진구) 사진이 door-types/two-sliding.webp 로 바뀜 — 원본을 직접 열어 확인: 검정 프레임 유리 슬라이딩, 손잡이 있는 문짝과 옆 문짝이 한 레일에 보이고 너머로 식탁 · 의자 · 펜던트 등 → 공간 「거실-다이닝」과 맞음. 금지 목록(design-rules 481행 · asset-manifest 57행 two-sliding-2 · swing-2 · pivot-2)에 들지 않고, asset-manifest 66행이 「검정 2연동」으로 정한 사진. case-2 사진(cases/case-two-sliding)과 파일 내용이 다름(md5 서로 다름). case-list.filtered 캡처에서 2연동 예시 2장(성동구 거실-주방 · 광진구 거실-다이닝)이 서로 다른 사진 — 측정: design/04-build/evidence/rv-121--case-list--filtered--after.json (codeHash = 현재). 이전 관찰: rv-117 수정에서 case-6 에 들어간 two-sliding-2 는 문짝 한 장 사진으로 규칙상 금지",
+      "suggestion": "case-6 사진을 2연동이 보이는 사진으로 — door-types/two-sliding.webp(문짝 2개 · 식탁이 보임, case-2 의 cases/case-two-sliding 과 다른 사진)를 쓰고 공간을 사진에 맞게(거실-다이닝), 또는 case-6 을 뺀다(2연동 예시 1건으로도 filtered 는 비지 않음). src/mocks/data/app.ts caseCatalog. 다시 캡처",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-122",
+      "at": "case-list.from-measure",
+      "where": "카드 그리드 첫 줄 오른쪽 「예시 · 용산구 · 거실-다이닝」",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:정확성",
+        "prd"
+      ],
+      "observation": "[라운드 25 해소] case-5(용산구) 공간이 「현관-거실」 — 원본 door-types/perfect-sliding-2 의 옷걸이 · 벤치 · 수납장(현관) 너머 창 쪽 공간과 맞음. from-measure 캡처 첫 줄 「마포구 · 거실-다이닝」(실제) · 「용산구 · 현관-거실」(예시) — 측정: design/04-build/evidence/rv-122--case-list--from-measure--after.json (codeHash = 현재). 이전 관찰: 공간 칸이 「거실-다이닝」이라 사진과 다름",
+      "suggestion": "case-5 공간을 사진에 맞게(예: 현관-거실)로 바꾼다. rv-121 과 같은 파일(caseCatalog)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-123",
+      "at": "withdraw.default",
+      "where": "하단 고정 [탈퇴하기] (criticalSolid) · 같은 계열: measure-payment.wallet-insufficient 결제 수단 카드 「부족 −18,000원」 빨강 글자 바로 아래 주황 [지갑 충전하기]",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "usability:이해가능성",
+        "law:유사의 법칙"
+      ],
+      "observation": "주 버튼이 번트 오렌지로 바뀌면서 위험 행동 빨강(SEED critical)과 색 계열이 가까워졌다. 탈퇴 버튼 면 rgb(250,52,44) · 주 버튼 면 rgb(200,80,26) — 둘 다 흰 글자 채움 버튼이라 모양이 같고 색만 다르다. 또 빨강 면 위 흰 글자 대비가 3.76:1 로 4.5:1 에 못 미친다(18px 굵게) — 측정: design/04-build/evidence/r26-crit--withdraw--default--audit.json · design/04-build/evidence/r26-mr--measure-request--door-picked--audit.json. 한 화면에 빨강 버튼과 주황 버튼이 함께 보이는 곳은 확인창 뒤 딤(어두워진 주황)뿐이라 지금 잘못 누를 위험은 낮다. §20.21.5 는 warning 노랑과의 구분만 정하고 critical 빨강과의 구분은 정하지 않았다",
+      "suggestion": "§20.21.5 에 「주황 vs 위험(critical)」 항을 더한다 — 위험 행동은 확인창 안에서만 채움 빨강, 화면 하단 고정 위험 행동은 다른 모양(예: 빨강 글자 선 버튼) 검토 · 빨강 면 흰 글자 대비 보완 여부 결정. 결정 전까지 막지 않음",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 26 새 지적. 빨강 값 자체는 SEED 기본(이번 라운드에 바뀌지 않음) — 주황 도입으로 생긴 인접 문제라 Minor / 라운드 27: 해소 — critical 면 #BE123C 대입. withdraw.default [탈퇴하기] 흰 글자 6.29:1 (측정: design/04-build/evidence/r27-crit--withdraw--default--audit.json) · 확인 Dialog 안 회색 [취소] + 빨강 [탈퇴하기] 만, 주황 없음 (측정: r27-dlg…--audit.json) · withdraw.blocked 는 주황 채움 + 비활성 회색 [탈퇴하기] 라 빨강 면이 보이지 않음 → 빌더 판단(위반 아님)에 동의 (rv123b after) · withdraw.error 는 Callout critical + 주황 [다시 시도], 빨강 채움 없음 · measure-payment.wallet-insufficient 「부족 −18,000원」 은 빨강 글자 · 아래 주황은 면이라 모양이 다름. 248장 픽셀 집계: 옛 빨강 #FA342C 0장 · 원색 주황 0장 · 딤 밖 빨강 채움과 주황 채움이 함께 있는 캡처 0장(빨강 채움 13장은 withdraw.default 와 확인 Dialog 12장 — 모두 딤 아래 주황). 빨강(색상 345°)과 번트 오렌지가 캡처에서 눈으로도 따로 보인다"
+    },
+    {
+      "id": "rv-124",
+      "at": "order-detail.done-review-published",
+      "where": "담당 기사님 카드 「★ 4.9 · 후기 38개」 별 · 아래 「내가 남긴 후기」 별점 다섯 개",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성",
+        "law:유사의 법칙"
+      ],
+      "observation": "같은 화면에 별 두 색 — 기사님 카드(MasterCard .mc__star) 별은 금색 rgb(155,120,33)(= fg-warning), 후기 별점(StarRating)은 주황 rgb(200,80,26). 측정: design/04-build/evidence/r26-star--order-detail--done-review-published--audit.json. §20.21.4 는 StarRating 채움만 주황으로 정했고 MasterCard 평점 별은 표에 없다(§20.2 의 「fg-warning 은 별 · 아이콘 그림에만」이 남아 있음). 같은 뜻(평점)을 두 색으로 그려 한 앱 안 규칙이 둘로 보인다 — 홈 · case-list 사례 시트 별(주황)과 order-detail 기사님 카드 별(금색)도 같다",
+      "suggestion": "rules-builder 가 하나로 정한다 — 평점 별 = 주황(bg-brand-solid · 글자 없는 그림)으로 통일하면 MasterCard .mc__star 를 같은 토큰으로(prototype-builder). 금색을 두려면 §20.21.4 에 「기사님 평점 별은 금색」 예외를 적는다",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 26 새 지적 / 라운드 27: 해소 — StarRating 채움 = fg-warning. order-detail.done-review-published 기사님 카드 별 · 후기 별 다섯 개 모두 rgb(155,120,33) (측정: design/04-build/evidence/r27-star--order-detail--done-review-published--audit.json). 캡처 확인: completion-review.review.review-submitted-toast 입력 별 · home.default.case-detail-sheet 실제 후기 별 금색. 금색 픽셀이 있는 캡처 32장(order-detail 기사님 카드 · 후기 · 사례 시트) — 주황 별 없음. 예시 사례 시트는 별 없음(설계대로)"
+    },
+    {
+      "id": "rv-125",
+      "at": "notification-settings.default",
+      "where": "규칙 문서 (화면 아님) — design-rules §20.21.1 · §20.21.4 표 · §20.2",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "usability:일반화 가능성"
+      ],
+      "observation": "화면의 켜진 Switch 는 진한 그린 rgb(42,127,58)(= fg-positive #2A7F3A, §20.21.7-9 의 mark 재지정 결과) — 측정: design/04-build/evidence/r26-switch--notification-settings--default--audit.json. 그런데 §20.21.1 원색 그린 행(「스위치 켜짐」)과 §20.21.4 표(Switch = bg-positive-solid #51B95E)는 원색이라고 적어 같은 문서 안에서 값이 둘이다. §20.2 의 PageDots · 달력 오늘 점 행도 아직 bg-brand-solid 로 적혀 있다(머리말 「brand 는 positive 로 읽는다」로만 덮임). round11.css 날짜 선택 주석 「선택됨(그린 면)」도 실제 bg-brand-solid(주황)와 다르다",
+      "suggestion": "§20.21.1 · §20.21.4 의 Switch 를 「fg-positive 면(#2A7F3A) — §20.21.7-9」로 고치고, §20.2 PageDots · 오늘 점 행 토큰을 bg-positive-solid 로. 코드 주석은 prototype-builder 가 다음에 손댈 때",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 26 새 지적. 화면 영향 없음(화면은 대비가 더 높은 쪽으로 구현됨) / 라운드 27: 해소(문서) — §20.21.1 그린 원색 행에 「스위치 켜짐은 진한 그린 #2A7F3A」, 그린 글자 행에 Switch · Checkbox · 라디오 점, §20.21.4 표 Switch = fg-positive, §20.2 PageDots · 달력 오늘 점 = bg-positive-solid, round11.css 358행 주석 「선택됨(주황 면)」"
+    },
+    {
+      "id": "rv-126",
+      "at": "issue-result.default",
+      "where": "상단 3D 아이콘(issue-received) 오른쪽 아래 체크 배지 — 같은 아이콘이 order-detail.issue-reported 에도",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "[라운드 29 해소] 재생성본으로 교체 — issue-result.default 캡처에서 체크 배지가 바로 아래 진행 막대와 같은 밝은 그린으로 읽힘(두 톤 없음). 1% 넘던 4장(issue-received · masked-call · my-deposit · status/issue) 모두 재생성본, 검수자 픽셀 집계(판정 수치 아님)로 옛 진녹 대역 0.1% 미만. 이전 관찰: §20.22.3 (a) 자동 변환 뒤에도 체크 배지가 바로 아래 진행 막대(새 그린)보다 한 단계 어둡고 진하게 보인다 — 옛 진녹만큼은 아니지만 한 화면에서 두 톤. 검수자 픽셀 집계(판정 수치 아님)로 옛 진녹 대역이 1% 넘게 남은 변환본: issue-received · masked-call · my-deposit · status/issue (그 밖 as-repair · home-trust · withdraw-wave 는 1% 미만). 재생성 4장 · 나머지 61장은 밝은 그린으로 읽힘. 로드 실패 0 · 흰 띠(반투명 흰 가장자리) 증가 0 · 크기 · 알파 변화 0",
+      "suggestion": "원하면 issue-received 등 4장만 변환 가중치(채도 · 명도 하한)를 넓혀 다시 돌리거나 배지만 재생성. 지금 상태도 「완료 · 확인」 의미는 읽혀 막지 않음",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-127",
+      "at": "issue-result.default",
+      "where": "상단 3D 아이콘(issue-received) 오른쪽 위 접힌 모서리 · 그 위 빛살 세 줄 · 사진 속 해 — 같은 아이콘이 order-detail.issue-reported 상단에도",
+      "dimension": "consistency",
+      "severity": "Major",
+      "tags": [
+        "prd",
+        "law:유사의 법칙",
+        "usability:이해가능성"
+      ],
+      "observation": "§20.23 재생성 14장 가운데 issue-received 만 경고 노랑이 남았다 — 서류 오른쪽 위 접힌 모서리가 노랑 면이고, 그 위로 노랑 빛살 세 줄, 서류 속 사진의 해도 노랑(검수자 픽셀 집계로 불투명 면의 약 8% — 판정 수치 아님). §20.23.1 은 노랑을 「경고 의미만(status/issue 의 경고 삼각형)」으로 정했고, issue-result 코드 주석도 「정상 접수 — 경고 삼각형은 쓰지 않는다」. 정상 접수 화면 맨 위 아이콘이 경고·주의 신호(노랑 빛살)로 읽힐 수 있고, order-detail.issue-reported 에서는 바로 아래 노랑 안내 띠와 묶여 보인다. 나머지 13장은 팔레트(크림 · 흰 · 검정 · 하늘 + 그린, status/issue 경고 삼각형만 노랑)와 맞음",
+      "suggestion": "issue-received 를 §20.23.3 체크리스트대로 다시 받는다 — 접힌 모서리는 크림, 빛살은 없애거나 그린, 사진 속 해는 크림 또는 그린. 이름 · 규격(투명 512 · 256) 그대로, --skip 유지",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-128",
+      "at": "measure-request.door-picked",
+      "where": "§20.23.2 재생성 목록 밖 3D 아이콘 — existing-no · status/visit · status/celebrate · status/out-of-area-green · withdraw-wave · status/pay-fail · status/recommend",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "usability:일반화 가능성"
+      ],
+      "observation": "이번 교체 범위 밖이지만 §20.23.1 팔레트 기준으로 노랑 · 금이 남은 아이콘: existing-no 노랑 반짝임 · status/visit 집 창 · 문 노랑 · status/celebrate 노랑 빛살 · out-of-area-green 노랑 핀 · withdraw-wave 노랑 하트 · pay-fail 카드 금색 칩 · recommend 금 별(평점 별 아님). 에셋 파일을 직접 열어 확인(검수자 집계 · 판정 수치 아님). 재생성 목록(§20.23.2)이 이들을 빠뜨렸는지, 예외로 둘 것인지 문서에 없다. 화면 at 은 대표 진입(장소 · 기존 문 단계)",
+      "suggestion": "rules-builder 가 §20.23.2 에 이 7장을 재생성 목록에 더하거나 예외(이유와 함께)로 적는다 — 사용자 결정",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 31: 해소 — design-rules §20.23.1 ③ 에 표현상 예외 4장(existing-no 반짝임 · status/celebrate 빛살 · status/recommend 별 · status/pay-fail 카드 칩, 이유와 함께 · 확장 금지)을 적었고, §20.23.2 표에 재생성 3장(status/visit 크림 · 하늘 유리 · status/out-of-area-green 그린 핀 · withdraw-wave 그린 하트)을 더함. 재생성 3장 앱 파일 교체 확인 — 원본 public/assets/3d-icon-gpt/status/visit.png 직접 열어 노랑 없음(크림 벽 · 하늘 유리창 · 그린 지붕 · 기사), 캡처 measure-request--out-of-area · out-of-area-applied 핀 그린, withdraw--default 하트 그린"
+    },
+    {
+      "id": "rv-129",
+      "at": "measure-request.door-picked",
+      "where": "규칙 문서 (화면 아님) — design-rules §20.22.3 (a) 실행 줄 --skip 목록",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "prd"
+      ],
+      "observation": "재생성 18장의 --skip 목록이 asset-manifest 114~117행에만 있고 design-rules §20.22.3 실행 줄에는 아직 없다(빌더가 대신 기록, 규칙 문서 반영은 다음 라운드로 합의). 화면 영향 없음",
+      "suggestion": "rules-builder 가 §20.22.3 (a) 실행 줄에 asset-manifest 117행 목록을 옮긴다",
+      "owner": "rules-builder",
+      "status": "resolved",
+      "notes": "라운드 31: 해소 — design-rules §20.22.3 (a) 실행 줄에 --skip 21장(첫인상 4 + v6/v7 14 + v8 3) 목록이 asset-manifest 117행과 같은 목록으로 적힘"
+    },
+    {
+      "id": "rv-130",
+      "at": "order-detail.default",
+      "where": "상태 머리글 아래 배정 안내 카드(앱을 닫아도 괜찮아요 …) 둘째 줄",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "prd",
+        "usability:정확성",
+        "writing:원칙8"
+      ],
+      "observation": "B-09(필수) 미해소. 화면에 보이는 것은 옛 문구 \"24시간이 지나도 배정이 안 되면 날짜를 바꾸거나 환불을 요청할 수 있어요\"(match-eta-note) 뿐이고, B-09 를 고친 문구 \"기사님이 배정되기 전에는 언제든 취소하면 전액 환불돼요\"(content order-detail.default.status-meta)는 화면에 없다 — status.ts 가 meta 를 만들지만 index.tsx 가 `!matching && head.meta` 조건이라 배정 대기(matching) 상태에서는 그리지 않는다. 결제 직후 첫 화면에서 \"24시간 동안 돈이 묶인다\" 오해가 그대로 남는다(P-11). default-notif-off 도 같은 코드 갈래. 언제든 전액 환불 사실은 [주문 취소] 확인창을 열어야만 보인다 || 라운드 34 해소 — order-detail.default · default-notif-off 머리글 둘째 줄에 \"기사님이 배정되기 전에는 언제든 취소하면 전액 환불돼요\"가 보이고, 안내 카드는 \"앱을 닫아도 괜찮아요…\" 한 줄뿐 — 옛 24시간 환불 문구(match-eta-note) 없음 (캡처 확인)",
+      "suggestion": "배정 대기 안내 카드에 status-meta(배정 전 언제든 전액 환불)를 먼저 보이고, match-eta-note 는 언제든 환불과 부딪히지 않게 다듬는다(문구는 ux-writer). 코드는 matching 에서도 meta 를 카드 안 한 줄로 그린다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-131",
+      "at": "quote-checkout.default",
+      "where": "환불 동의 카드 맨 위 굵은 줄 · order-detail.production 결제 전 확인 카드 셋째 줄",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "prd",
+        "usability:정확성",
+        "writing:원칙8"
+      ],
+      "observation": "B-16(필수) 일부 미해소. \"11월 12일(목)까지는 전액 취소할 수 있어요\"처럼 날짜만 보이고 시각이 없다. P-04 는 \"결제 뒤 24시간까지 전액 취소 · ○월 ○일 ○시까지 날짜로 표시\"이고 content 근거도 \"{date}는 결제 뒤 24시간 기준 날짜와 시각을 코드가 만든다\"인데, 목업 cancelDeadline 이 \"2026-11-12\"(날짜만)이라 dateLabel 이 날짜만 낸다. 11일 오전에 결제한 고객은 12일 저녁까지 전액 취소된다고 읽어 약속보다 길게 읽는다 — 돈 약속이 실제와 다르게 보인다 || 라운드 34 해소 — quote-checkout.default 환불 동의 카드 첫 줄 \"11월 12일(목) 오후 3시까지는 전액 취소할 수 있어요\", order-detail.production 확인 카드 셋째 줄 · 취소 확인창 \"11월 12일(목) 오후 3시까지는 전액 환불해요\" — 날짜+시각 한 덩어리, 세 곳 같은 값",
+      "suggestion": "목업 마감을 시각까지(결제 시각 + 24시간) 두고 \"11월 12일(목) 오전 10시까지는 전액 취소할 수 있어요\"처럼 날짜 · 시각 한 덩어리(§11)로. quote-checkout · order-detail.production 두 곳 같은 값",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-132",
+      "at": "order-detail.schedule-pick",
+      "where": "일정 카드 넷째 칸 「시공」",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:I",
+        "usability:정확성",
+        "prd"
+      ],
+      "observation": "시공 칸이 \"미정 · 결제 뒤 확정\"이다. 같은 화면 결제 내역은 시공 대금 3,020,000원 결제 완료이고 머리글은 \"3개 중 마음에 드는 날짜를 하나 골라 주세요\"라 사실이 서로 다르다 — 돈을 다 낸 고객에게 \"또 결제해야 하나\"를 떠올리게 한다(C-01 이 풀려던 불안). 원인: status.ts 의 시공 칸 보조 줄이 production 외에는 모두 install-pending(\"결제 뒤 확정\")을 쓴다. 확정 일정이 없는 변경 요청 변형(목업 schedule-change-requested-no-slot)도 같은 갈래 || 라운드 34 해소 — order-detail.schedule-pick 시공 칸 \"미정 / 제작 뒤 확정\". 결제 완료 내역과 부딪히지 않음. 일정 없는 변경 요청(install-slot-none-requested-toast 화면)도 \"제작 뒤 확정\"",
+      "suggestion": "schedule-pick · 일정 없는 변경 요청 중에는 상태에 맞는 보조 줄(예: \"날짜를 고르면 확정\" · \"새 후보를 기다리는 중\")을 쓴다(키는 ux-writer, 갈래는 prototype-builder)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-133",
+      "at": "order-detail.schedule-confirmed.install-change-sheet",
+      "where": "시트 「원하는 날짜 직접 고르기」 달력 · order-detail.schedule-pick.install-slot-none-sheet 같은 달력",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "usability:사전방지성",
+        "ui-detail:L",
+        "prd"
+      ],
+      "observation": "두 시트 모두 달력이 2026년 11월로 열리고 11월 13일이 주황 채움 원으로 이미 골라진 모습이다(코드: 기본값 = 오늘 + 2일, 고를 수 있는 범위도 오늘 + 2일부터). 시공은 12월 1일 확정 · 제작 약 3주(S-03)라 11월 중순은 시공할 수 없는 날인데 고를 수 있고, 고객이 고르지 않은 날이 고른 것처럼 보인다. install-change-sheet 는 기사님 후보 타일(12월 3일 · 5일)과 미리 골라진 달력 날짜가 함께 보여 어느 것이 내 선택인지 헷갈린다. 오전/오후만 고르면 11월 13일로 변경 요청이 나갈 수 있다 || 라운드 34 해소 — install-slot-none-sheet · install-change-sheet 달력이 2026년 12월로 열리고 1일은 흐린 글자(고를 수 없음) · 미리 고른 날짜 없음 · [다른 날짜 요청하기] · [변경 요청하기] 비활성으로 시작",
+      "suggestion": "달력을 선택 없이 열고, 고를 수 있는 첫날을 제작 끝 이후(후보 첫 날짜 또는 현재 시공일 기준)로 제한한다. 달력은 후보가 있는 달(12월)로 연다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-134",
+      "at": "order-detail.schedule-confirmed",
+      "where": "머리글 아래 변경 결과 노트 — 목업 schedule-change-declined · schedule-change-no-reply · schedule-change-closed (routes 밖, 개발 서버 화면으로 확인)",
+      "dimension": "readability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:G",
+        "ui-detail:H",
+        "usability:행동유도성"
+      ],
+      "observation": "Callout.Content 안에 [기사님께 연락] 버튼을 글줄과 같은 흐름으로 넣어, 불가 노트는 \"…먼저 잡혀 있어요  기존 일정 그대로 / 진행돼요 [기사님께 연락]\"처럼 문장 중간에서 줄이 갈리고 버튼이 글줄 끝에 끼었다(문장 사이 공백도 둘). 무응답 · 마감 지남 노트는 \"변경 기간이 지났어요. 기사님께 연락해 / 주세요 [기사님께 연락]\"으로 줄이 갈리고, 회색 노트 면 위 회색 버튼이라 면이 거의 안 보여 굵은 글자처럼 읽힌다. §21.6 은 노트 안 [기사님께 연락] neutralWeak medium(조작으로 보이는 면). 수락 노트(schedule-changed)는 버튼이 없어 정상 || 라운드 34 해소 — 코드 확인: [기사님께 연락](contactMaster)이 Callout 밖 별도 줄 · ActionButton neutralWeak medium · full 폭, 불가(warning Callout 아래) · 무응답/마감(흰 카드 안 neutral Callout 아래). 목업 화면은 routes 밖이라 캡처 없음 — 빌더 확인 + 코드로 판정",
+      "suggestion": "노트 글(제목 · 이유 · 유지 안내)을 위에 블록으로 두고 [기사님께 연락]은 그 아래 줄에 따로. 중립 노트 안 버튼은 노트 면과 구분되는 면(SEED 토큰)으로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-140",
+      "at": "order-detail.schedule-confirmed",
+      "where": "머리글 일정 · 준비 요약 줄 아래 가운데 [일정 바꾸기]",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H",
+        "usability:행동유도성"
+      ],
+      "observation": "pv-61(시안) 그대로 앱에 옴. [일정 바꾸기]가 면 · 테두리 없는 굵은 검정 글자라, 위 회색 안내 줄과 아래 회색 마감 줄 사이에서 마감 줄의 소제목처럼 읽힌다. 폭 95.7 · 높이 40 · 글자 14px · 면↔바탕 대비 1:1(면 없음) — 측정: design/04-build/evidence/rv-140--order-detail--schedule-confirmed--audit.json. 눌림 영역 높이 40 은 충분. C-04 는 기능상 해소(시트 · 변경 요청 · 배너 · 결과 노트 모두 있음) [R35 해소] 주황 글자 + › 로 바뀜 — 글자색 rgb(168, 67, 15) · 폭 117.7 · 높이 40 · 글자 14px — 측정: design/04-build/evidence/rv-140r35--order-detail--schedule-confirmed--audit.json. 캡처에서도 소제목이 아니라 링크로 읽힘(pv-61 같이 해소)",
+      "suggestion": "굵기 · 크기는 두고 조작 단서 하나 — 흰 면 위 링크 글자색(§20.21.1) 또는 neutralWeak small 처럼 얕은 면. §21.6 규칙을 rules-builder 가 정하고 빌더 반영",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-141",
+      "at": "order-detail.schedule-confirmed",
+      "where": "「시공 날 준비할 것」 카드 첫 줄",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "writing:원칙8"
+      ],
+      "observation": "C-03 준비 카드는 6줄(도착 · 소요 3~4시간 · 재실 · 1m 비우기 · 소음 먼지 · 관리사무소 신고)이 다 있어 해소. 다만 첫 줄 값이 \"도착 시간대 오전\"뿐이다(빌더 반송: 도착 시간대 키 없음 → 오전/오후만). S-01 은 오전 = 9~12시로 정했으니 최소 \"오전 9~12시\"는 말할 수 있다. 같은 줄 높이 22 · 글자 16px — 측정: design/04-build/evidence/rv-140--order-detail--schedule-confirmed--audit.json. §21.6 의 위 라벨 / 아래 값 2단 대신 한 줄 문장으로 구현(읽기에는 문제 없음) [R35 해소] 준비 카드 첫 줄 \"도착 시간대 오전 9~12시\" — S-01 값 반영. 2단(라벨/값) · arrival-contact-note 미적용은 rv-149 로 따로",
+      "suggestion": "ux-writer 가 도착 시간대 키(S-01 값: 오전 9~12시 · 오후 1~6시, 도착 30분 전 연락)를 추가 → 빌더 연결",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-142",
+      "at": "order-detail.schedule-confirmed",
+      "where": "상태 머리글 셋째 줄 ↔ 바로 아래 준비 카드",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙5",
+        "llm-inferred"
+      ],
+      "observation": "머리글 셋째 줄 \"시공은 약 3~4시간 걸리고, 성인 1명이 집에 계셔야 해요\"가 바로 아래 준비 카드 둘째 · 셋째 줄과 같은 내용이다. 첫 화면 안에서 같은 말이 두 번 나와 머리글이 길어지고 [일정 바꾸기]가 아래로 밀린다 [R35 해소] 머리글 둘째 · 셋째 줄이 \"시공 날 준비할 것을 확인해 주세요\" · \"도착하기 30분 전에 기사님이 연락드려요\"로 바뀌어 준비 카드와 겹치지 않음",
+      "suggestion": "머리글 셋째 줄을 빼거나 카드에 없는 한 마디(예: 도착 30분 전 연락)로",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-143",
+      "at": "measure-request.estimate-unsure",
+      "where": "고른 내용 카드 아래 실측비 블록",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "ui-detail:F"
+      ],
+      "observation": "estimate 는 실측비 블록 위 609 · 높이 119 · [실측 예약하기] 위 776 이라 블록 전체가 버튼 위 첫 화면 안(높이 119 ≤ 상한 128) — 측정: design/04-build/evidence/rv-143--measure-request--estimate--audit.json. estimate-unsure 는 맨 위 이유 노트만큼 밀려 블록 위 675 · 높이 119 로 아래쪽이 하단 행동 영역 뒤로 들어가, 첫 화면에서 제목 · 첫 줄만 보이고 \"진행하지 않으면 돌려드리지 않아요\" 줄은 스크롤해야 보인다 — 측정: design/04-build/evidence/rv-143--measure-request--estimate-unsure--audit.json. 360 폭(640 높이) 개발 서버 화면에서는 두 상태 모두 블록 전체가 접힌 아래(§21.1 이 예상한 대로, 버튼은 남음). A-13 의 핵심(실측비 3만 원 · 예약 때 결제)은 390 두 상태에서 보임 [R35 해소(390)] estimate 블록 y557 · 높이 119(아래선 676) — 측정: design/04-build/evidence/rv-143r35--measure-request--estimate--audit.json / estimate-unsure 블록 y619 · 높이 119(아래선 738) — 측정: design/04-build/evidence/rv-143r35--measure-request--estimate-unsure--audit.json. [실측 예약하기] 버튼 y776(같은 측정), 하단 행동 영역 윗선 760(빌더 기록) − 12 = 748 이내. 360×640 첫 화면 밖은 §22.2 허용 · pv-62 보완(confirm-fee-note · measure-payment 표)은 규칙에 들어감",
+      "suggestion": "§21.1 높이 예산에 estimate-unsure · 360 을 넣어 다시 정한다 — 고른 내용 카드 줄 간격을 confirm 처럼 좁히거나, 블록 제목 한 줄을 버튼 영역 바로 위에 고정. rules-builder 결정",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-144",
+      "at": "measure-request.estimate",
+      "where": "실측비 블록 셋째 줄 · measure-request.step-width 제목 아래 보조 글",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "\"견적을 받고 시공을 진행하지 / 않으면 실측비는 돌려드리지 않아요\"(estimate · estimate-unsure)와 \"대략이면 충분해요. 정확한 / 치수는 기사님이 실측해요\"(step-width)가 낱말 묶음 가운데서 줄이 갈린다 [R35 유지] text-wrap balance 는 적용됐지만 두 문장이 한 단락이라 estimate · estimate-unsure \"진행하지 / 않으면\", step-width \"정확한 / 치수는\" 이 그대로 갈림(캡처 measure-request--estimate.png · measure-request--step-width.png). [R36 해소] step-width 보조 글이 \"대략이면 충분해요\" / \"정확한 치수는 기사님이 실측해요\" 두 단락으로 갈림, estimate · estimate-unsure 실측비 블록 미환불 줄은 \"시공하지 않으면 실측비는 환불되지 않아요\" 한 줄(캡처 measure-request--step-width.png · --estimate.png · --estimate-unsure.png).",
+      "suggestion": "§22.3 대로 문장마다 자기 줄(단락 분리) — 블록 셋째 줄은 짧게 나누거나 줄이기(ux-writer), step-width 보조 글은 두 문장을 따로(빌더)",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-145",
+      "at": "withdraw.default",
+      "where": "「남는 것」 카드",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "writing:원칙8"
+      ],
+      "observation": "P-14(탈퇴해도 주문번호 · 휴대폰 번호로 고객센터에서 A/S 접수)가 화면에 없다. content 에 withdraw.default.keep-item-as 가 있지만 화면 코드에서 쓰지 않는다(남는 것은 품질보증금 한 줄뿐). 바로 위 「사라지는 것」에 \"보증 기간이 남은 주문 2건\"이 있어 보증을 잃는다고 읽힌다. 확인창 설명 \"A/S는 고객센터에서 접수할 수 있어요\"로 일부만 전해짐(C-19 는 테스트 후 판단 항목) || 라운드 34 해소 — withdraw.default 「남는 것」 둘째 줄 \"탈퇴해도 주문번호와 휴대폰 번호로 고객센터에서 A/S를 접수할 수 있어요\"",
+      "suggestion": "남는 것 카드에 keep-item-as 줄 추가",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-146",
+      "at": "my.default.customer-support-sheet-test-notice",
+      "where": "확인 Dialog 본문 ↔ 시트 맨 아래 안내",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙5",
+        "llm-inferred"
+      ],
+      "observation": "C-16 해소(Dialog · 이유 · 대신 갈 길 · 시트 유지). 다만 Dialog 본문 두 문장이 시트 맨 아래 support-masked-hint 와 글자까지 같아, 딤 너머 같은 문장이 위아래로 두 번 보인다 [R35 해소] Dialog 본문이 \"지금은 전화와 카카오톡 상담이 열려 있지 않아요. 정식 서비스에서 연결해 드릴게요\"로 바뀌어 시트 아래 안심번호 안내와 겹치지 않음",
+      "suggestion": "Dialog 본문을 상담 시간(평일 9~18시) 안내 또는 \"급한 일은 아래 안심번호로\" 정도로 줄인다",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-147",
+      "at": "order-detail.as-requested",
+      "where": "A/S 진행 상황 카드 맨 위 방문 블록 · as-request.status 같은 블록",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "writing:원칙5"
+      ],
+      "observation": "C-13 해소(확정 방문 일시 굵게 1순위 · 담당 기사님 이름). 블록 머리 \"A/S 방문 일정\" 바로 아래 또 \"방문 일시\" 라벨이 있어 라벨이 겹친다. §21.7 의 원래 시공 기사님 배지는 키가 없어 빠짐(빌더 반송) — 이름이 시공 기사님과 같아 사실은 전해지나 P-09 \"원래 기사님 우선\"이 화면 말로 드러나지 않는다 [R35 해소] order-detail.as-requested · as-request.status 둘 다 \"방문 일시\" 라벨이 빠지고 이름 오른쪽 \"시공해 주신 기사님\" 회색 배지 — P-09 가 화면 말로 드러남",
+      "suggestion": "\"A/S 방문 일정\" · \"방문 일시\" 중 하나만. 배지 키(예: \"시공한 기사님\")는 ux-writer 가 추가",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-148",
+      "at": "quote-checkout.default",
+      "where": "옵션 칩(프레임 색상 · 유리) 아래 차액 줄",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "ui-detail:I"
+      ],
+      "observation": "B-20 해소 — 비싼 칩 아래 \"+150,000원\" · \"+80,000원\" · \"+60,000원\" 한 줄, 칩에 묶여 읽힘. 다만 지금 고른 것보다 싼 칩에는 차액이 없다(빌더 보류: 마이너스 키 없음). 비싼 옵션을 고른 뒤에는 다른 칩으로 바꾸면 얼마가 줄어드는지 화면에 안 보인다 — 이번 캡처(가장 싼 칩 선택)에서는 드러나지 않음 [R36 해소 · 코드로 판정] 목업에 싼 칩 사례 없음. src/screens/quote-checkout/index.tsx 329-350: 차액 = 그 칩 − 지금 고른 칩, 0 미만이면 content 키 quote-checkout.default.option-price-delta-minus \"−{amount}원\"(절댓값)을 표시, aria-describedby 도 연결. 비싼 칩을 고른 뒤 싼 칩 아래 감액이 보이는 구조. 화면 눈 확인은 해당 데이터 없어 못 함(326행 주석 \"0 이하이면 글자 없음\"은 코드와 다르나 화면 영향 없음).",
+      "suggestion": "ux-writer 가 마이너스 차액 키(예: \"-150,000원\")를 추가 → 빌더가 0 미만도 표시",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-149",
+      "at": "order-detail.schedule-confirmed",
+      "where": "「시공 날 준비할 것」 카드 첫 줄",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:A"
+      ],
+      "observation": "§22.7 은 도착 시간대를 라벨(보조색) / 값(굵게) 2단 + 아래 연락 안내 한 줄로 정했으나, 한 줄 \"도착 시간대 오전 9~12시\"로 다른 다섯 줄과 같은 굵기 · 크기라 카드 1순위가 따로 드러나지 않음(빌더 보류: 키 없음). 연락 안내는 머리글 셋째 줄에 있어 정보는 빠지지 않음 [R36 해소] 준비 카드 첫 줄이 \"도착 시간대\"(작은 보조색 라벨) / \"오전 9~12시\"(굵은 값) 2단으로 갈리고 아래 다섯 줄보다 먼저 읽힘. 라벨 14px · 400 · rgb(85, 93, 109) — 측정: design/04-build/evidence/rv-149--order-detail--schedule-confirmed--after.json (값 쪽 굵기는 측정값 없음, 캡처상 라벨보다 굵고 진함).",
+      "suggestion": "ux-writer 가 라벨/값 · arrival-contact-note 키 추가 → 빌더 2단 적용",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-150",
+      "at": "measure-request.estimate-unsure",
+      "where": "실측비 블록 아래 캡션 ↔ 하단 행동 영역",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "llm-inferred"
+      ],
+      "observation": "§22.2 끝 여백(행동 영역 높이 + x4) 미적용(빌더 보류 · 근거 build-log 라운드 34: 행동 영역이 흐름 안 sticky 라 끝까지 스크롤하면 가리지 않음). 첫 화면에서는 블록 아래 캡션 \"시공 대금을 결제하면 실측비 30,000원을 빼고 계산해요\"가 행동 영역 뒤로 잘려 윗부분만 보임(캡처 measure-request--estimate-unsure.png). 블록 자체는 첫 화면 안이라 과업 · 돈 안내 핵심은 막지 않음 [R36 해소] fee-deduct-note 가 블록 안 마지막 줄로 들어감. 블록 y619 · 높이 123(아래 끝 742) — 측정: design/04-build/evidence/rv-150--measure-request--estimate-unsure--after.json(빌더 after 측정), 캡처에서 블록 아래와 하단 [실측 예약하기] 영역 사이가 비어 있고 가리는 글 없음.",
+      "suggestion": "빌더 근거가 맞으면 rules-builder 가 §22.2 끝 여백 줄을 \"흐름 안 sticky 면 생략\"으로 고쳐 규칙과 코드를 맞춘다",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-151",
+      "at": "quote-checkout.wallet-insufficient",
+      "where": "하단 행동 영역 맨 아래 회색(비활성) 결제 버튼 (mobile 390×844 · 640 이하에서는 결제 수단 카드 맨 아래 같은 버튼)",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "writing:원칙8",
+        "writing:원칙6",
+        "ui-detail:I"
+      ],
+      "observation": "비활성 결제 버튼 문구가 \"3020000 결제하기\" — 금액이 쉼표 · \"원\" 없이 날 숫자로 보인다. 같은 화면 총액 \"3,020,000원\" · default 상태 버튼 \"3,020,000원 결제하기\" · measure-payment 의 \"30,000원 결제하고 기사님 찾기\"와 표기가 다르다. 원인: src/screens/quote-checkout/index.tsx 310 · 328 줄 t(`${W}.pay-disabled`, { amount: price.total }) 가 won() 을 거치지 않음(content.json 키 \"{amount} 결제하기\"는 정상). 버튼 문구 \"3020000 결제하기\" — 측정: design/04-build/evidence/rv-151--quote-checkout--wallet-insufficient--audit.json. 라운드 36 변경 전부터 있던 결함(이전 라운드 미검출)이며 이번 라운드에 캡처로 처음 확인. 결제 금액 표기가 틀려 보이는 돈 화면이라 Major. [라운드 38 해결] 캡처 quote-checkout--wallet-insufficient.png 하단 회색 비활성 버튼이 \"3,020,000원 결제하기\" — 총액 표기와 같다. src/screens/quote-checkout/index.tsx 310 · 328 줄 모두 won(price.total). 측정: design/04-build/evidence/rv-151--quote-checkout--wallet-insufficient--after.json (text \"3,020,000원 결제하기\")",
+      "suggestion": "두 곳 모두 { amount: won(price.total) } 로 — default 결제 바와 같은 금액 표기. 문구 키는 그대로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-152",
+      "at": "my.default",
+      "where": "맨 위 프로필 카드 이름 아래 회색 번호 줄 (mobile 390×844 · my.default 의 logout-dialog · customer-support-sheet 겹침 화면 뒤에도 같은 줄)",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:I",
+        "writing:원칙8",
+        "usability:일반화 가능성"
+      ],
+      "observation": "프로필 카드 번호가 \"01012345678\" — 하이픈 없는 날 숫자로 보인다. content.json common.format.phone 은 \"{head}-{middle}-{tail}\" 이고 profile-edit 번호 칸(phoneLabel)은 010-1234-5678 모양이라 같은 번호가 화면마다 다르게 보인다. 원인: 라운드 38 R3-10 에서 새로 만든 src/mocks/data/app.ts 135 줄 profilePhone 의 정규식 /^(d{3})(d{3,4})(d{4})$/ 에 역슬래시가 빠져(\\d → d) 숫자와 맞지 않아 바꾸지 않고 그대로 내려 준다 — 바로 위 주석은 \"010-0000-0000 모양으로 내려 준다\". src/screens/my/index.tsx 109 줄은 data.phone 을 그대로 보인다. 빌더 비교의 \"my 상단 작은 영역\" 다름이 이 회귀다(애니메이션 시점 차 아님). 번호 \"01012345678\" — 측정: design/04-build/evidence/rv-152--my--default--audit.json. 캡처 my--default.png · my--default--logout-dialog.png 에서 같은 줄을 눈으로 확인. 본인 정보 표기가 다른 화면과 어긋나 보이므로 Major [라운드 40 해결] src/mocks/data/app.ts 135 줄 formatPhone 정규식 /^(d{3})(d{3,4})(d{4})$/ 로 복구 · profilePhone 이 formatPhone 을 거친다. my.default 프로필 카드 번호 \"010-1234-5678\" (span.metaline 14px) — 측정: design/04-build/evidence/rv-152--my--default--audit.json. 캡처 my--default.png · my--default--logout-dialog.png 에서 같은 줄 눈으로 확인. src 안 역슬래시 빠진 정규식(d{n}) grep 0건.",
+      "suggestion": "profilePhone 정규식을 /^(\\d{3})(\\d{3,4})(\\d{4})$/ 로 (또는 my 화면에서 lib/format.ts phoneLabel 로 표시해 표기를 한 곳으로). 문구 키는 그대로. sed -i 로 바뀐 다른 파일에 역슬래시 빠진 곳이 없는지 확인 — 이번 검수 grep 에서는 이 한 곳만 걸림",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-153",
+      "at": "notification-settings.default",
+      "where": "주문 알림 카드 [주문 진행 알림] 줄 설명 (주문 알림이 꺼진 데이터일 때 — 정식 캡처 상태 없음, 코드로 판정)",
+      "dimension": "writing",
+      "severity": "Minor",
+      "tags": [
+        "usability:이해가능성",
+        "writing:원칙6"
+      ],
+      "observation": "라운드 38 R3-11 로 주문 진행 알림이 꺼져 있으면 스위치를 눌러 켤 수 있게 바뀌었지만(src/screens/notification-settings/index.tsx 92 줄 locked = row.key === \"order\" && state.order), 줄 설명은 켜짐 · 꺼짐과 상관없이 \"실측·견적·시공 소식은 꼭 받아야 해서 끌 수 없어요\" 그대로 — 꺼진 스위치 옆에 \"끌 수 없어요\"가 붙는다. 빌더 반송 (1). 캡처에 그 데이터 상태가 없어 실데이터에서만 보임",
+      "suggestion": "꺼진 상태용 설명 키(진행 소식을 놓칠 수 있으니 켜 두기를 권하는 말)를 ux-writer 가 추가하고, 꺼짐일 때만 그 키를 쓴다",
+      "owner": "ux-writer",
+      "status": "resolved",
+      "notes": "라운드 41 — 코드 확인: notification-settings/index.tsx 55 줄 state.order 가 꺼짐이면 order-notice-off-description(\"주문 진행 알림이 꺼져 있어요. 소식을 받으려면 알림을 켜 주세요\") 사용 — 꺼진 스위치 옆 \"끌 수 없어요\" 없음"
+    },
+    {
+      "id": "rv-154",
+      "at": "profile-edit.default",
+      "where": "주소 칸 — 주소 검색 시트에서 다른 주소를 고른 뒤 (정식 캡처 상태 없음, 코드로 판정)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:정확성",
+        "usability:오류회복성"
+      ],
+      "observation": "라운드 38 R3-10 에서 다른 주소를 고르면 예전 상세 주소를 비우도록 바뀌었으나(src/screens/profile-edit/index.tsx 167 줄 setAddressDetail(\"\")), 상세 주소를 다시 넣을 칸이 없어 동·호수가 빠진 주소가 저장된다(73 · 102 줄 본문 addressDetail \"\"). 다른 주소에 옛 동·호수가 붙던 오류는 없어졌고, 실측 의뢰에는 자체 상세 주소 입력이 있어 과업은 막히지 않는다. 빌더 반송 (2) — 입력 칸 문구 키 없음",
+      "suggestion": "ux-writer 가 상세 주소 입력 칸 라벨 · 안내 키를 만들고, prototype-builder 가 주소를 바꾸면 그 칸을 보인다 (measure-request 상세 주소 칸과 같은 부품)",
+      "owner": "ux-writer",
+      "status": "resolved",
+      "notes": "라운드 41 — 코드 확인: profile-edit/index.tsx 145~153 줄 주소를 새로 고르면(picked) 상세 주소 입력 칸(address-detail-label · placeholder · hint) 이 보이고 값이 저장 본문에 실린다"
+    },
+    {
+      "id": "rv-155",
+      "at": "measure-request.door-recommended",
+      "where": "도어 종류 타일 그리드 — 회색(어려움) 타일 양개 슬라이딩 · 포켓 (mobile 390×844)",
+      "dimension": "usability",
+      "severity": "Major",
+      "tags": [
+        "ui-detail:L",
+        "ui-detail:H",
+        "usability:행동유도성"
+      ],
+      "observation": "회색 타일의 면 색이 화면 바탕과 같아 카드 윤곽이 사라지고, 같은 화면의 비활성 [다음] 버튼 면과도 같은 색이다. 일반 타일은 흰 면이라 회색 타일만 '카드가 아닌 것 · 누를 수 없는 것'처럼 읽힌다(캡처에서 포켓 타일은 카드 윤곽 없이 아이콘 · 글자만 떠 있다). design-rules §24.3 '고를 수 있다 — 비활성(disabled) 모양을 쓰지 않는다' 와 어긋난다. 양개 면 rgb(243, 244, 245) · 포켓 면 rgb(243, 244, 245) · 바탕 rgb(243, 244, 245) · 면↔바탕 대비 1:1 / 원슬라이딩 면 rgb(255, 255, 255) · 대비 1.1:1 / 비활성 [다음] 면 rgb(243, 244, 245) — 측정: design/04-build/evidence/rv-155--measure-request--door-recommended--audit.json [라운드 43 해결] 캡처 measure-request--door-recommended.png · door-picked.png 에서 양개 · 포켓 타일이 흰 면 + 옅은 점선 테두리 + 이유 줄로 보이고, door-picked 에서 고른 양개 타일은 연그린 면 + 그린 테두리(다른 타일 선택과 같음). 양개 면 rgb(255, 255, 255) · 포켓 면 rgb(255, 255, 255) · 바탕 rgb(243, 244, 245) · 비활성 [다음] 면 rgb(243, 244, 245) — 측정: design/04-build/evidence/rv-155--measure-request--door-recommended--after.json",
+      "suggestion": "회색 타일 면을 바탕 · 비활성 버튼과 다른 값으로 바꾼다(예: 흰 면을 유지하고 이유 줄 색으로만 구분, 또는 바탕과 구분되는 면 + 테두리). design-rules §24.3 의 면 토큰(bg-neutral-weak = 바탕색) 결정을 rules-builder 가 고친 뒤 prototype-builder 반영. door-picked 에서 회색 타일을 골랐을 때 모양도 같이 확인",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-157",
+      "at": "measure-request.door-fit-hard",
+      "where": "결과 카드 아래 '비슷한 문은 달 수 있어 보여요' 대안 카드 3개",
+      "dimension": "writing",
+      "severity": "Major",
+      "tags": [
+        "writing:원칙8",
+        "usability:이해가능성",
+        "prd"
+      ],
+      "observation": "대안 카드(원슬라이딩 · 3·4연동 · 2연동 슬라이딩)에 이름 · 별칭만 있고 design-rules §24.6 의 '맞는 이유 t4 1줄' 이 없다. 왜 이 문은 되는지 알 수 없어, 바꿀지 판단할 근거가 결과 카드의 어려운 이유 한 줄뿐이다. 카드 높이 3장 모두 88 — 측정: design/04-build/evidence/rv-157--measure-request--door-fit-hard--audit.json. content.json 에 fit-alt-reason-{id} 키 없음(fit-alt-title · fit-alt-card-aria 만 있음 — 빌더 반송 보고와 같음) [라운드 43 해결] 캡처 measure-request--door-fit-hard.png 대안 카드 원슬라이딩(외미닫이) 아래 '한쪽 옆벽만 넉넉해도 달 수 있어요' 한 줄. src/screens/measure-request/index.tsx 866~869 줄 description · descriptionId · describedBy 가 fit-alt-reason-{id} 키, content.json 에 키 있음",
+      "suggestion": "ux-writer 가 대안 문 이유 키(fit-alt-reason-{id}, 예: 옆벽 한쪽만 있어도 달 수 있어요)를 만들고, prototype-builder 가 SelectTile description 과 낭독 이름에 연결한다",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-159",
+      "at": "measure-request.step-sidewall",
+      "where": "선택지 왼쪽 선 그림 3개(양쪽 다 있어요 · 한쪽만 있어요 · 거의 없어요)",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:이해가능성",
+        "llm-inferred"
+      ],
+      "observation": "그림 셋 모두 같은 초록 양방향 화살표(문 폭)를 가운데 두고 옆 회색 덩어리 폭만 다르다. '양쪽 다 있어요' 의 옆벽 덩어리가 화살표보다 훨씬 짧게 그려져, 위 안내 '문이 들어갈 폭만큼 벽이 있으면 넉넉해요' 와 그림이 반대로 말한다. 열린 문이 어디에 머무는지가 그려지지 않아 회색 덩어리가 벽인지 문틀인지 구분하기 어렵다. 제목 · 보조 줄 글로 고를 수 있어 과업은 막히지 않는다. 사용자 시험 없이 캡처로 본 판단이라 Minor [라운드 43 해결] 캡처 measure-request--step-sidewall.png — 양쪽: 화살표 양옆 벽 덩어리 둘 + 점선 문짝 자리, 한쪽만: 한쪽 벽 + 점선 자리, 거의 없어요: 가는 stub 둘. 세 그림이 벽 길이로 구분되고 안내 문장과 맞음. 그림 안 글자 없음",
+      "suggestion": "옆벽 덩어리를 문 폭과 비슷한 길이로 그리고(양쪽 · 한쪽), 열린 문짝이 그 벽 앞으로 밀려 간 모습을 흐린 면으로 더한다. '거의 없어요' 는 문짝이 머물 자리 없이 모서리에 닿는 모습. 그림 안 글자 없음(ui-detail J)은 유지",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-160",
+      "at": "measure-request.step-ceiling",
+      "where": "세 번째 선택지 '우물천장·몰딩이 있어요' 보조 줄",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G"
+      ],
+      "observation": "보조 줄이 '천장에 단이 지거나 띠 / 장식이 둘러져 있어요' 로 꺾여 '띠 장식' 한 묶음이 두 줄로 갈린다. 다른 선택지 보조 줄은 1줄이라 이 칸만 높다 [라운드 43 해결] 캡처 measure-request--step-ceiling.png 세 번째 선택지 보조 줄 '천장에 단이나 띠 장식이 있어요' 1줄 — 다른 선택지와 같은 높이",
+      "suggestion": "ux-writer 가 한 줄에 드는 길이로 줄인다(예: '천장에 단이나 띠 장식이 있어요') — 360 폭에서도 1줄인지 확인",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-161",
+      "at": "door-detail.default",
+      "where": "앱 바 제목 · 문 카드 이름 '원슬라이딩' (같은 모양: door-fit-* 결과 카드 이름 · case-detail-sheet 도어 종류 줄 · selected-door-chip)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6",
+        "usability:예측가능성"
+      ],
+      "observation": "같은 문을 화면마다 세 모양으로 부른다 — 홈 그리드 · 칩 '히든'(이름만), 도어 고르기 타일 '히든 / 행거'(두 줄), 견적 고른 내용 '2연동 슬라이딩(미서기)'(괄호). door-detail 은 그 문을 처음 설명하는 화면인데 별칭(외미닫이)이 없어 현장 이름을 아는 사람이 같은 문인지 확인할 곳이 없다. ux-writing.project.md 87 줄 '선택 화면 밖에서는 {title}({alias})' 와 design-rules §24.5 'door-detail 이름' 이 겹치는 자리라 확신이 낮아 Minor. 이름 자체(3·4연동 · 히든 · 여닫이 · 원슬라이딩)는 본 모든 화면에서 같다 [라운드 43 해결] door-detail 문 카드 '원슬라이딩(외미닫이)' · 앱 바 이름만, 홈 사례 시트 도어 종류 줄 '3·4연동(퍼펙트 슬라이딩)', door-fit-hard 결과 카드 '포켓(인입)' · 대안 카드 괄호 표기, estimate 고른 내용 '2연동 슬라이딩(미서기)' — design-rules §24.8 rv-161 규칙과 같음(캡처 door-detail--default.png · home--default--case-detail-sheet.png · measure-request--door-fit-hard.png · measure-request--estimate.png). deposit · my-orders 줄은 rv-167 로 따로",
+      "suggestion": "door-detail 문 카드에 별칭을 보일지(예: 이름 아래 '외미닫이'), 결과 카드 · 사례 시트 도어 종류 줄을 견적과 같은 {title}({alias}) 로 맞출지 rules-builder · ux-writer 가 한 규칙으로 정한다",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-162",
+      "at": "measure-request.estimate",
+      "where": "고른 내용 카드 '옆벽 양쪽 다 있음, 천장 석고' 줄 · 그 아래 안내 줄 · 참고용 상자 + 가격 아래 범위 안내 2줄",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:K",
+        "law:밀러의 법칙",
+        "usability:이해가능성"
+      ],
+      "observation": "높이는 기준 안 — [실측 예약하기] 좌표 (20, 776) 높이 52 로 첫 화면(844) 안, 천장 안내 줄 1줄(높이 19) — 측정: design/04-build/evidence/rv-156--measure-request--estimate--audit.json. 다만 위 네 줄은 '라벨 · 값' 줄인데 옆벽 · 천장 줄만 라벨 없는 문장이라 읽기 흐름이 끊긴다. '철거 · 전기 등 추가 작업은 실측 뒤…' · '천장 상태에 따라 추가 작업이…' · '참고용 가격대예요 · 정확한 금액은…' 처럼 '나중에 달라질 수 있다' 성격 안내가 한 화면에 여러 번 나온다. estimate-unsure 는 노란 안내가 더해져 실측비 셋째 줄이 하단 버튼 뒤로 밀린다(§22.2 허용 범위) — 측정: design/04-build/evidence/rv-156--measure-request--estimate-unsure--audit.json [라운드 43 해결] 캡처 measure-request--estimate.png · estimate-unsure.png 고른 내용에 '옆벽 | 양쪽 다 있어요' · '천장 | 평평한 석고 천장' 라벨 · 값 행 2개, 카드 안 따로 안내 줄 없음 · 가격 아래 범위 안내 한 곳으로 합침. 실측비 블록 좌표 (16, 660) 높이 123 — 측정: design/04-build/evidence/rv-165--measure-request--estimate--audit.json",
+      "suggestion": "옆벽 · 천장 줄을 다른 줄과 같은 라벨 · 값 줄(예: 설치 구조 | 옆벽 양쪽 · 천장 석고)로 맞추고, 천장 추가 작업 안내를 가격 아래 범위 안내와 한 문장으로 합친다(rules-builder · ux-writer)",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-163",
+      "at": "door-detail.default",
+      "where": "문 카드 한 줄 설명 · 바로 아래 '이렇게 열려요' 카드 본문",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:H",
+        "writing:원칙5"
+      ],
+      "observation": "문 카드 설명 '한 장의 큰 문이 옆으로 밀려요' 와 '이렇게 열려요' 본문 '한 장의 큰 문이 옆으로 밀려서 열려요' 가 거의 같은 문장이라 같은 정보를 두 번 읽는다. 작동 방식 카드가 새 정보를 주지 않는다 [라운드 43 해결] 캡처 door-detail--default.png '이렇게 열려요' 본문이 '열면 문이 옆벽 앞으로 밀려가 머물러요' — 문 카드 설명 '한 장의 큰 문이 옆으로 밀려요' 와 다른 정보(머무는 자리). 다른 8종은 캡처 상태가 없어 판정 못 함",
+      "suggestion": "ux-writer 가 '이렇게 열려요' 본문을 작동 방식의 새 정보(레일 위치 · 열린 문이 머무는 자리 등)로 바꾸거나 문 카드 설명을 다른 요점으로 바꾼다 — 9종 모두 확인",
+      "owner": "ux-writer",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-164",
+      "at": "measure-request.door-fit-hard",
+      "where": "하단 고정 영역 [그대로 진행] 과 본문 맨 아래 '그대로 진행하면 실측 때…' 줄",
+      "dimension": "hierarchy",
+      "severity": "Minor",
+      "tags": [
+        "law:근접의 법칙",
+        "usability:예측가능성"
+      ],
+      "observation": "[그대로 진행] 을 누르면 어떻게 되는지 알려 주는 줄이 하단 버튼 영역이 아니라 본문 맨 아래 첫 화면 밖에 있다 — 줄 좌표 (16, 861) · 화면 높이 844 · [이 문으로 바꾸기] 좌표 (20, 728) — 측정: design/04-build/evidence/rv-157--measure-request--door-fit-hard--audit.json. 버튼과 결과 안내가 떨어져 누르기 전에 보기 어렵다 [라운드 43 해결] 캡처 measure-request--door-fit-hard.png 하단 고정 영역 안 [이 문으로 바꾸기] → '그대로 진행하면 실측 때 설치할 수 있는지 먼저 확인해요' 1줄 → [그대로 진행] 순서, 안내가 첫 화면 안 [그대로 진행] 바로 위",
+      "suggestion": "그 줄을 하단 행동 영역 안 [그대로 진행] 가까이로 옮기거나 door-picked 의 door-check-notice 와 같은 자리 · 모양으로 맞춘다",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-165",
+      "at": "measure-request.estimate",
+      "where": "가격대 바로 아래 범위 안내 둘째 줄 (estimate-unsure 도 같은 줄)",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "writing:원칙5"
+      ],
+      "observation": "합친 안내 '철거 · 전기 · 천장 보강 등 추가 작업은 실측 뒤 견적에 따로 표시해요' 가 2줄로 꺾이며 '추가 / 작업은' 한 묶음이 두 줄로 갈린다(캡처 measure-request--estimate.png · estimate-unsure.png). 둘째 p 높이 37.6 · 글자 14px(2줄) — 측정: design/04-build/evidence/rv-165--measure-request--estimate--audit.json. §24.8 rv-162 '최대 2줄' 안이라 길이는 허용, 줄바꿈 자리만 문제",
+      "suggestion": "ux-writer 가 1줄에 드는 길이로 줄이거나(예: '철거 · 전기 · 천장 보강은 실측 뒤 견적에 따로 표시해요'), prototype-builder 가 text-wrap balance · 어절 단위 줄바꿈(word-break keep-all)으로 묶음이 갈리지 않게",
+      "owner": "ux-writer",
+      "status": "open"
+    },
+    {
+      "id": "rv-167",
+      "at": "deposit.default",
+      "where": "보관금 줄 왼쪽 도어 이름 (my-orders 진행 중 · 끝난 주문 줄 이름도 같음 — 코드로 판정, 이번 라운드 캡처 안 엶)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "writing:원칙6",
+        "usability:예측가능성"
+      ],
+      "observation": "src/screens/deposit/index.tsx 108 줄 · my-orders/index.tsx 161 · 172 · 210 줄이 doorName(이름만)을 쓴다. design-rules §24.8 rv-161 은 '같은 문은 어디서나 {title}({alias})' 이고 이름만 쓰는 좁은 칸을 홈 도어 그리드 칸 · selected-door-chip 둘로 한정한다. deposit 줄 · my-orders 줄은 이 목록에 없고 칸 짜임도 그리드 칸 · 칩이 아니라 가로 줄(왼쪽 이름 · 오른쪽 금액 / 사진 56 + 이름)이라 규칙상 괄호 표기 대상이다. 같은 주문의 주문 상세는 괄호 표기라 목록 ↔ 상세 표기가 다르다. 실제 줄 폭에서 괄호 표기가 1줄에 드는지는 이번에 재지 않아 판정 못 함",
+      "suggestion": "rules-builder 가 deposit · my-orders 줄을 §24.8 좁은 칸 목록에 넣을지(이름만 유지) 정하거나, 넣지 않으면 prototype-builder 가 door-type-with-alias 로 바꾸고 360 폭 줄바꿈을 measure",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-168",
+      "at": "door-detail.default",
+      "where": "맨 위 아이콘 아래 안내 글자 ↔ 이름 카드 사이",
+      "dimension": "density",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:C",
+        "law:근접의 법칙"
+      ],
+      "observation": "안내 '눌러서 열어 보기' 아래 끝(y 263)과 이름 카드 위 끝(y 275) 사이가 12 — design-rules §25.1 순서 2 의 '안내 글자와 --seed-dimension-x4(16) 이상' 보다 4 좁다. 흰 카드 경계가 있어 부제로 잘못 읽히지는 않지만 아이콘 묶음과 카드 사이가 카드끼리 간격(12)과 같아 맨 위 묶음이 따로 떨어진 머리 구역으로 덜 읽힌다 — 측정: design/04-build/evidence/rv-168--door-detail--default--audit.json / r45: 안내 글자 아래 끝 y 263(244+19) ↔ 이름 카드 위 끝 y 291 = 28 로 규칙(16 이상)을 넘는다. 캡처에서도 아이콘 묶음이 머리 구역으로 따로 읽힌다 — 측정: design/04-build/evidence/rv-168--door-detail--default--audit.json",
+      "suggestion": "아이콘 묶음 아래 여백을 --seed-dimension-x4 이상으로 (§25.1 순서 2)",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-169",
+      "at": "door-detail.default",
+      "where": "설치 조건 카드 안 위에서 본 모습 그림",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:M",
+        "ui-detail:J",
+        "usability:이해가능성"
+      ],
+      "observation": "그림 칸은 폭 318 · 높이 128(y 988~1116)인데 실제로 그려진 것은 y 1054~1084 의 약 30 높이뿐이다 — 위 66 · 아래 32 가 빈 흰 면. 문짝은 높이 7.9 · 필요한 자리 표시 높이 12.9 로 가늘어, 캡처에서는 회색 막대 둘과 가는 점선 상자로만 보이고 무엇이 벽 · 문 · 필요한 자리인지 그림만으로 알기 어렵다(그림 안 글자 없음 규칙 §25.6). 바로 아래 확인 줄 '문이 밀려 열릴 옆벽이 필요해요' 가 뜻을 대신 전해 과업은 막지 않는다 — 측정: design/04-build/evidence/rv-169--door-detail--default--audit.json / r45: 2D 도식을 3D 일러스트(ImageFrame 3:2)로 교체. 그림 칸 318×212 를 그림이 거의 가득 채워 빈 면이 사라졌고, 벽 · 레일 · 유리문 · 바닥 판 · 문이 머무는 자리(초록 점선)가 그림만으로 구분된다 — 측정: design/04-build/evidence/rv-169--door-detail--default--audit.json. 다만 이름표와 그림 시점이 맞지 않는 점은 rv-179 로 따로 둔다",
+      "suggestion": "viewBox 높이를 그려지는 범위에 맞게 줄이거나(빈 위쪽 제거) 문짝 · 자리 표시를 굵게 키운다. 그림 아래 작은 범례(벽 · 문 · 필요한 자리) 허용 여부는 rules-builder 가 §25.6 에서 정한다",
+      "owner": "rules-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-170",
+      "at": "door-detail.default",
+      "where": "이 문 시공 사례 카드",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "prd",
+        "ui-detail:M"
+      ],
+      "observation": "원슬라이딩(목업 기본 문) 사례 카드가 1장(폭 160)뿐이라 목록 폭 358 의 오른쪽 절반이 비고, 계약의 '카드 2~3장 · 다음 카드가 일부 보여 넘길 수 있음을 알림'(screens.json door-detail · design-rules §25.5)을 기본 화면에서 확인할 수 없다. seed-map 요소 door-cases-scroll 의 data-testid 도 목록에 없다(측정 선택자 0개) — 측정: design/04-build/evidence/rv-170--door-detail--default--audit.json / r45: 사례 1장이면 door-case-single(폭 318, 블록 폭 가득)로 그려 오른쪽 빈 절반이 없어졌다. 2장 이상은 door-cases-scroll(코드 src/screens/door-detail/index.tsx 229 줄) — design-rules §25.8 (4) rv-170 대로 — 측정: design/04-build/evidence/rv-170--door-detail--default--audit.json",
+      "suggestion": "목업 사례를 원슬라이딩에도 2~3장 채우고 가로 목록에 data-testid=door-cases-scroll 을 단다",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-171",
+      "at": "door-detail.loading",
+      "where": "맨 위 스켈레톤 카드",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:E",
+        "usability:예측가능성"
+      ],
+      "observation": "loading 은 아이콘 자리 · 이름 · 설명을 흰 카드 하나(높이 240)에 담는데, default 는 아이콘을 카드 없이 화면 바탕 위에 두고 이름은 따로 흰 카드에 있다(§25.1 순서 1). 불러온 뒤 맨 위 모양이 바뀌어 보인다 — 측정: design/04-build/evidence/rv-171--door-detail--loading--audit.json · design/04-build/evidence/rv-176--door-detail--default--audit.json / r45: loading 아이콘 스켈레톤 160×160 이 카드 밖 바탕 위 가운데(x 115), 그 아래 이름 카드 스켈레톤(높이 100)이 따로 있어 default 의 맨 위 모양과 같다 — 측정: design/04-build/evidence/rv-171--door-detail--loading--audit.json",
+      "suggestion": "스켈레톤도 아이콘 자리를 카드 밖 바탕 위에, 이름 · 설명은 별도 카드로",
+      "owner": "prototype-builder",
+      "status": "resolved"
+    },
+    {
+      "id": "rv-178",
+      "at": "door-detail.default",
+      "where": "설치 조건 첫 줄 라벨 '열릴 자리'",
+      "dimension": "readability",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:G",
+        "ui-detail:C"
+      ],
+      "observation": "라벨 열 폭 64 안에 선 아이콘(20)+간격이 들어가 '열릴 자리' 가 '열릴 / 자리' 두 줄로 꺾인다(dt 높이 44, 다른 두 줄 '바닥' · '공사' 는 22). 그 줄만 높아져 3줄 간격이 고르지 않고 값 '옆벽 앞, 문이 머물 자리' 는 첫 줄에만 붙는다. 빌더 자체 확인 메모와 같은 현상 — 측정: design/04-build/evidence/rv-178--door-detail--default--audit.json",
+      "suggestion": "rules-builder 가 라벨 열 폭을 아이콘 포함으로 늘리거나(--seed-dimension-x16 → 더 넓게), 라벨을 한 단어로 줄이도록 ux-writer 에 요청(예: '자리'). 다른 문 9종 라벨도 같은 폭에서 1줄인지 measure",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-179",
+      "at": "door-detail.default",
+      "where": "설치 조건 카드 안 이름표 '위에서 본 모습' 과 그 아래 3D 그림",
+      "dimension": "usability",
+      "severity": "Minor",
+      "tags": [
+        "usability:이해가능성",
+        "ui-detail:M"
+      ],
+      "observation": "이름표는 '위에서 본 모습' 인데 그림은 바로 위가 아니라 앞-위 비스듬한 시점(벽 앞면 · 유리문이 정면에 보임)이고, 맨 위 머리 아이콘과 거의 같은 각도 · 같은 문 그림이라 두 그림이 반복돼 보인다. 바닥 판 위 초록 점선(문이 머물 자리)이 새 정보지만 그림 높이 212 중 작은 띠라 눈이 먼저 가지 않는다. 아래 확인 줄이 뜻을 전해 과업은 막지 않는다 — 크기 측정: design/04-build/evidence/rv-169--door-detail--default--audit.json",
+      "suggestion": "이름표를 그림 시점에 맞게 바꾸거나(ux-writer · 예: '설치된 모습' · '필요한 자리'), 그림을 실제 위에서 본 시점으로 바꾸고 필요한 자리 표시를 더 크게(rules-builder). 어느 쪽인지는 rules-builder 가 §25.8 (1) 에서 정함",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-180",
+      "at": "measure-request.step-sidewall",
+      "where": "선택지 목록 맨 아래 '모르겠어요' 칸 (step-ceiling 도 같음)",
+      "dimension": "consistency",
+      "severity": "Minor",
+      "tags": [
+        "ui-detail:D",
+        "usability:일관성"
+      ],
+      "observation": "그림 있는 칸은 그림 96 폭 뒤에서 제목이 시작하는데, '모르겠어요' 칸은 56 아이콘 뒤에서 시작해 제목 글자 시작 x 가 같은 목록 안에서 어긋난다 — 양쪽 다 있어요 제목 x 140 · 모르겠어요 제목 x 100 · 아이콘 56×56 vs 그림 96×74.7 — 측정: design/04-build/evidence/rv-180--measure-request--step-sidewall--audit.json",
+      "suggestion": "그림 있는 질문(옆벽 · 천장)에서는 모르겠어요 아이콘을 96 그림 칸 안 가운데에 두어 제목 시작선을 맞춘다 (도어 종류 단계의 모르겠어요는 그대로) — §26.3 표에 한 줄 추가",
+      "owner": "rules-builder",
+      "status": "open"
+    },
+    {
+      "id": "rv-181",
+      "at": "measure-request.step-width",
+      "where": "360×640 화면 · 폭 재는 법 카드 아래 첫 선택지(1.2m 이하) — 하단 [다음] 바 뒤",
+      "dimension": "hierarchy",
+      "severity": "Major",
+      "tags": [
+        "usability:효율성",
+        "ui-detail:M",
+        "prd"
+      ],
+      "observation": "높이 640 화면에서 첫 선택지 위치가 545~620(화면 높이 640, design/04-build/evidence/r26--question-3d--measure.json)인데, 하단 고정 [다음] 영역이 화면 아래쪽을 덮어 첫 칸이 거의 다 가려진다(캡처 design/04-build/evidence/r26--step-width--360x640.png — 첫 칸 윗부분만 조금 보이고 제목 1.2m 이하는 안 보임). 390×844 에서는 첫 칸 아래 663.7 이 [다음] 버튼 위 776 보다 위라 보인다 — 측정: design/04-build/evidence/rv-181--measure-request--step-width--audit.json. 빌더 기록의 '모두 화면 안' 은 하단 바를 빼고 센 값이다. §26.1 · §26.4-3 의 '360×640 첫 화면에서 선택지 첫 칸이 보임' 을 못 채운다",
+      "suggestion": "§26.1 대로 타일을 줄이지 말고 사용자에게 보고 → 선택지: 640 이하에서 그림 최대 높이를 더 낮춤 · 캡션을 그림 안 alt 로만 두고 숨김 · 부제 2줄을 1줄로(ux-writer). 판정은 360×640 에서 첫 칸 아래 < [다음] 영역 위 를 measure 로",
+      "owner": "rules-builder",
+      "status": "open"
+    }
+  ],
+  "verdict": "FAIL",
+  "notes": "라운드 46 (질문 그림 3D화 §26) — 범위 좁힘: measure-request.step-width · step-sidewall · step-ceiling + 회귀 door-recommended · door-detail.default. 그 밖의 화면은 r45 판정을 그대로 옮김(이번 변경은 measure-request 질문 그림과 SelectTile figure 칸만). 3D 그림 6종은 그림만으로 뜻이 구분됨(옆벽: 초록 점선 바닥으로 양쪽/한쪽 벽 길이 · 거의 없음은 문 옆이 바로 꺾인 모서리 / 천장: 석고 판 위 빈 공간 · 회색 콘크리트 판 · 단 진 우물천장), 폭 재는 법은 문틀 안쪽 양방향 화살표. 360 폭 기준 글 2줄(sidewall.one.hint · ceiling.recess-molding.hint)은 §26.4-2 허용 범위이고 타일 높이 91 로 같은 질문 안에서 흔들리지 않음(r26 증거) — 지적 아님, ux-writer 단축 요청은 열린 채. 그림 칸 96 · 글 영역은 390 에서 6개 모두 한 줄. 회귀 2장은 변경 없음(rv-178 · 179 Minor 유지). step-width 전체 페이지 캡처에서 [다음] 바가 목록 가운데 찍히는 것은 고정 바의 전체 페이지 캡처 모양이라 지적하지 않음."
+}

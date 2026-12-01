@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-113",
+  "phase": "after",
+  "screen": "completion-review",
+  "state": "review",
+  "overlay": null,
+  "url": "/completion-review?state=review",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:c048c8bfbde677fdb643c8949246baec0c68a62a013afd6a0addc45bb802f49e",
+  "measuredAt": "2026-11-09T04:13:55.844Z",
+  "screenshot": "design/04-build/evidence/rv-113--completion-review--review--after.png",
+  "elements": [
+    {
+      "selector": ".celebrate > img",
+      "index": 0,
+      "tag": "img.hero__icon3d",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 163,
+        "y": 64,
+        "width": 64,
+        "height": 64
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.hero__icon3d",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 169,
+            "y": 96
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 159,
+            "y": 96
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

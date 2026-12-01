@@ -1,0 +1,4938 @@
+{
+  "schemaVersion": 1,
+  "screens": {
+    "measure-request": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H",
+        "L"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "섹션 사이 = 흰 카드 사이 간격 x3 (카드 안쪽 위아래 x6)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 좌우 x4 · 카드 안쪽 좌우 x5 · 상단 가운데 블록 좌우 x6. 모든 카드의 안쪽 시작선은 같다"
+        },
+        "exceptions": [
+          {
+            "element": "상단 가운데 블록 · 하단 행동 영역(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Flex": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "QuestionProgress": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "segment-bar",
+              "value": "--seed-dimension-x1_5",
+              "source": "custom-spec"
+            }
+          },
+          "spacing": {
+            "segGap": {
+              "value": "--seed-dimension-x1_5",
+              "source": "custom-spec"
+            },
+            "side": {
+              "value": "--seed-dimension-x4",
+              "source": "custom-spec"
+            },
+            "top": {
+              "value": "--seed-dimension-x2",
+              "source": "custom-spec"
+            },
+            "barToHeader": {
+              "value": "--seed-dimension-x7",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "SelectTile": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "title",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-medium"
+            },
+            "2": {
+              "slot": "alias-line",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:G"
+            },
+            "3": {
+              "slot": "description",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "padding": {
+              "value": "--seed-dimension-x4",
+              "source": "custom-spec"
+            },
+            "iconToText": {
+              "value": "--seed-dimension-x2_5",
+              "source": "ui-detail:B"
+            },
+            "titleToDesc": {
+              "value": "--seed-dimension-x0_5",
+              "source": "ui-detail:B"
+            },
+            "tileGap": {
+              "value": "--seed-dimension-x2_5",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "ImageFrame": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "AttachmentInput": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "List": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "DatePicker": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Chip": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Snackbar": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "B안: 섹션을 연회색 바탕 위 흰 카드(모서리 r6 · 안쪽 위아래 x6 · 좌우 x5)로 나누고 카드 사이 x3, 카드 바깥 좌우 x4. ui-detail C 의 섹션 간격(48) · 좌우 gutter 한 번 선언 룰을 카드 간격 · 카드 안쪽 여백으로 대신한다",
+          "value": "--seed-radius-r6 · --seed-dimension-x6 · --seed-dimension-x5 · --seed-dimension-x3 · --seed-dimension-x4",
+          "reason": "사용자가 B안을 선택함(direction.md). 카드 안 좌우 x5 · 바깥 x4 는 시안 검수 3회차를 통과한 값",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "글자 단계 사다리: 큰 제목 t10 → 섹션 제목 t7 → 안내 한 줄 t6 → 본문 · 행 · 선택 타일 제목 t5 → 보조 t4. t3 는 주문번호 같은 부가 정보에만",
+          "value": "--seed-font-size-t10 · t7 · t6 · t5 · t4",
+          "reason": "시안 검수 pv-03 반영(행 라벨 · 값 한 단계 확대). 카탈로그 룰 A 는 단계 수만 정하고 px 은 정하지 않음",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A"
+        },
+        {
+          "decision": "하단 행동 영역: 화면 아래 sticky 흰 면 + 위 모서리 r6 · 안쪽 좌우 x5 · 위 x4 · 아래 x4 + 안전 영역, 위 구분선 없음. 480 초과 폭에서도 콘텐츠와 같은 폭",
+          "value": "--seed-color-bg-layer-default",
+          "reason": "주 버튼 자리를 하나로 맞추고(rv-23) 비활성 버튼이 바탕에 묻히지 않게 한다(rv-02). B안은 카드 면과 같은 흰색 + 위 모서리 r6",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "B안 상단은 가운데 정렬 한 블록이다 (정렬 기준을 가운데 하나로 — pv-07). 본문 카드는 카드 안에서 왼쪽 정렬이다",
+          "value": "--seed-dimension-x6 · --seed-dimension-x8",
+          "reason": "사용자가 B안을 선택함. ui-detail D(왼쪽 한 선) 와 달리 상단 블록만 가운데 — 상단 블록 안에서는 한 가지 정렬만 쓴다",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "비활성 주 버튼 = 회색 면 + 1px 안쪽 선 + 한 단계 진한 글자, 흰 하단 행동 영역(위 모서리 r6)에 담는다",
+          "value": "--seed-color-stroke-neutral-weak",
+          "reason": "bg-disabled 와 bg-layer-basement 가 같은 값이라 B안 연회색 바탕에서 면만으로는 모양이 사라진다 — 선과 한 단계 진한 글자로 버튼 모양을 살린다 (수정 rv-02 유지). 카탈로그에 비활성 면 대비 기준이 없어 사용자 확인",
+          "needsUserConfirm": true,
+          "source": "ui-detail:L"
+        },
+        {
+          "decision": "선택 타일 아이콘 = 고정 칸 72×72(object-fit contain) · 칸 왼쪽 끝 = 제목 글 시작선(타일 안쪽 좌 x4) · 칸 위 여백 = 타일 안쪽 좌우 값(x4) · 라디오 = 아이콘 칸 위쪽과 같은 높이 선 · 오른쪽 x4 · 가로형(모르겠어요)도 같은 72 칸. 아이콘별 왼쪽 보정(shift) 폐기",
+          "reason": "사용자 피드백(여백 · 기준선 · 크기 통일) — PNG 는 코디네이터가 같은 정사각 캔버스 · 같은 시각 크기로 정규화 (design-rules §14)"
+        },
+        {
+          "decision": "3D 아이콘 PNG 보이는 크기 기준값 — 256 캔버스 · 몸체 큰 변 224 · 가운데 맞춤, 코드 보정 없음 (rv-62)",
+          "reason": "카탈로그 D(정렬) · M(아이콘)을 PNG 정규화에 적용한 프로젝트 규칙 — design-rules §14. 전 앱 아이콘에 공통"
+        },
+        {
+          "decision": "out-of-area-applied = 예외 머리글 아래 그린 체크 + 한 줄(applied-notice, Callout 아님 · 면 없음) · 주 버튼 [주소 다시 입력] brandSolid large · 비활성 [알림 신청 완료] 없음",
+          "reason": "ui-16 · 성공을 막힌 버튼으로 보이지 않게 (usability:피드백)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:L",
+          "value": "--seed-color-fg-positive-contrast"
+        },
+        {
+          "decision": "도어 타일 보충 줄 = t4 fg-neutral 중간 굵기, 설명 = t4 fg-neutral-muted 보통, 보충 ↔ 설명 간격 x1",
+          "reason": "ui-29 · 세 줄이 한 문단으로 읽히지 않게(ui-detail:A · B)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A",
+          "value": "--seed-dimension-x1"
+        },
+        {
+          "decision": "달력: 요일 fg-neutral-muted · 고를 수 있는 날짜 fg-neutral · 지난 날짜 fg-neutral-subtle(취소선 없음) · 오늘 = 숫자 아래 점 x1(원 없음)",
+          "reason": "ui-21 · 비선택 요일 3.42:1 AA 미달 · 오늘이 선택됨처럼 보임",
+          "needsUserConfirm": false,
+          "source": "ui-detail:L",
+          "value": "--seed-color-fg-neutral-muted"
+        },
+        {
+          "decision": "도어 타일 설명 칸을 2줄 높이 최소값으로 고정(min-height) — 설명이 1줄이어도 칸 높이 · 시작선이 같다",
+          "value": "--seed-line-height-t4 · --seed-dimension-x0_5 · --seed-dimension-x1",
+          "reason": "카탈로그에 선택 타일 칸 짜임 룰 없음 — 사용자 캡처 지적(줄마다 칸 높이 · 설명 시작선 다름)",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "residence-tile(주소 단계 거주 형태, 2열 하나 고르기): 높이 40, 라벨 t4(선택 시 bold) 한 줄, 체크는 글자 옆 그대로. 누르는 영역 40 이상",
+          "value": "--seed-dimension-x10 · --seed-font-size-t4 · --seed-font-weight-bold · --seed-dimension-x2 · --seed-dimension-x4",
+          "reason": "사용자 요청(라운드 19: 하나 고르기 옵션 칸 40 을 세 곳 모두 적용). 360 폭 계산: 카드 안 288 − 칸 사이 x2(8) = 280 ÷ 2 = 칸 140. 안쪽 좌우 x2 뺀 글 자리 124 − 체크 16 − 간격 4 = 104. 가장 긴 「아파트」 한글 3자 ≈ 3em × t4(14) ≈ 42 ≤ 104 → 선택 전후 모두 한 줄(여유 62). 체크를 모서리로 빼지 않는다",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "[이 문 사례 보기](view-door-cases) = ActionButton ghost medium · 보조색 · 질문 제목 아래·도어 종류 그리드 위 가운데 · 그리드와 아래 x3 · 글자 끝에 작은 › 화살표(IcChevron 인라인 SVG, Icon svg · size x4 — 누를 수 있다는 단서, 글자 아님) · 누름 영역 세로 x10 이상",
+          "reason": "새 라운드 door-picked — F 주 행동 우세: [다음]보다 작고 약한 글자 행동 · H 정보/조작 구분: 글자 모양 행동이라 카드(고르는 면)와 구분",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F",
+          "value": "--seed-dimension-x3"
+        },
+        {
+          "decision": "실측비 안내 블록 높이 상한 x32(128) · 제목 1줄 + 본문 t4 3줄 이내",
+          "value": "--seed-dimension-x16 두 칸(128)",
+          "reason": "첫 화면 높이 예산 — 카탈로그에 높이 상한 룰 없음. 시안에서 390x844 첫 화면 안에 든 것을 확인(블록 약 96~110)",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "360×640 에서 실측비 블록이 첫 화면 밖이어도 허용(버튼은 sticky 로 첫 화면 안)",
+          "value": "--seed-dimension-x4",
+          "reason": "640 높이에서는 가격대 + 요약 카드만으로 첫 화면이 찬다. 블록은 §21.1 높이 상한 128 유지, 끝 여백으로 가려짐만 막는다. 조건: 이후 단계(confirm-fee-note · 실측비 결제 화면 요약 · 취소/환불 표, 모두 기존 요소)에서 실측비 30,000원과 환불 규칙을 다시 보여 준다 (pv-62)",
+          "needsUserConfirm": true,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "schedule 진입 시 첫 선택 가능 주로 스크롤 위치를 한 번 맞춤(압축으로도 안 보일 때만)",
+          "reason": "달력 압축만으로 첫 화면 날짜가 보이지 않을 수 있어 보조 수단",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "estimate 에 옆벽 · 천장 한 행 + 안내 최대 2줄을 더하면 390x844 문서 높이가 21.1 예산을 넘을 수 있다",
+          "value": "--seed-dimension-x3",
+          "reason": "구현 뒤 measure 로 확인 - 넘으면 실측비 블록은 접힌 아래로 밀리고 [실측 예약하기]는 sticky 로 남는다(22.2 와 같은 처리)",
+          "needsUserConfirm": true,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "회색(어려움) 도어 카드: 흰 면 + 옅은 점선 테두리 + 이유 줄 fg-warning-contrast(빨강 아님) - 고를 수 있음 (24.8 · rv-155, 바탕과 같은 회색 면은 폐기)",
+          "value": "--seed-color-bg-layer-default · --seed-color-stroke-neutral-muted · --seed-color-fg-warning-contrast",
+          "reason": "눌러도 안 되는 비활성처럼 보이면 안 된다(ui-16). 모양만으로 구분되는지는 시안이 없어 구현 캡처로 처음 확인",
+          "needsUserConfirm": true,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "옆벽 · 천장 그림 선택지는 3D 일러스트 이미지(public/assets/3d-icon-gpt/question/{id}.png, 288x224 투명 9:7)를 SEED ImageFrame 으로 보인다(2026-11-13 개정 — 2D 선 그림 SVG 폐기, design-rules §26)",
+          "value": "--seed-dimension-x16 (칸 가로 x16*1.5 = 96, 세로 9:7 ≈ 75)",
+          "reason": "사용자 요청: 2D 그래픽이 단순해 직관성이 떨어짐. 3D 가 읽히는지는 구현 캡처 뒤 확인",
+          "needsUserConfirm": false,
+          "source": "prd"
+        }
+      ],
+      "questionTitle": {
+        "slot": "question-title",
+        "value": "--seed-font-size-t10",
+        "weight": "--seed-font-weight-bold",
+        "source": "ui-detail:A",
+        "alignment": "가운데 정렬 (머리글 한 블록 — 단계 글자 t5 진녹 굵게 → 질문 t10)",
+        "lineBreak": {
+          "rule": "질문은 text-wrap: balance, 어절 단위 두 줄 — '어떤 종류의 중문을 / 달고 싶으세요?' 처럼 마지막 한두 글자만 넘어가지 않게",
+          "source": "ui-detail:G"
+        }
+      },
+      "optionTiles": {
+        "component": "SelectTile (Custom)",
+        "layout": "2열 큰 선택 타일 · 마지막 '모르겠어요' 칸은 2열 전체 폭(wide)",
+        "tileGap": {
+          "value": "--seed-dimension-x2_5",
+          "source": "custom-spec"
+        },
+        "iconSize": {
+          "value": "88 (choice) · 56 (wide) — 고정 크기",
+          "source": "ui-detail:D"
+        },
+        "iconSource": {
+          "value": "public/assets/3d-blender/door-types/*.png (모르겠어요 = unknown.png — 도어 프레임 + 진녹 물음표, 코디네이터가 다시 렌더링해 교체함)",
+          "source": "prd"
+        },
+        "radioPlace": {
+          "value": "모든 칸 오른쪽 위 x4 같은 자리",
+          "source": "ui-detail:D"
+        },
+        "noDescriptionRows": {
+          "value": "wide 칸처럼 설명이 없는 칸은 제목을 아이콘과 같은 세로 가운데에 둔다 (pv-14 일반 규칙)",
+          "source": "ui-detail:D"
+        },
+        "noAliasLine": {
+          "value": "(폐기 — §20.11) 8칸 모두 별칭 · 설명이 있고 빈 줄 숨김 · 짝 칸 자리 분기가 없다",
+          "source": "ui-detail:B"
+        },
+        "aliasLine": {
+          "value": "제목의 괄호 보충은 제목 아래 보조 줄 t4 보조색 (pv-11)",
+          "source": "ui-detail:G"
+        },
+        "selected": {
+          "value": "면 bg-positive-weak + 안쪽 2px stroke-positive-solid + 제목 굵게 — 선택 = 그린 한 가지",
+          "source": "ui-detail:L"
+        },
+        "source": "ui-detail:H",
+        "fixedComposition": {
+          "value": "choice 8칸 짜임 고정 — 아이콘 72 → 이름 1줄(--seed-line-height-t5) → 별칭 1줄(--seed-line-height-t4) → 설명 2줄 최소 높이(calc(--seed-line-height-t4 * 2)). 8칸 모두 같은 높이 · 같은 시작선. 「모르겠어요」(wide)만 가로 한 칸 예외",
+          "source": "ui-detail:B",
+          "note": "design-rules §20.11 — pv-15 · pv-21 폐기"
+        }
+      },
+      "exceptionHeader": {
+        "note": "예외 화면 머리글 — SEED VStack + Box(아이콘 타일) + Text. 새 Custom 아님. 순서: 앱 바 → 아이콘 → 큰 제목 → (카드 바깥 Callout = 할 일) → 하단 행동 영역 · 적용: error · out-of-area · 요소 이름 exception-header · exception-icon · exception-title · (error-callout|out-of-area-notice|pay-error-callout|expired-callout) (rv-37)",
+        "hierarchy": {
+          "1": {
+            "slot": "exception-title",
+            "value": "--seed-font-size-t10",
+            "source": "ui-detail:A",
+            "weight": "--seed-font-weight-bold"
+          },
+          "2": {
+            "slot": "callout-guide",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A",
+            "note": "요소 이름: error-callout (measure-request.out-of-area = out-of-area-notice · measure-payment.error = pay-error-callout · quote-checkout.expired = expired-callout) — 할 일 안내만"
+          }
+        },
+        "iconTile": {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "order-detail 상태 머리글 아이콘 타일과 같은 크기 · 모서리 r5 · 면 bg-positive-weak"
+        },
+        "spacing": {
+          "blockGap": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "headerToCallout": {
+            "value": "--seed-dimension-x5",
+            "source": "ui-detail:B"
+          }
+        },
+        "lineBreak": {
+          "rule": "큰 제목 text-wrap: balance · 두 줄까지 · word-break keep-all",
+          "source": "ui-detail:G"
+        }
+      },
+      "priceNote": {
+        "value": "Callout tone=neutral — 요약 카드(흰 면) 안 맨 끝. 회색 바탕 위 직접 배치 금지",
+        "source": "ui-detail:H",
+        "note": "estimate · confirm 두 상태 모두 같은 자리"
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16 + --seed-dimension-x2",
+          "source": "custom-spec",
+          "note": "3d-icon-gpt/doors/*.png · place-*.png · existing-*.png · 선택 타일 아이콘 칸 72 (계산값 x16+x2)"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "out-of-area · out-of-area-applied: status/out-of-area-green.png(지도 + 노랑 핀) 96 (= calc(x16 * 1.5), 면 없음) — 예외 머리글"
+        }
+      ],
+      "stateNotes": {
+        "door-picked": {
+          "value": "질문 제목 아래 · 도어 종류 그리드(+ 모르겠어요) 위 가운데 보조 글자 행동 [이 문 사례 보기] — ghost medium 보조색, 하단 [다음](brandSolid large)이 계속 주 행동. 모르겠어요를 고르면 그리지 않음",
+          "source": "prd"
+        },
+        "step-place": {
+          "value": "질문 단계 공통 짜임(제목 → 선택 타일 → 하단 [다음]). 선택 타일 2열 choice · 모르겠어요 wide — §20.11 칸 구성 고정 그대로",
+          "source": "ui-detail:D"
+        },
+        "step-width": {
+          "value": "질문 제목 바로 아래 폭 재는 법 카드(3D 그림 width-guide.png 카드 폭 가득 3:2 + 캡션 t4 보조색) → 구간 타일 한 줄에 하나(wide · 제목 t5 medium + 기준 글 t4 보조색 1줄) → 모르겠어요. 그림이 첫 화면 위쪽에 보이되 선택지 첫 칸이 첫 화면에 남게 그림 높이 = 카드 폭 x 2/3 (높이 640 이하는 최대 x16*1.5=96 · rv-181)",
+          "source": "prd"
+        },
+        "step-existing": {
+          "value": "있어요 · 없어요 choice 2칸 + 모르겠어요 wide. existing-yes 갈색 문 예외(§20.23.1)",
+          "source": "ds-spec"
+        },
+        "step-address": {
+          "value": "TextField 둘(도로명 검색 · 상세) → 주거 형태 타일. 입력칸 사이 x3",
+          "source": "ds-spec"
+        },
+        "step-extra": {
+          "value": "사진 칸 + 요청사항 Textarea, 둘 다 선택 입력 — 비워도 [다음]이 활성",
+          "source": "prd"
+        },
+        "estimate-height-budget": {
+          "value": "돈 이야기는 [실측 예약하기] 바로 위. 하단 행동 영역(버튼)은 sticky 라 항상 보이고, 390x844 에서 가격대 카드 + 답 요약 + 실측비 안내 블록(높이 x32 이하)이 모두 첫 화면 안에 든다(시안 측정: 문서 높이 = 뷰포트 높이 844). 360x640 에서는 실측비 블록이 접힌 아래에 놓여도 버튼은 보이므로, 블록 줄 수를 늘리지 않는다(제목 1줄 + 본문 2~3줄)",
+          "source": "ui-detail:F"
+        },
+        "price-scope-note": {
+          "value": "가격대(t9 굵게) 바로 아래 t4 보조색 2줄 이내, 가운데 정렬 balance. 가격대보다 작고 약하게 — 같은 정보를 두 번 강조하지 않는다",
+          "source": "ui-detail:H"
+        },
+        "estimate-unsure": {
+          "value": "가격대 카드 맨 위 warning 면 한 줄(unsure-reason-note) → 라벨 → 넓은 가격대. 가격대 글자 크기는 estimate 와 같다(넓어졌다고 키우지 않음)",
+          "source": "ui-detail:A"
+        },
+        "fee-note-same-shape": {
+          "value": "estimate 의 measure-fee-note 와 confirm 의 confirm-fee-note 는 같은 흰 카드(안쪽 x4 · x5 · 제목 t5 굵게 + 본문 t4 보조색) — 같은 정보 = 같은 모양",
+          "source": "ui-detail:H"
+        },
+        "height-budget-360": {
+          "value": "estimate · estimate-unsure: 카드 안쪽 위아래 x6→x5 · 요약 행 x3→x2_5 · unsure 노트 아래 x2→x1 · 추가 본문 아래 여백 없음(행동 영역이 흐름 안 sticky · rv-150) · fee-deduct-note 는 블록 안 마지막 줄. 390×844 블록 전체가 버튼 위 · 360×640 은 블록이 첫 화면 밖이어도 되나 버튼 sticky · 끝까지 스크롤하면 블록이 버튼 위 (rv-143 · §22.2)",
+          "source": "ui-detail:F"
+        },
+        "line-break": {
+          "value": "설명 글 t4 는 keep-all(전역 기존) + text-wrap: balance · 문장은 마침표 단위로 자기 줄 · 수치 덩어리 nowrap (rv-144 · §22.3)",
+          "source": "ui-detail:G"
+        },
+        "step-width-small": {
+          "value": "높이 640 이하: 그림 80(calc(x16*1.25)) · 카드 안쪽 위아래 x4 · 캡션 한 줄 — §23.3",
+          "source": "ui-detail:M"
+        },
+        "schedule-small": {
+          "value": "높이 640 이하: 달력 행 x10 · 카드 안쪽 x4 · 제목 위/보조 아래 x4, 그래도 안 보이면 첫 선택 가능 주로 한 번 스크롤 — §23.4",
+          "source": "ui-detail:M"
+        },
+        "step-sidewall": {
+          "value": "질문 공통 짜임(제목 > 그림 선택지 wide 3개 + 모르겠어요 > [다음]). 그림 칸 72x56 · 제목 t5 medium + 기준 글 t4 보조색 1줄. mm 로 묻지 않고 문 폭 대비 그림으로 묻는다",
+          "source": "prd"
+        },
+        "step-ceiling": {
+          "value": "step-sidewall 과 같은 짜임 · 타일 3개 + 모르겠어요. 천장은 문 추천을 바꾸지 않고 예상 가격 안내만 바꾼다",
+          "source": "prd"
+        },
+        "step-wallwork": {
+          "value": "그림 없는 wide 3개(가능해요 · 어려워요 · 모르겠어요). 진행 표시는 천장 단계(4/6) 그대로 - 꼬리 질문",
+          "source": "prd"
+        },
+        "door-preselected": {
+          "value": "default(설치할 곳)와 같은 짜임 + 위쪽 고른 문 칩 selected-door-chip(진입 B)",
+          "source": "prd"
+        },
+        "selected-door-chip": {
+          "value": "앱 바 · 진행 막대 아래 가운데 한 줄. 누를 수 있으면 ActionChip small + > 아이콘, 정보 표시면 Badge neutral weak large(> 없음) - 조작과 정보를 모양으로 구분",
+          "source": "ui-detail:H",
+          "note": "진입 B 의 모든 질문 · 결과 단계에 같은 자리"
+        },
+        "door-recommended": {
+          "value": "질문 제목 > install-summary 한 줄(t4 보조색) > 도어 카드 그리드. 추천 Badge 는 아이콘 줄 오른쪽 아래 고정 자리, 회색 카드는 면 bg-neutral-weak + 설명 자리에 이유(fg-warning-contrast). 카드 크기 같음. 순서 추천 > 실측 확인 > 회색 > 모르겠어요",
+          "source": "prd"
+        },
+        "door-picked-notice": {
+          "value": "어려운 문을 고르면 [다음] 바로 위 Callout neutral 한 줄(door-check-notice). 막지 않는다",
+          "source": "ui-detail:F"
+        },
+        "door-fit-ok": {
+          "value": "결과 카드 한 장(문 아이콘 72 > 이름 t7 > Badge > 한 줄 t6 > 참고용 t4). 주 행동 [다음] 하나",
+          "source": "ui-detail:F"
+        },
+        "door-fit-hard": {
+          "value": "결과 카드 + 대안 문 wide 카드 2~3개(첫 대안 미리 선택). 주 행동 [이 문으로 바꾸기](brandSolid large) · 보조 글자 [그대로 진행](ghost medium)이 그 아래 - 주 행동 우세",
+          "source": "ui-detail:F"
+        },
+        "door-fit-unsure": {
+          "value": "door-fit-ok 와 같은 짜임, Badge tone=neutral(실측 때 확인해요) · 주 행동 [다음]",
+          "source": "prd"
+        },
+        "estimate-install-notes": {
+          "value": "옆벽 · 천장은 답 요약 카드 안 한 행으로 합치고, install-check-note · door-check-note · extra-work-note 는 같은 카드 마지막 줄(합쳐 최대 2줄). 가격대 · 실측비 블록 크기는 그대로",
+          "source": "ui-detail:F"
+        },
+        "exit-flow": {
+          "value": "앱 바 오른쪽 ✕(ActionButton ghost medium iconOnly · icons.tsx IcClose) — 뒤로가기와 같은 크기 · 누르는 영역 x12 · 같은 색(fg-neutral). aria-label 키 common/exit.close-aria. 확인 Dialog 는 §7 rv-47 세로 쌓기: 위 [홈으로](brandSolid large · 위험색 아님) · 아래 [계속하기](neutralWeak large). 제목 키 exit.dialog-title-price / -booking · 본문 exit.dialog-body",
+          "source": "prd"
+        },
+        "progress-two-sections": {
+          "value": "가격 알아보기 = 6칸 막대 + '6단계 중 N단계' · 실측 예약(step-address · schedule · step-extra) = 같은 QuestionProgress 3칸 + '실측 예약 · 3단계 중 N단계'(같은 t5Bold 진녹) · estimate 계열 · confirm · loading · out-of-area · error = 막대 없음",
+          "source": "prd"
+        }
+      }
+    },
+    "measure-payment": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "섹션 사이 = 흰 카드 사이 간격 x3 (카드 안쪽 위아래 x6)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 좌우 x4 · 카드 안쪽 좌우 x5 · 상단 가운데 블록 좌우 x6. 모든 카드의 안쪽 시작선은 같다"
+        },
+        "exceptions": [
+          {
+            "element": "상단 가운데 블록 · 하단 행동 영역(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Flex": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "AmountRows": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "total-row",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:H",
+              "weight": "--seed-font-weight-bold"
+            },
+            "2": {
+              "slot": "row",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-medium"
+            }
+          },
+          "spacing": {
+            "rowY": {
+              "value": "--seed-dimension-x3_5",
+              "source": "custom-spec"
+            },
+            "totalTop": {
+              "value": "--seed-dimension-x1",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "List": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "PayBar": {
+          "kind": "custom",
+          "spacing": {
+            "top": {
+              "value": "--seed-dimension-x4",
+              "source": "custom-spec"
+            },
+            "side": {
+              "value": "--seed-dimension-x5",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomSheet": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Checkbox": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Badge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "TextField": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ProgressCircle": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "SocialLoginButton": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "kakao-label",
+              "value": "--seed-font-weight-bold",
+              "source": "custom-spec"
+            },
+            "2": {
+              "slot": "other-label",
+              "value": "--seed-font-weight-medium",
+              "source": "ui-detail:F"
+            }
+          },
+          "spacing": {
+            "gap": {
+              "value": "--seed-dimension-x2_5",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "QuestionProgress": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "step-label",
+              "value": "--seed-font-size-t4",
+              "source": "custom-spec",
+              "weight": "--seed-font-weight-bold"
+            }
+          },
+          "spacing": {
+            "barGap": {
+              "value": "--seed-dimension-x1_5",
+              "source": "custom-spec"
+            }
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "B안: 섹션을 연회색 바탕 위 흰 카드(모서리 r6 · 안쪽 위아래 x6 · 좌우 x5)로 나누고 카드 사이 x3, 카드 바깥 좌우 x4. ui-detail C 의 섹션 간격(48) · 좌우 gutter 한 번 선언 룰을 카드 간격 · 카드 안쪽 여백으로 대신한다",
+          "value": "--seed-radius-r6 · --seed-dimension-x6 · --seed-dimension-x5 · --seed-dimension-x3 · --seed-dimension-x4",
+          "reason": "사용자가 B안을 선택함(direction.md). 카드 안 좌우 x5 · 바깥 x4 는 시안 검수 3회차를 통과한 값",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "글자 단계 사다리: 큰 제목 t10 → 섹션 제목 t7 → 안내 한 줄 t6 → 본문 · 행 · 선택 타일 제목 t5 → 보조 t4. t3 는 주문번호 같은 부가 정보에만",
+          "value": "--seed-font-size-t10 · t7 · t6 · t5 · t4",
+          "reason": "시안 검수 pv-03 반영(행 라벨 · 값 한 단계 확대). 카탈로그 룰 A 는 단계 수만 정하고 px 은 정하지 않음",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A"
+        },
+        {
+          "decision": "하단 행동 영역: 화면 아래 sticky 흰 면 + 위 모서리 r6 · 안쪽 좌우 x5 · 위 x4 · 아래 x4 + 안전 영역, 위 구분선 없음. 480 초과 폭에서도 콘텐츠와 같은 폭",
+          "value": "--seed-color-bg-layer-default",
+          "reason": "주 버튼 자리를 하나로 맞추고(rv-23) 비활성 버튼이 바탕에 묻히지 않게 한다(rv-02). B안은 카드 면과 같은 흰색 + 위 모서리 r6",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "비활성 주 버튼 = 회색 면 + 1px 안쪽 선 + 한 단계 진한 글자, 흰 하단 행동 영역(위 모서리 r6)에 담는다",
+          "value": "--seed-color-stroke-neutral-weak",
+          "reason": "bg-disabled 와 bg-layer-basement 가 같은 값이라 B안 연회색 바탕에서 면만으로는 모양이 사라진다 — 선과 한 단계 진한 글자로 버튼 모양을 살린다 (수정 rv-02 유지). 카탈로그에 비활성 면 대비 기준이 없어 사용자 확인",
+          "needsUserConfirm": true,
+          "source": "ui-detail:L"
+        },
+        {
+          "decision": "v3 가입 시트 공통화: 방식 버튼 = SocialLoginButton(카카오 노랑 주) · 시트 머리 단계 표시 signup-step-indicator · 이름 저장 중(name-saving)/실패(name-save-error) · 계정 연결 안내 · 휴대폰 동의 한 줄. 모든 로그인 · 가입 시트(login-start · measure-payment · my · my-orders)가 같은 컴포넌트",
+          "value": "design-rules §19",
+          "reason": "PRD v3 · screens.json v4 pc-41~48",
+          "needsUserConfirm": false,
+          "source": "prd"
+        },
+        {
+          "decision": "request-summary 값 묶음 nowrap · 가운뎃점은 앞 덩어리 끝 · fee-included 행 높이 x10(기존 x14)",
+          "reason": "ui-18 · ui-20 · §13 줄바꿈",
+          "needsUserConfirm": false,
+          "source": "ui-detail:G",
+          "value": "--seed-dimension-x10"
+        }
+      ],
+      "screenOrder": {
+        "value": "앱 바 → 결제 제한 시간 경고(Callout) → 카드[의뢰 요약 한 줄 · 실측비 금액 행 · 포함된 것] → 취소 규칙 카드(흰 카드 안 본문 글자 t5) → 하단 결제 바",
+        "source": "prd",
+        "note": "돈 · 취소 규칙은 결제 바 바로 위(prd §9). 첫 화면(390×844)에 제한 시간 · 취소 규칙이 들어와야 한다"
+      },
+      "exceptionHeader": {
+        "note": "예외 화면 머리글 — SEED VStack + Box(아이콘 타일) + Text. 새 Custom 아님. 순서: 앱 바 → 아이콘 → 큰 제목 → (카드 바깥 Callout = 할 일) → 하단 행동 영역 · 적용: error · 요소 이름 exception-header · exception-icon · exception-title · (error-callout|out-of-area-notice|pay-error-callout|expired-callout) (rv-37)",
+        "hierarchy": {
+          "1": {
+            "slot": "exception-title",
+            "value": "--seed-font-size-t10",
+            "source": "ui-detail:A",
+            "weight": "--seed-font-weight-bold"
+          },
+          "2": {
+            "slot": "callout-guide",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A",
+            "note": "요소 이름: error-callout (measure-request.out-of-area = out-of-area-notice · measure-payment.error = pay-error-callout · quote-checkout.expired = expired-callout) — 할 일 안내만"
+          }
+        },
+        "iconTile": {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "order-detail 상태 머리글 아이콘 타일과 같은 크기 · 모서리 r5 · 면 bg-positive-weak"
+        },
+        "spacing": {
+          "blockGap": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "headerToCallout": {
+            "value": "--seed-dimension-x5",
+            "source": "ui-detail:B"
+          }
+        },
+        "lineBreak": {
+          "rule": "큰 제목 text-wrap: balance · 두 줄까지 · word-break keep-all",
+          "source": "ui-detail:G"
+        }
+      },
+      "stateNotes": {
+        "wallet-insufficient": {
+          "value": "지갑 선택 + 잔액 부족: Callout warning(부족 금액 · 남은 시간(자동 취소 30분) · 할 일 — 이 화면에서 남은 시간을 말하는 유일한 곳) → 결제 수단 카드 → 하단 행동 영역 주 버튼 [지갑 충전하기](brandSolid) · 결제 버튼은 회색(§4 비활성 모양) · charge-sheet 는 부족 금액 이상 1만 원 단위를 미리 선택 · 시트 머리 아이콘 wallet-charge 64",
+          "source": "prd"
+        },
+        "payment-method-row": {
+          "value": "결제 수단 줄: 실측비 카드 안 구분선 뒤 한 줄 높이 x14 · 라벨 t4 보조색 · 현재 수단 t5 medium · [변경] neutralWeak xsmall(보이는 크기만 xsmall · 누르는 영역은 가로 · 세로 --seed-dimension-x10 이상, 줄 높이 x14 안에서 확보 — rv-65). 시트: BottomSheet + RadioGroup 2행(지갑 · 카드) + 주 버튼 [선택하기] brandSolid large 1개",
+          "source": "ui-detail:H"
+        },
+        "cancel-refund-table": {
+          "value": "'언제 · 얼마' 표 = AmountRows when-amount: 머리줄(t4 보조색) → 4행(왼쪽 언제 t5 · 오른쪽 얼마 t5 medium). 환불 없음 행만 fg-warning-contrast 굵게. 행 위아래 x3_5, 행 구분선 없음(표 머리줄 아래 1px stroke-neutral-subtle만). 결제 바 바로 위 카드",
+          "source": "ui-detail:K"
+        },
+        "measure-fee-why": {
+          "value": "fee-amount 바로 아래 t4 보조색 한 줄(돈 질문에 금액 옆에서 답함)",
+          "source": "ui-detail:A"
+        },
+        "request-summary-additions": {
+          "value": "request-summary 에 희망 일시 · 예상 가격대 두 줄 — 같은 라벨/값 짜임, 가격대를 크게 키우지 않음(큰 숫자는 결제 금액 한 곳)",
+          "source": "ui-detail:I"
+        },
+        "error": {
+          "value": "exception-header → Callout critical(이유 + 할 일) → no-charge-note(체크 + t5 medium fg-positive-contrast, 면 · 테두리 없음) → 하단 [다시 결제하기] brandSolid large + 바로 아래 가운데 [다른 결제 수단으로 결제] ghost medium(보조)",
+          "source": "ui-detail:F"
+        },
+        "wallet-insufficient-small": {
+          "value": "높이 640 이하: 하단 고정은 [지갑 충전하기] 하나, 비활성 결제 버튼 · 힌트는 결제 수단 카드 맨 아래로 — §23.6",
+          "source": "ui-detail:M"
+        }
+      }
+    },
+    "order-detail": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H",
+        "I",
+        "L"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "섹션 사이 = 흰 카드 사이 간격 x3 (카드 안쪽 위아래 x6)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 좌우 x4 · 카드 안쪽 좌우 x5 · 상단 가운데 블록 좌우 x6. 모든 카드의 안쪽 시작선은 같다"
+        },
+        "exceptions": [
+          {
+            "element": "상단 가운데 블록 · 하단 행동 영역(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Flex": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "VStack": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Badge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "StepProgress": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "phase-title",
+              "value": "--seed-font-size-t5",
+              "source": "custom-spec",
+              "weight": "--seed-font-weight-bold"
+            },
+            "2": {
+              "slot": "step-name",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:A"
+            },
+            "3": {
+              "slot": "step-name-current",
+              "value": "--seed-color-fg-positive-contrast",
+              "source": "ds-spec",
+              "weight": "--seed-font-weight-bold",
+              "note": "LQ-064 지금 단계 이름 = 그린(옛 fg-brand-contrast 폐기)"
+            }
+          },
+          "spacing": {
+            "titleToBars": {
+              "value": "--seed-dimension-x3_5",
+              "source": "custom-spec"
+            },
+            "barsToName": {
+              "value": "--seed-dimension-x2",
+              "source": "ui-detail:B"
+            },
+            "barGap": {
+              "value": "--seed-dimension-x1_5",
+              "source": "custom-spec"
+            },
+            "betweenPhases": {
+              "value": "--seed-dimension-x6",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "Grid": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "List": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "AmountRows": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "total-row",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:H",
+              "weight": "--seed-font-weight-bold"
+            },
+            "2": {
+              "slot": "row",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-medium"
+            }
+          },
+          "spacing": {
+            "rowY": {
+              "value": "--seed-dimension-x3_5",
+              "source": "custom-spec"
+            },
+            "totalTop": {
+              "value": "--seed-dimension-x1",
+              "source": "custom-spec"
+            },
+            "pairGap": {
+              "value": "--seed-dimension-x4",
+              "source": "ui-detail:B",
+              "note": "LQ-038 결제 내역 금액 행 + 상태 행 쌍 사이에만 (쌍 안은 rowY 그대로)"
+            }
+          }
+        },
+        "Dialog": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "MasterCard": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "name",
+              "value": "--seed-font-size-t6",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-bold"
+            },
+            "2": {
+              "slot": "rating-reviews",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:A"
+            },
+            "3": {
+              "slot": "safe-call-note",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "avatarToText": {
+              "value": "--seed-dimension-x4",
+              "source": "ui-detail:B"
+            },
+            "rowToButtons": {
+              "value": "--seed-dimension-x5",
+              "source": "ui-detail:B"
+            },
+            "buttonToButton": {
+              "value": "--seed-dimension-x2",
+              "source": "ui-detail:B"
+            },
+            "buttonsToNote": {
+              "value": "--seed-dimension-x4",
+              "source": "ui-detail:B"
+            }
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomSheet": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "DatePicker": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "InlineBanner": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "B안: 섹션을 연회색 바탕 위 흰 카드(모서리 r6 · 안쪽 위아래 x6 · 좌우 x5)로 나누고 카드 사이 x3, 카드 바깥 좌우 x4. ui-detail C 의 섹션 간격(48) · 좌우 gutter 한 번 선언 룰을 카드 간격 · 카드 안쪽 여백으로 대신한다",
+          "value": "--seed-radius-r6 · --seed-dimension-x6 · --seed-dimension-x5 · --seed-dimension-x3 · --seed-dimension-x4",
+          "reason": "사용자가 B안을 선택함(direction.md). 카드 안 좌우 x5 · 바깥 x4 는 시안 검수 3회차를 통과한 값",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "글자 단계 사다리: 큰 제목 t10 → 섹션 제목 t7 → 안내 한 줄 t6 → 본문 · 행 · 선택 타일 제목 t5 → 보조 t4. t3 는 주문번호 같은 부가 정보에만",
+          "value": "--seed-font-size-t10 · t7 · t6 · t5 · t4",
+          "reason": "시안 검수 pv-03 반영(행 라벨 · 값 한 단계 확대). 카탈로그 룰 A 는 단계 수만 정하고 px 은 정하지 않음",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A"
+        },
+        {
+          "decision": "하단 행동 영역: 화면 아래 sticky 흰 면 + 위 모서리 r6 · 안쪽 좌우 x5 · 위 x4 · 아래 x4 + 안전 영역, 위 구분선 없음. 480 초과 폭에서도 콘텐츠와 같은 폭",
+          "value": "--seed-color-bg-layer-default",
+          "reason": "주 버튼 자리를 하나로 맞추고(rv-23) 비활성 버튼이 바탕에 묻히지 않게 한다(rv-02). B안은 카드 면과 같은 흰색 + 위 모서리 r6",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "B안 상단은 가운데 정렬 한 블록이다 (정렬 기준을 가운데 하나로 — pv-07). 본문 카드는 카드 안에서 왼쪽 정렬이다",
+          "value": "--seed-dimension-x6 · --seed-dimension-x8",
+          "reason": "사용자가 B안을 선택함. ui-detail D(왼쪽 한 선) 와 달리 상단 블록만 가운데 — 상단 블록 안에서는 한 가지 정렬만 쓴다",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "비활성 주 버튼 = 회색 면 + 1px 안쪽 선 + 한 단계 진한 글자, 흰 하단 행동 영역(위 모서리 r6)에 담는다",
+          "value": "--seed-color-stroke-neutral-weak",
+          "reason": "bg-disabled 와 bg-layer-basement 가 같은 값이라 B안 연회색 바탕에서 면만으로는 모양이 사라진다 — 선과 한 단계 진한 글자로 버튼 모양을 살린다 (수정 rv-02 유지). 카탈로그에 비활성 면 대비 기준이 없어 사용자 확인",
+          "needsUserConfirm": true,
+          "source": "ui-detail:L"
+        },
+        {
+          "decision": "일정 2×2 칸: 라벨 t4 보조색 → 날짜 한 줄 t5 굵게(nowrap) → 보조 한 줄 t4 보조색. 칸 면 bg-layer-basement · r4 · 안쪽 x4. 놓치면 안 되는 기한 칸만 면 bg-warning-weak + 글자 fg-warning-contrast. 정해지지 않은 칸은 값 '미정' 보통 굵기 보조색",
+          "value": "--seed-color-bg-warning-weak · --seed-color-fg-warning-contrast",
+          "reason": "시안 pv-10 반영(칸마다 같은 짜임). 기한 강조색은 룰 I 의 '기간을 붙인다'를 면 색까지 확장한 결정",
+          "needsUserConfirm": false,
+          "source": "ui-detail:I"
+        },
+        {
+          "decision": "경고(기한) 글자 = --seed-color-fg-warning-contrast (fg-warning 은 글자에 쓰지 않는다)",
+          "reason": "ui-04 · fg-warning(yellow-700)은 흰 면 4.12:1 · 연노랑 면 3.84:1 로 AA 미달, contrast(yellow-900)는 9:1 이상. 토큰 덮기 없음",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A",
+          "value": "--seed-color-fg-warning-contrast"
+        },
+        {
+          "decision": "customer-support-sheet 공통: BottomSheet · 머리 my-support 64 → 제목 t7 굵게 → 안내 t4 muted → [카카오톡 채널 상담] brandSolid large(주) → [전화 상담] neutralWeak large · 카카오 노랑 쓰지 않음 · 8곳 같은 모양",
+          "reason": "F16 · pc-45 · design-rules §20.7 — 같은 시트는 어느 화면에서 열어도 같은 부품",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "환불 안내 세 줄(refund-amount-line · refund-destination-line · refund-timing-note) = 취소 확인창 7 · refund-confirm-dialog · cancelled 카드 공통: 환불 금액 t6 굵게(가장 먼저) → 받는 곳 t5 → 입금 시기 t4 muted. 환불 없음은 \"환불 금액 0원 + 이유\" 한 줄만",
+          "reason": "pc-56 · 같은 정보는 어디서나 같은 모양(usability:일관성)",
+          "needsUserConfirm": false,
+          "source": "prd",
+          "value": "--seed-font-size-t6"
+        },
+        {
+          "decision": "일정 후보 시트의 후보 타일을 한 줄에 하나(전체 폭)로 둔다 — revisit-slot-sheet 는 2열",
+          "value": "--seed-dimension-x2 · --seed-dimension-x14",
+          "reason": "날짜 + 시간대가 한 줄에 들어가야 줄바꿈이 안 생김(룰 G). SelectTile 은 열 수만 바꾸고 새 layout 을 만들지 않음",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "[일정 바꾸기]만 주황 글자 링크(fg-brand-contrast) + ›, 하단 brandSolid 가 있는 화면의 글자 행동은 보조색 + ›",
+          "value": "--seed-color-fg-brand-contrast · --seed-dimension-x4",
+          "reason": "주 행동이 없는 화면이라 주황 글자가 주 버튼과 다투지 않고, 면 없는 굵은 글자가 소제목처럼 읽힌 rv-140 을 조작 단서로 해소. 카탈로그에 링크색 룰 없음",
+          "needsUserConfirm": true,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "작은 화면 done 에서 후기 카드 순서를 보증 카드 위로(높이별 순서 다름)",
+          "reason": "[후기 남기기]가 첫 화면에서 잘리지 않게 하는 순서 조정",
+          "needsUserConfirm": true,
+          "source": "llm-inferred",
+          "value": "--seed-dimension-x3"
+        }
+      ],
+      "statusHeader": {
+        "note": "SEED Box(아이콘 타일) + Badge + Text 조합(새 Custom 아님). 가운데 정렬 한 블록, 항상 화면 맨 위 · status-line-2 는 키가 있을 때만(consequence-line = status-line-2)",
+        "hierarchy": {
+          "1": {
+            "slot": "title",
+            "value": "--seed-font-size-t10",
+            "source": "ui-detail:A",
+            "weight": "--seed-font-weight-bold"
+          },
+          "2": {
+            "slot": "lead-line",
+            "value": "--seed-font-size-t6",
+            "source": "ui-detail:A"
+          },
+          "3": {
+            "slot": "consequence-line",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A",
+            "weight": "--seed-font-weight-medium",
+            "note": "ui-09 — 한 역할 · 한 모양: 기한 줄 = fg-warning-contrast, 그 밖 = fg-neutral-muted(둘째 줄과 같은 회색). 본문 검정 셋째 줄 폐기"
+          }
+        },
+        "iconTile": {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "아이콘 타일 64 · 모서리 r5 · 면 bg-positive-weak · 아이콘 fg-positive-contrast"
+        },
+        "spacing": {
+          "blockGap": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "iconToBadge": {
+            "value": "--seed-dimension-x1",
+            "source": "ui-detail:B"
+          },
+          "headerToFirstCard": {
+            "value": "--seed-dimension-x8",
+            "source": "ui-detail:C"
+          }
+        },
+        "lineBreak": {
+          "rule": "제목 text-wrap: balance · 기한 경고 문장은 제목 옆에 잇지 않고 자기 줄에 둔다(기한 경고색 fg-warning)",
+          "source": "ui-detail:G"
+        }
+      },
+      "orderNumber": {
+        "value": "주문번호 줄은 카드 아래 가운데 정렬 t3 보조색 (부가 정보라 t3 허용)",
+        "source": "ui-detail:A"
+      },
+      "dueEmphasis": {
+        "value": "기한 칸(견적 기한)이 있는 상태에서는 날짜 칸이 상단 기한 한 줄과 같은 날짜를 보여 준다 — 같은 정보를 두 번 강조하되 크기는 키우지 않는다",
+        "source": "ui-detail:H"
+      },
+      "exceptionHeader": {
+        "note": "예외 화면 머리글 — SEED VStack + Box(아이콘 타일) + Text. 새 Custom 아님. 순서: 앱 바 → 아이콘 → 큰 제목 → (카드 바깥 Callout = 할 일) → 하단 행동 영역 · 적용: error · 요소 이름 exception-header · exception-icon · exception-title · (error-callout|out-of-area-notice|pay-error-callout|expired-callout) (rv-37)",
+        "hierarchy": {
+          "1": {
+            "slot": "exception-title",
+            "value": "--seed-font-size-t10",
+            "source": "ui-detail:A",
+            "weight": "--seed-font-weight-bold"
+          },
+          "2": {
+            "slot": "callout-guide",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A",
+            "note": "요소 이름: error-callout (measure-request.out-of-area = out-of-area-notice · measure-payment.error = pay-error-callout · quote-checkout.expired = expired-callout) — 할 일 안내만"
+          }
+        },
+        "iconTile": {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "order-detail 상태 머리글 아이콘 타일과 같은 크기 · 모서리 r5 · 면 bg-positive-weak"
+        },
+        "spacing": {
+          "blockGap": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "headerToCallout": {
+            "value": "--seed-dimension-x5",
+            "source": "ui-detail:B"
+          }
+        },
+        "lineBreak": {
+          "rule": "큰 제목 text-wrap: balance · 두 줄까지 · word-break keep-all",
+          "source": "ui-detail:G"
+        }
+      },
+      "dialogActions": {
+        "component": "Dialog 버튼 영역",
+        "layout": {
+          "value": "세로 쌓기 — 위 안전한 쪽(neutralWeak) · 아래 취소 확정(criticalSolid), 둘 다 전체 폭 · 사이 --seed-dimension-x2",
+          "source": "ui-detail:G",
+          "note": "나란히 두면 폭 112 에 18px 굵은 라벨이라 여백이 없다(rv-47). 나란히는 두 라벨이 각각 한 줄이고 버튼 안 좌우 여백이 --seed-dimension-x4 이상 남을 때만 허용 — 취소 확인창은 쌓기로 고정"
+        },
+        "label": {
+          "value": "ActionButton size=large 기본 라벨 크기 — 키우지 않는다. 라벨은 한 줄",
+          "source": "ui-detail:G"
+        }
+      },
+      "masterAvatar": {
+        "component": "MasterCard Avatar",
+        "size": {
+          "value": "48 (SEED Avatar size=48)",
+          "source": "custom-spec"
+        },
+        "shape": {
+          "value": "--seed-radius-full (원형)",
+          "source": "ds-spec"
+        },
+        "fallback": {
+          "value": "사진 없음 · 로딩 실패 → 이니셜 원(같은 48)",
+          "source": "custom-spec"
+        },
+        "alt": {
+          "value": "문구 키 common.order.master.avatar-alt",
+          "source": "custom-spec"
+        },
+        "spacing": {
+          "avatarToText": {
+            "value": "--seed-dimension-x4",
+            "source": "ui-detail:B"
+          }
+        }
+      },
+      "stateNotes": {
+        "as-requested": {
+          "value": "시공 완료 카드 아래 A/S 진행 카드(StageProgress 4칸 · as-repair 아이콘 40) · [A/S 요청] 숨김 · 보조 [접수된 A/S 보기] neutralWeak medium · 주 버튼 없음(none)",
+          "source": "prd"
+        },
+        "request-as": {
+          "value": "done: [A/S 요청]은 머리글 아래 글자 버튼이 아니라 카드 행 \"A/S 요청 ›\"(List 줄 x14 · t5 medium · ›) — 고객센터 문의 행과 같은 카드 안 (ui-24)",
+          "source": "ui-detail:F"
+        },
+        "view-issue-result": {
+          "value": "issue-reported: dispute-banner 안 InlineBanner.Link [문제 접수 결과 보기] — 배너 설명 아래 왼쪽, t5 굵게",
+          "source": "ui-detail:H"
+        },
+        "status-line-2": {
+          "value": "상태 머리글 두 번째 보조 줄(status-line-2)은 content.json 에 키가 있을 때만 그림(payment-pending · measure-scheduled · quote-ready · confirm-pending · done · issue-reported). 키가 없으면 줄도 빈 자리도 없음",
+          "source": "prd"
+        },
+        "status-icon-map": {
+          "value": "상태 머리글 아이콘 = design-rules §16.8 order-detail 표: closed → status/closed-x(새), as-requested → as-repair(3d-icon-gpt 바로 아래), done → celebrate. 진녹 · 노랑 계열 한 세트(파랑 아이콘 금지) — rv-72",
+          "source": "ui-detail:M"
+        },
+        "cancelled": {
+          "value": "cancelled(취소됨): closed 와 같은 구조(closed-x 64 · 배지 \"취소\" neutral weak large · 제목 · 보조 한 줄) · 진행 막대 실측 \"취소\" · 시공 \"진행하지 않음\" · 취소 이유 · 환불 여부 카드 · 고객센터 문의 한 행 → customer-support-sheet. 주 버튼 없음",
+          "source": "prd"
+        },
+        "master-call-note": {
+          "value": "measure-scheduled · default: 전화 안내 문장은 머리글 셋째 줄이 아니라 기사님 카드 안 버튼 바로 위 안내 줄(t4 muted). 머리글 글 합계 3줄 이내 (ui-41)",
+          "source": "llm-inferred"
+        },
+        "status-badge": {
+          "value": "Badge size large · 같은 라벨 = 같은 톤 · unassigned-24h 는 라벨 교체 + warning weak (ui-10) · cancelled 는 Badge neutral outline large(선 --seed-color-stroke-neutral-muted · 글자 --seed-color-fg-neutral-muted) — weak 는 회색 바탕에서 1.00:1 (LQ-017)",
+          "source": "ui-detail:H"
+        },
+        "my-review": {
+          "value": "done · as-requested 의 내가 남긴 후기 = 읽기 전용 StarRating(small, 별 x5) + 장점 태그 Badge neutral weak medium (ui-37)",
+          "source": "llm-inferred"
+        },
+        "done-review": {
+          "value": "done-review-pending · published · private: 시공 완료 카드 아래 my-review-card. private 에는 [공개 그만하기] 없음. done(후기 없음)은 카드 없음",
+          "source": "prd"
+        },
+        "schedule-pick": {
+          "value": "상태 머리글 \"날짜 3개가 왔어요\" → 하단 행동 영역 [시공 일정 고르기] brandSolid large 하나. 시트: 제목(질문형) → 후보 3개 전체 폭 한 줄씩(SelectTile option 1열 · 라벨 한 줄 '날짜 · 시간대') → [이 일정으로 확정] brandSolid large(고르기 전 비활성) → 바로 아래 가운데 [맞는 날짜가 없어요] ghost medium. [주문 취소]는 아래 보조",
+          "source": "prd"
+        },
+        "schedule-confirmed": {
+          "value": "머리글: 3D calendar 64 → 배지 → 제목 → 일시 t6 → 준비 안내 요약 t5 보조색(환불 경고 아님) → [일정 바꾸기] ghost medium + 마감 한 줄 t4. 그 아래 prep-card → 진행 → 기사님 → 결제 내역. 일정 바꾸기는 주 행동이 아니므로 주 버튼 없음(none)",
+          "source": "prd"
+        },
+        "prep-card": {
+          "value": "흰 카드: 제목 t7 굵게 → 6줄 세로 2단(위 라벨 t4 보조색 · 아래 값 t5 중간 굵기, 줄 사이 x3). 도착 시간대 값만 굵게(1순위). 값이 두 줄로 꺾여도 줄 머리가 가운뎃점이 되지 않게 줄마다 한 문장",
+          "source": "ui-detail:A"
+        },
+        "change-result-notes": {
+          "value": "결과 노트(수락 positive · 불가 warning · 무응답/마감 지남 neutral)는 머리글 바로 아래 같은 자리에 한 번에 하나. neutral 은 흰 카드 안에서 쓴다(바탕과 같은 면 금지). 불가 · 무응답 · 마감 지남에는 노트 안 [기사님께 연락] neutralWeak medium",
+          "source": "ui-detail:H"
+        },
+        "schedule-change-requested": {
+          "value": "InlineBanner(informative) '일정 변경 요청' 배너가 기존 확정 일정 + 확정 전까지 기존 일정이 유효하다는 한 줄. 상태 머리글 아래 · 진행 표시 위. 버튼 없음. 확정 일정이 없는 변형(schedule-pick 에서 넘어옴)은 기존 일정 줄 없이 \"다른 날짜를 요청했어요\"",
+          "source": "prd"
+        },
+        "payment-list-notes": {
+          "value": "결제 내역: 줄마다 desc(결제 수단 · 날짜 t4 보조색) → 맨 아래 extra-work-note t4 보조색 두 줄 이내(시공 단계 상태만)",
+          "source": "ui-detail:B"
+        },
+        "warranty-card": {
+          "value": "시공 완료 이후 5상태: 머리글 바로 아래 흰 카드 = 보증 한 줄 t5 medium(날짜 한 덩어리) + 버튼 둘 나란히 같은 neutralWeak medium([보증 내용 보기] · [A/S 요청]) — as-requested 는 [A/S 요청] 없이 [보증 내용 보기]만(전체 폭)",
+          "source": "ui-detail:H"
+        },
+        "review-prompt-card": {
+          "value": "done: warranty-card 아래 흰 카드 = 제목 t7 굵게 → StarRating 5칸(터치 x10) → [후기 남기기] brandSolid large 전체 폭. 이 화면의 brandSolid 는 이것 하나 — 주 행동 우세(ui-detail F)",
+          "source": "ui-detail:F"
+        },
+        "warranty-sheet": {
+          "value": "읽는 시트: 제목 → '무료' Badge positive weak + 항목 → '유료가 될 수 있어요' Badge warning weak + 항목 → 방문비 안내 t4 → [닫기] neutralWeak large(주 행동 없음). 두 묶음은 같은 줄 모양으로 한눈에 비교",
+          "source": "ui-detail:K"
+        },
+        "as-visit-card": {
+          "value": "as-requested: 진행 카드 맨 위 'A/S 일정' 칸 — 확정 방문 일시 t6 굵게(1순위) → 담당 기사 t5 → 원래 시공 기사님 Badge neutral weak. 확정 전 \"방문 일정 조율 중\" + warning weak Badge",
+          "source": "ui-detail:A"
+        },
+        "support-test-notice": {
+          "value": "고객센터 시트 안내는 Dialog(확인 1) — 두 줄 이상 읽혀야 해 토스트가 아님. 시트는 안 닫힘",
+          "source": "ui-detail:F"
+        },
+        "change-install-date": {
+          "value": "[일정 바꾸기] ghost medium · 글자와 › 가 --seed-color-fg-brand-contrast(회색 바탕 위 5.44:1) · › x4 · 굵기 크기 유지 · 아래 마감 한 줄과 x1 (rv-140 · §22.1)",
+          "source": "ui-detail:H"
+        },
+        "arrival-window": {
+          "value": "prep-card 첫 줄: 위 라벨 t4 보조색 → 값 t5 굵게(카드 1순위 · 시간대 한 덩어리 nowrap) → 도착 연락 안내 t4 보조색 한 줄(x1) (rv-141 · §22.7)",
+          "source": "prd"
+        },
+        "as-original-master-badge": {
+          "value": "as-visit-card: 담당 기사 이름 t5 오른쪽 같은 줄 Badge neutral weak medium(x2 간격) — 원래 시공 기사님일 때만 · 눌림 없음. 별도 '방문 일시' 라벨 없음 (rv-147 · §22.7)",
+          "source": "ui-detail:H"
+        },
+        "done-small": {
+          "value": "높이 640 이하 done: review-prompt-card 를 status-header 바로 아래 첫 카드로 — §23.7",
+          "source": "ui-detail:F"
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "cancelled: status/closed-x.png(회색 문틀 + 회색 엑스) 64 — closed 와 같은 아이콘"
+        }
+      ],
+      "listRowAlignment": {
+        "value": "왼쪽 칸 flex 1 1 0 · min-width 0, 금액/배지/화살표 flex none — 오른쪽 끝 한 세로선(§20.12)",
+        "source": "ui-detail:C",
+        "note": "space-between 사용 안 함"
+      },
+      "myReviewCard": {
+        "note": "흰 카드 r6 · 머리 줄(내 후기 t7 굵게 · 배지 오른쪽) → 별점 + 장점 태그 → 후기 글 t5 → 사진 줄(x16) → [공개 그만하기] ghost small(pending · published 만)",
+        "hierarchy": {
+          "1": {
+            "slot": "title",
+            "value": "--seed-font-size-t7",
+            "source": "ui-detail:A"
+          },
+          "2": {
+            "slot": "body",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A"
+          }
+        },
+        "spacing": {
+          "bodyTop": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "photoGap": {
+            "value": "--seed-dimension-x2",
+            "source": "ui-detail:B"
+          },
+          "unpublishTop": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          }
+        },
+        "actionHierarchy": {
+          "value": "주 행동 없음(none) — 진한 버튼 · 위험색 금지, 확인창을 한 번 거침",
+          "source": "ui-detail:F"
+        }
+      },
+      "reviewVisibilityBadge": {
+        "value": "Badge weak medium — pending warning · published positive · private neutral · 글자가 뜻을 말함, 360 에서 한 줄에 안 들어가면 머리 줄 아래 한 줄",
+        "source": "ui-detail:H"
+      },
+      "unpublishConfirmDialog": {
+        "value": "Dialog 세로 쌓기 — 위 [취소] neutralWeak large · 아래 [공개 그만하기] neutralSolid large(criticalSolid 아님)",
+        "source": "ui-detail:G"
+      }
+    },
+    "quote-checkout": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H",
+        "I",
+        "L"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "섹션 사이 = 흰 카드 사이 간격 x3 (카드 안쪽 위아래 x6)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 좌우 x4 · 카드 안쪽 좌우 x5 · 상단 가운데 블록 좌우 x6. 모든 카드의 안쪽 시작선은 같다"
+        },
+        "exceptions": [
+          {
+            "element": "상단 가운데 블록 · 하단 행동 영역(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Flex": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Badge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "SelectTile": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "title",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-medium"
+            },
+            "2": {
+              "slot": "alias-line",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:G"
+            },
+            "3": {
+              "slot": "description",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "padding": {
+              "value": "--seed-dimension-x4",
+              "source": "custom-spec"
+            },
+            "iconToText": {
+              "value": "--seed-dimension-x2_5",
+              "source": "ui-detail:B"
+            },
+            "titleToDesc": {
+              "value": "--seed-dimension-x0_5",
+              "source": "ui-detail:B"
+            },
+            "tileGap": {
+              "value": "--seed-dimension-x2_5",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "AmountRows": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "total-row",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:H",
+              "weight": "--seed-font-weight-bold"
+            },
+            "2": {
+              "slot": "row",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-medium"
+            }
+          },
+          "spacing": {
+            "rowY": {
+              "value": "--seed-dimension-x3_5",
+              "source": "custom-spec"
+            },
+            "totalTop": {
+              "value": "--seed-dimension-x1",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "Checkbox": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomSheet": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "RadioGroup": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "PayBar": {
+          "kind": "custom",
+          "spacing": {
+            "top": {
+              "value": "--seed-dimension-x4",
+              "source": "custom-spec"
+            },
+            "side": {
+              "value": "--seed-dimension-x5",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ProgressCircle": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "B안: 섹션을 연회색 바탕 위 흰 카드(모서리 r6 · 안쪽 위아래 x6 · 좌우 x5)로 나누고 카드 사이 x3, 카드 바깥 좌우 x4. ui-detail C 의 섹션 간격(48) · 좌우 gutter 한 번 선언 룰을 카드 간격 · 카드 안쪽 여백으로 대신한다",
+          "value": "--seed-radius-r6 · --seed-dimension-x6 · --seed-dimension-x5 · --seed-dimension-x3 · --seed-dimension-x4",
+          "reason": "사용자가 B안을 선택함(direction.md). 카드 안 좌우 x5 · 바깥 x4 는 시안 검수 3회차를 통과한 값",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "글자 단계 사다리: 큰 제목 t10 → 섹션 제목 t7 → 안내 한 줄 t6 → 본문 · 행 · 선택 타일 제목 t5 → 보조 t4. t3 는 주문번호 같은 부가 정보에만",
+          "value": "--seed-font-size-t10 · t7 · t6 · t5 · t4",
+          "reason": "시안 검수 pv-03 반영(행 라벨 · 값 한 단계 확대). 카탈로그 룰 A 는 단계 수만 정하고 px 은 정하지 않음",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A"
+        },
+        {
+          "decision": "하단 행동 영역: 화면 아래 sticky 흰 면 + 위 모서리 r6 · 안쪽 좌우 x5 · 위 x4 · 아래 x4 + 안전 영역, 위 구분선 없음. 480 초과 폭에서도 콘텐츠와 같은 폭",
+          "value": "--seed-color-bg-layer-default",
+          "reason": "주 버튼 자리를 하나로 맞추고(rv-23) 비활성 버튼이 바탕에 묻히지 않게 한다(rv-02). B안은 카드 면과 같은 흰색 + 위 모서리 r6",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "B안 상단은 가운데 정렬 한 블록이다 (정렬 기준을 가운데 하나로 — pv-07). 본문 카드는 카드 안에서 왼쪽 정렬이다",
+          "value": "--seed-dimension-x6 · --seed-dimension-x8",
+          "reason": "사용자가 B안을 선택함. ui-detail D(왼쪽 한 선) 와 달리 상단 블록만 가운데 — 상단 블록 안에서는 한 가지 정렬만 쓴다",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "비활성 주 버튼 = 회색 면 + 1px 안쪽 선 + 한 단계 진한 글자, 흰 하단 행동 영역(위 모서리 r6)에 담는다",
+          "value": "--seed-color-stroke-neutral-weak",
+          "reason": "bg-disabled 와 bg-layer-basement 가 같은 값이라 B안 연회색 바탕에서 면만으로는 모양이 사라진다 — 선과 한 단계 진한 글자로 버튼 모양을 살린다 (수정 rv-02 유지). 카탈로그에 비활성 면 대비 기준이 없어 사용자 확인",
+          "needsUserConfirm": true,
+          "source": "ui-detail:L"
+        },
+        {
+          "decision": "견적 기한 알약: SEED Badge(tone warning · variant weak · size large) + 시계 아이콘, 큰 총액 아래 가운데. 시안의 별도 알약 CSS(t5 굵게)는 쓰지 않고 SEED Badge 로 대체한다",
+          "value": "--seed-color-bg-warning-weak · --seed-color-fg-warning-contrast",
+          "reason": "SEED 조합으로 매핑 가능(Custom 불필요). Badge 내부 글자 크기는 SEED 가 정한다",
+          "needsUserConfirm": false,
+          "source": "ds-spec"
+        },
+        {
+          "decision": "pay-error = 예외 머리글(pay-fail 64 + t10 제목) 유지(규칙을 코드에 맞춤) · recalculating 잠긴 결제 = 라벨 \"결제하기\" + 이유는 버튼 위 한 줄 · decline-quote 밑줄 없음",
+          "reason": "ui-23(코디네이터 결정) · ui-32 · ui-33",
+          "needsUserConfirm": false,
+          "source": "ui-detail:L"
+        },
+        {
+          "decision": "option-chips(프레임 색상 · 유리, 3열 하나 고르기): 높이 40, 라벨 t4(선택 시 bold) 한 줄, 좌우 안쪽 x1, 체크는 글자 옆이 아니라 오른쪽 위 모서리 원. 누르는 영역 40 이상",
+          "value": "--seed-dimension-x10 · --seed-font-size-t4 · --seed-font-weight-bold · --seed-dimension-x1 · --seed-dimension-x4",
+          "reason": "사용자 요청(라운드 19: 56 → 40). 360 폭 계산: 카드 안 288 − 칸 사이 2×x2(16) = 272 ÷ 3 = 칸 90.7. 「샴페인 골드」= 한글 5자 + 띄어쓰기 ≈ 5.25em × t4(14) ≈ 73.5 ≤ 안쪽 폭 82.7(90.7 − 8). 체크를 글자 옆에 두면 선택 때 글자 폭이 62.7 로 줄어 두 줄이 되므로 모서리로 뺀다. 390 · 430 은 칸이 더 넓다",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "옵션 차액을 칩 안이 아니라 칩 아래 한 줄로 둔다",
+          "value": "--seed-dimension-x1 · --seed-font-size-t4",
+          "reason": "360 폭 칩 90.7 × 높이 40 에 「샴페인 골드」+차액이 한 줄로 못 들어감. t3 는 판단 근거에 못 쓰므로 t4. 카탈로그에 칩 보조 글 룰 없음",
+          "needsUserConfirm": true,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "작은 화면 wallet-insufficient 에서 비활성 결제 버튼을 하단 고정에서 카드 안으로 이동",
+          "reason": "고정 영역을 충전 버튼 하나로 줄여 본문을 확보",
+          "needsUserConfirm": true,
+          "source": "llm-inferred",
+          "value": "--seed-dimension-x3"
+        }
+      ],
+      "totalHero": {
+        "slot": "quote-total-hero",
+        "component": "Text + Badge (SEED 조합)",
+        "position": "앱 바 바로 아래 가운데 정렬 한 블록 — 라벨 + 부가세 Badge → 큰 총액 → 기한 알약 → 안내 한 줄(견적 도착일 · 기한 후 결과). 아래부터 카드",
+        "hierarchy": {
+          "1": {
+            "slot": "total-amount",
+            "value": "--seed-font-size-t13",
+            "source": "ui-detail:I",
+            "weight": "--seed-font-weight-bold"
+          },
+          "2": {
+            "slot": "total-label",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:I",
+            "weight": "--seed-font-weight-medium"
+          },
+          "3": {
+            "slot": "vat-badge",
+            "value": "Badge size=medium tone=neutral variant=outline",
+            "source": "ds-spec"
+          },
+          "4": {
+            "slot": "due-badge",
+            "value": "Badge size=large tone=warning variant=weak",
+            "source": "ds-spec"
+          },
+          "5": {
+            "slot": "due-desc",
+            "value": "--seed-font-size-t4",
+            "source": "ui-detail:A"
+          }
+        },
+        "spacing": {
+          "labelToAmount": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "amountToDue": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "heroToFirstCard": {
+            "value": "--seed-dimension-x8",
+            "source": "ui-detail:C"
+          }
+        },
+        "alignment": "블록 전체 가운데 (pv-07)",
+        "stateRules": {
+          "recalculating": "금액 자리 Skeleton + 아래 ProgressCircle 한 줄 설명, 결제 바 버튼 잠금",
+          "expired": "표시하지 않는다(만료 견적은 금액으로 결제할 수 없음)"
+        },
+        "source": "ui-detail:I"
+      },
+      "lineBreaks": [
+        {
+          "target": "환불 안내 본문(환불 안내 카드)",
+          "rule": "문장마다 자기 줄. text-wrap: balance 를 주고 word-break: keep-all 로 어절 단위. 360 폭에서 둘째 줄에 어절 둘 이하가 남는 꼬리 꺾임은 허용하지 않는다 — 이 문장은 문구를 의미 단위 두 줄('제작이 시작되면' / '단순 변심으로는 환불이 안 돼요')로 나눠 ux-writer 가 확정하는 안도 쓸 수 있다 (pv-17)",
+          "source": "ui-detail:G"
+        },
+        {
+          "target": "기한 안내 한 줄(due-desc)",
+          "rule": "가운데 정렬 · text-wrap: balance · 어절 단위",
+          "source": "ui-detail:G"
+        }
+      ],
+      "exceptionHeader": {
+        "note": "예외 화면 머리글 — SEED VStack + Box(아이콘 타일) + Text. 새 Custom 아님. 순서: 앱 바 → 아이콘 → 큰 제목 → (카드 바깥 Callout = 할 일) → 하단 행동 영역 · 적용: error · expired. pay-error 는 큰 총액(t13)이 1순위인 본문 화면이라 큰 제목을 더하지 않는다(이중 강조 방지) · 요소 이름 exception-header · exception-icon · exception-title · (error-callout|out-of-area-notice|pay-error-callout|expired-callout) (rv-37)",
+        "hierarchy": {
+          "1": {
+            "slot": "exception-title",
+            "value": "--seed-font-size-t10",
+            "source": "ui-detail:A",
+            "weight": "--seed-font-weight-bold"
+          },
+          "2": {
+            "slot": "callout-guide",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A",
+            "note": "요소 이름: error-callout (measure-request.out-of-area = out-of-area-notice · measure-payment.error = pay-error-callout · quote-checkout.expired = expired-callout) — 할 일 안내만"
+          }
+        },
+        "iconTile": {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "order-detail 상태 머리글 아이콘 타일과 같은 크기 · 모서리 r5 · 면 bg-positive-weak"
+        },
+        "spacing": {
+          "blockGap": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "headerToCallout": {
+            "value": "--seed-dimension-x5",
+            "source": "ui-detail:B"
+          }
+        },
+        "lineBreak": {
+          "rule": "큰 제목 text-wrap: balance · 두 줄까지 · word-break keep-all",
+          "source": "ui-detail:G"
+        }
+      },
+      "vatBadge": {
+        "slot": "vat-badge",
+        "value": "Badge size=medium tone=neutral variant=outline",
+        "stroke": "--seed-color-stroke-neutral-weak",
+        "source": "ds-spec",
+        "note": "weak 는 면이 연회색 바탕과 같은 값이라 보이지 않아 outline(rv-07). 정보 표시라 눌림 표현 없음(ui-detail:H)"
+      },
+      "stateNotes": {
+        "wallet-insufficient": {
+          "value": "지갑 선택 + 잔액 부족: Callout warning(부족 금액 · 할 일(충전)만 — 기한 문장 없음, rv-71) → 총액 · 기한 알약(견적 기한은 알약 한 곳에서만 말함) → 결제 수단 카드(카드 끝 quote-deadline-note 줄 없음) → 하단 행동 영역 주 버튼 [지갑 충전하기](brandSolid) · 결제 버튼은 회색(§4 비활성 모양) · charge-sheet 는 부족 금액 이상 1만 원 단위를 미리 선택 · 시트 머리 아이콘 wallet-charge 64",
+          "source": "prd"
+        },
+        "payment-method-row": {
+          "value": "결제 수단 줄: 금액 내역 카드 맨 끝 구분선 뒤 한 줄(measure-payment 와 같은 모양) · 시트도 같은 모양(일관성)",
+          "source": "ui-detail:H"
+        },
+        "deposit-note": {
+          "value": "품질보증금 한 줄: 금액 내역 카드 안 총액 행 바로 아래 t4 보조색(총액보다 작고 약하게 — 큰 숫자는 맨 위 총액 하나뿐). 두 줄까지 · keep-all",
+          "source": "ui-detail:I"
+        },
+        "default-new-elements": {
+          "value": "금액 내역 카드: estimate-compare 행(구분선) → 금액 줄(desc 슬롯) → 합계 → extra-work-note → [카드 끝]. 그 아래 결제 전 확인 카드(install-eta-note t5 medium · deposit-note · warranty-note t4 보조색) → 환불 동의 카드(cancel-deadline-line t5 굵게 가 1순위 → 이후 규칙 t5 보통 → 체크박스) → 거절 글자 → 결제 바. 돈 이야기는 결제 버튼 바로 위",
+          "source": "prd"
+        },
+        "amount-item-desc": {
+          "value": "AmountRows desc 슬롯 — 라벨 아래 x0_5, t4 보조색 한 줄, 금액은 라벨 첫 줄 기준선. 모든 금액 행에 두고(실측비 차감 포함) 없는 행은 줄을 두지 않음",
+          "source": "ui-detail:B"
+        },
+        "estimate-compare": {
+          "value": "처음 본 예상가 비교: Badge positive weak medium \"범위 안이에요\"(정보 — 눌림 표현 없음). 벗어난 값이면 Badge warning weak + 이유 한 줄",
+          "source": "ui-detail:H"
+        },
+        "decline-reason-sheet": {
+          "value": "시트 순서: 제목 → decline-fee-note(Callout warning, 맨 위) → 사유 목록 → 대안 둘(neutralWeak medium 세로 쌓기) → 거절 확정(시트의 유일한 강한 버튼). 대안은 확정보다 약하다",
+          "source": "ui-detail:F"
+        },
+        "pay-error": {
+          "value": "실패 Callout critical → no-charge-note → 결제 바 [다시 결제하기] brandSolid + 아래 [다른 결제 수단으로 결제] ghost(보조)",
+          "source": "ui-detail:F"
+        },
+        "ask-master": {
+          "value": "실측 결과 카드 안 기사 메모 바로 아래 왼쪽 · ghost medium 보조색 + › · 결제 버튼과 멀다 · 결제보다 작고 약함 (B-18 · §22.5)",
+          "source": "ui-detail:F"
+        },
+        "option-price-delta": {
+          "value": "option-chips 칩 바로 아래 t4 보조색 가운데 한 줄 · 차이 없으면 글자 없음 · 그룹에 차액이 있으면 모든 칸에 줄 자리 · 칩↔차액 x1 (B-20 · §22.6)",
+          "source": "ui-detail:A"
+        },
+        "pay-disabled-hint-tap": {
+          "value": "비활성 결제 버튼 위 힌트(이미 있음)를 ghost xsmall 눌림 칸으로: 누르면 환불 동의 카드로 스크롤 + 체크박스 포커스 — §23.5",
+          "source": "ui-detail:H"
+        },
+        "wallet-insufficient-small": {
+          "value": "높이 640 이하: 하단 고정은 [지갑 충전하기] 하나, 비활성 결제 버튼은 결제 수단 카드 맨 아래로. 기한은 알약 한 곳(Callout description 의 기한 문장 제거) — §23.6",
+          "source": "ui-detail:M"
+        }
+      },
+      "listRowAlignment": {
+        "value": "왼쪽 칸 flex 1 1 0 · min-width 0, 금액/배지/화살표 flex none — 오른쪽 끝 한 세로선(§20.12)",
+        "source": "ui-detail:C",
+        "note": "space-between 사용 안 함"
+      }
+    },
+    "completion-review": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H",
+        "L"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "섹션 사이 = 흰 카드 사이 간격 x3 (카드 안쪽 위아래 x6)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 좌우 x4 · 카드 안쪽 좌우 x5 · 상단 가운데 블록 좌우 x6. 모든 카드의 안쪽 시작선은 같다"
+        },
+        "exceptions": [
+          {
+            "element": "상단 가운데 블록 · 하단 행동 영역(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Flex": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "PhotoCompare": {
+          "kind": "custom",
+          "hierarchy": {
+            "2": {
+              "slot": "caption",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "gap": {
+              "value": "--seed-dimension-x2",
+              "source": "ui-detail:B"
+            }
+          }
+        },
+        "Checkbox": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "VStack": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomSheet": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "RadioGroup": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "AttachmentInput": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "TextField": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Snackbar": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "StarRating": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "stage-label",
+              "value": "--seed-font-size-t4",
+              "source": "custom-spec",
+              "weight": "--seed-font-weight-bold"
+            }
+          },
+          "spacing": {
+            "starToLabel": {
+              "value": "--seed-dimension-x2",
+              "source": "ui-detail:B"
+            }
+          }
+        },
+        "SelectTile": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "title",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-medium"
+            },
+            "2": {
+              "slot": "alias-line",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:G"
+            },
+            "3": {
+              "slot": "description",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "padding": {
+              "value": "--seed-dimension-x4",
+              "source": "custom-spec"
+            },
+            "iconToText": {
+              "value": "--seed-dimension-x2_5",
+              "source": "ui-detail:B"
+            },
+            "titleToDesc": {
+              "value": "--seed-dimension-x0_5",
+              "source": "ui-detail:B"
+            },
+            "tileGap": {
+              "value": "--seed-dimension-x2_5",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "B안: 섹션을 연회색 바탕 위 흰 카드(모서리 r6 · 안쪽 위아래 x6 · 좌우 x5)로 나누고 카드 사이 x3, 카드 바깥 좌우 x4. ui-detail C 의 섹션 간격(48) · 좌우 gutter 한 번 선언 룰을 카드 간격 · 카드 안쪽 여백으로 대신한다",
+          "value": "--seed-radius-r6 · --seed-dimension-x6 · --seed-dimension-x5 · --seed-dimension-x3 · --seed-dimension-x4",
+          "reason": "사용자가 B안을 선택함(direction.md). 카드 안 좌우 x5 · 바깥 x4 는 시안 검수 3회차를 통과한 값",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "글자 단계 사다리: 큰 제목 t10 → 섹션 제목 t7 → 안내 한 줄 t6 → 본문 · 행 · 선택 타일 제목 t5 → 보조 t4. t3 는 주문번호 같은 부가 정보에만",
+          "value": "--seed-font-size-t10 · t7 · t6 · t5 · t4",
+          "reason": "시안 검수 pv-03 반영(행 라벨 · 값 한 단계 확대). 카탈로그 룰 A 는 단계 수만 정하고 px 은 정하지 않음",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A"
+        },
+        {
+          "decision": "하단 행동 영역: 화면 아래 sticky 흰 면 + 위 모서리 r6 · 안쪽 좌우 x5 · 위 x4 · 아래 x4 + 안전 영역, 위 구분선 없음. 480 초과 폭에서도 콘텐츠와 같은 폭",
+          "value": "--seed-color-bg-layer-default",
+          "reason": "주 버튼 자리를 하나로 맞추고(rv-23) 비활성 버튼이 바탕에 묻히지 않게 한다(rv-02). B안은 카드 면과 같은 흰색 + 위 모서리 r6",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "비활성 주 버튼 = 회색 면 + 1px 안쪽 선 + 한 단계 진한 글자, 흰 하단 행동 영역(위 모서리 r6)에 담는다",
+          "value": "--seed-color-stroke-neutral-weak",
+          "reason": "bg-disabled 와 bg-layer-basement 가 같은 값이라 B안 연회색 바탕에서 면만으로는 모양이 사라진다 — 선과 한 단계 진한 글자로 버튼 모양을 살린다 (수정 rv-02 유지). 카탈로그에 비활성 면 대비 기준이 없어 사용자 확인",
+          "needsUserConfirm": true,
+          "source": "ui-detail:L"
+        },
+        {
+          "decision": "같은 크기 두 버튼([문제없어요, 완료 확인] · [문제가 있어요])을 세로로 쌓아 전체 폭, 체크리스트 카드 안 맨 아래에 둔다 (카드 면이 흰색이라 neutralOutline 모양이 보인다)",
+          "value": "--seed-dimension-x2",
+          "reason": "390 폭에서 나란히 두면 라벨이 두 줄로 꺾인다(rv-03). B안은 카드 안에 둬 연회색 바탕 위에 직접 놓지 않는다",
+          "needsUserConfirm": false,
+          "source": "prd"
+        },
+        {
+          "decision": "빈 사진 칸 점선 + + 타일 · 남은 일수 배지는 흰 알약(노랑 Callout 안 노랑 배지 금지) · Badge size large",
+          "reason": "ui-26 · ui-10",
+          "needsUserConfirm": false,
+          "source": "ui-detail:H",
+          "value": "--seed-color-fg-warning-contrast"
+        },
+        {
+          "decision": "작은 화면(높이 640 이하)에서 완료 확인 · 문제 신고를 하단 고정으로 올림",
+          "reason": "첫 화면에 주 행동이 있어야 한다(viewport-360). 반면 \"완료하면 바뀌는 것\" 카드를 안 읽고 누를 수 있어 사진 먼저 보게 한 의도와 균형 필요",
+          "needsUserConfirm": true,
+          "source": "llm-inferred",
+          "value": "--seed-dimension-x14 · --seed-dimension-x2"
+        }
+      ],
+      "ruleExceptions": [
+        {
+          "rule": "F",
+          "decision": "confirm-complete · report-issue 를 같은 크기 · 같은 무게(neutralOutline · large)로 둔다",
+          "reason": "PRD 성공 기준 · screens.json primaryAction collection · ux-03 — 문제 있는 사용자가 완료 확인을 실수로 누르지 않게 함. 주 행동 하나만 크게 하는 룰 F 의 예외",
+          "source": "prd"
+        }
+      ],
+      "screenAction": {
+        "confirm-complete": {
+          "value": "--seed-dimension-x14",
+          "source": "prd"
+        },
+        "report-issue": {
+          "value": "--seed-dimension-x14",
+          "source": "prd"
+        }
+      },
+      "cardOrder": {
+        "value": "앱 바 → 자동 완료 안내(Callout) → 카드[사진 비교] → 카드[체크리스트 + 같은 크기 두 버튼] (review: 카드[별점] → 카드[혜택 태그 3열 타일] → 카드[후기 글 · 사진] → 동의 행 → 하단 행동 영역)",
+        "source": "prd"
+      },
+      "exceptionHeader": {
+        "note": "예외 화면 머리글 — SEED VStack + Box(아이콘 타일) + Text. 새 Custom 아님. 순서: 앱 바 → 아이콘 → 큰 제목 → (카드 바깥 Callout = 할 일) → 하단 행동 영역 · 적용: error · 요소 이름 exception-header · exception-icon · exception-title · (error-callout|out-of-area-notice|pay-error-callout|expired-callout) (rv-37)",
+        "hierarchy": {
+          "1": {
+            "slot": "exception-title",
+            "value": "--seed-font-size-t10",
+            "source": "ui-detail:A",
+            "weight": "--seed-font-weight-bold"
+          },
+          "2": {
+            "slot": "callout-guide",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A",
+            "note": "요소 이름: error-callout (measure-request.out-of-area = out-of-area-notice · measure-payment.error = pay-error-callout · quote-checkout.expired = expired-callout) — 할 일 안내만"
+          }
+        },
+        "iconTile": {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "order-detail 상태 머리글 아이콘 타일과 같은 크기 · 모서리 r5 · 면 bg-positive-weak"
+        },
+        "spacing": {
+          "blockGap": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "headerToCallout": {
+            "value": "--seed-dimension-x5",
+            "source": "ui-detail:B"
+          }
+        },
+        "lineBreak": {
+          "rule": "큰 제목 text-wrap: balance · 두 줄까지 · word-break keep-all",
+          "source": "ui-detail:G"
+        }
+      },
+      "noPhotoNotice": {
+        "component": "Box(흰 카드)",
+        "hierarchy": {
+          "1": {
+            "slot": "title",
+            "value": "--seed-font-size-t7",
+            "source": "ui-detail:A",
+            "weight": "--seed-font-weight-bold"
+          },
+          "2": {
+            "slot": "body",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A"
+          }
+        },
+        "tone": {
+          "value": "Callout informative 폐기 — 흰 카드 안 본문(보조색 --seed-color-fg-neutral-muted)",
+          "source": "ds-spec",
+          "note": "앱의 강조 색은 진녹 · 경고 · 위험뿐(rv-44)"
+        },
+        "spacing": {
+          "titleToBody": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          }
+        },
+        "source": "ui-detail:H"
+      },
+      "stateNotes": {
+        "deposit-info": {
+          "value": "품질보증금 안내: 두 버튼 아래 같은 카드 안 한 줄(t4 보조색 가운데) + 아래 [자세히 보기] ghost xsmall 진녹 글자 버튼 → 시트. 같은 면의 주 버튼(완료 확인)보다 약하게(F)",
+          "source": "ui-detail:F"
+        },
+        "complete-effect-box": {
+          "value": "두 버튼(같은 크기 · 같은 무게 예외) 바로 위 흰 카드: 완료 확인하면 바뀌는 것 t5 보통 + 보증 한 줄 t4 보조색. 두 버튼 위 돈 이야기",
+          "source": "prd"
+        },
+        "small-screen-actions": {
+          "value": "높이 640 이하: 사진 가로 스크롤 한 줄, decision-buttons 를 하단 행동 영역으로(같은 크기 · 세로 쌓음 · x14 유지) — §23.8",
+          "source": "ui-detail:F"
+        }
+      },
+      "showcasePhotoPicker": {
+        "note": "동의 행 아래로 펼침(--seed-duration-d3) · 3열 Grid gap x2 · 소제목 2개 · 고른 칸 = 안쪽 2px stroke-positive-solid + 그린 체크 원(지름 --seed-dimension-x6)",
+        "hierarchy": {
+          "1": {
+            "slot": "group-title",
+            "value": "--seed-font-size-t4",
+            "source": "ui-detail:A"
+          },
+          "2": {
+            "slot": "hint",
+            "value": "--seed-font-size-t4",
+            "source": "ui-detail:A"
+          }
+        },
+        "selectedSignal": {
+          "value": "색 + 체크 모양 두 가지",
+          "source": "ui-detail:H"
+        },
+        "touchArea": {
+          "value": "--seed-dimension-x10",
+          "source": "ds-spec"
+        }
+      },
+      "privacyGuideSheet": {
+        "note": "BottomSheet — 머리 3D 64 · 제목 t7 굵게 · 문장 3줄(그린 체크 20 + t5) · [확인했어요] neutralWeak large",
+        "hierarchy": {
+          "1": {
+            "slot": "title",
+            "value": "--seed-font-size-t7",
+            "source": "ui-detail:A"
+          },
+          "2": {
+            "slot": "rows",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A"
+          }
+        }
+      },
+      "reviewSubmittedToast": {
+        "value": "Snackbar default — positive 쓰지 않음(검토 중)",
+        "source": "ui-detail:H"
+      }
+    },
+    "home": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        },
+        "betweenGroups": {
+          "value": "--seed-dimension-x8",
+          "source": "ui-detail:C",
+          "note": "도어 종류 · 시공 사례 섹션 제목 위"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Flex": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Grid": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ImageFrame": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "VStack": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "NotificationBadge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomTabBar": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "tab-label",
+              "value": "--seed-font-size-t3",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-bold"
+            },
+            "2": {
+              "slot": "tab-icon",
+              "value": "--seed-dimension-x6",
+              "source": "custom-spec"
+            }
+          },
+          "spacing": {
+            "height": {
+              "value": "--seed-dimension-x14",
+              "source": "ds-spec"
+            },
+            "iconToLabel": {
+              "value": "--seed-dimension-x1",
+              "source": "ui-detail:B"
+            }
+          }
+        }
+      },
+      "iconPlacement": {
+        "value": "카드 머리 = 3D 아이콘 왼쪽 + 제목 오른쪽 같은 줄(§29.1) · 안심 이유 체크 표시는 중립색(§29.4)",
+        "source": "ui-detail:C"
+      },
+      "stateNotes": {
+        "multiple": {
+          "value": "가로 넘김 카드 — 카드 폭 = 콘텐츠 폭 − x8(다음 카드 x4 보임)",
+          "source": "prd"
+        },
+        "no-order": {
+          "value": "진행 카드 자리에 가격 알아보기 카드(주 버튼 brandSolid)",
+          "source": "prd"
+        },
+        "logged-out": {
+          "value": "서비스 소개 한 줄 + 로그인 없이 가격 알아보기(주) + 로그인 글자 버튼",
+          "source": "prd"
+        },
+        "door-grid-label-height": {
+          "value": "도어 그리드 이름 칸 = 두 줄 높이 고정(t4 · 줄 높이 1.35 · keep-all · balance). 글자 크기는 줄이지 않음",
+          "source": "ui-detail:G"
+        },
+        "door-label-vertical-align": {
+          "value": "도어 이름 칸(두 줄 높이 고정) 안에서 한 줄 이름은 세로 가운데. 이름 칸 높이 · 9칸 높이는 그대로 같음. P4 실제 앱(src/screens/home)에 반영 완료 · 시안(new.css .tn-door__label)도 같게 맞춤",
+          "source": "ui-detail:B"
+        },
+        "case-view-all": {
+          "value": "시공 사례 구간 제목 줄 오른쪽 글자 링크 [전체 보기] — ghost small 보조색, 주 버튼(brandSolid large)보다 작고 약해 다투지 않는다. default · multiple · no-order · logged-out 공통, loading 에서는 그리지 않음",
+          "source": "prd"
+        },
+        "service-area-note": {
+          "value": "no-order · logged-out: start-estimate 바로 아래 가운데 t4 보조색 한 줄 · 면 아이콘 없음 · 버튼과 x2 · login-link 와 x3 (A-05 · §22.4)",
+          "source": "ui-detail:H"
+        },
+        "door-grid-9": {
+          "value": "도어 그리드 3x3 = 9종(원슬라이딩 추가 · 모르겠어요 없음) · 누르면 door-detail. 칸 모양은 그대로",
+          "source": "prd"
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "탭 화면은 하단 행동 영역이 없다 — 탭 바가 아래를 맡고 주 버튼(order-card-action · start-estimate)은 본문 카드 안 brandSolid large 전체 폭",
+          "reason": "탭 바와 하단 행동 영역을 겹쳐 쌓으면 아래가 두 층이 된다 (ui-detail:F 는 화면에 주 행동 하나 · 가장 진하게로 지킴)"
+        },
+        {
+          "decision": "도어 종류 3×3 그리드(칸 폭 유동, 아이콘 56 고정) · 이름 칸은 항상 두 줄 높이(min-height = 1.35em × 2, 위 정렬 · 아이콘 ↔ 이름 간격 x2 고정). 한 줄 이름도 같은 시작선에서 시작해 9칸 높이가 360 · 390 · 430 모두 같다",
+          "reason": "카탈로그에 그리드 칸 룰 없음 — pv-27: 360 에서 「퍼펙트 슬라이딩」 만 두 줄로 꺾여 줄 높이가 달랐음. 글자 크기를 줄이지 않고 이름 칸 높이를 두 줄로 고정(measure: 360 · 390 · 430 에서 9칸 높이 125.8 · 이름 시작선 76 동일)"
+        },
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "경고(기한) 글자 = --seed-color-fg-warning-contrast (fg-warning 은 글자에 쓰지 않는다)",
+          "reason": "ui-04 · fg-warning(yellow-700)은 흰 면 4.12:1 · 연노랑 면 3.84:1 로 AA 미달, contrast(yellow-900)는 9:1 이상. 토큰 덮기 없음",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A",
+          "value": "--seed-color-fg-warning-contrast"
+        },
+        {
+          "decision": "loading 뼈대 = 실제 배치 그대로 낱개(주문 카드 · 가격 카드 · 섹션 제목 줄 · 도어 칸 9 · 사례 카드 2). 큰 흰 카드 하나에 합치지 않는다",
+          "reason": "ui-13 · design-rules §20.3",
+          "needsUserConfirm": false,
+          "source": "ui-detail:E"
+        },
+        {
+          "decision": "multiple 카드 아래 PageDots(Custom 재사용) · 신뢰 카드 사실 줄 balance 삭제 · 체크 첫 줄 높이 맞춤",
+          "reason": "ui-28 · ui-35",
+          "needsUserConfirm": false,
+          "source": "llm-inferred",
+          "value": "--seed-dimension-x3"
+        },
+        {
+          "decision": "사례 상세 시트 사진 4:3 가로 넘김 · 다음 사진 x4 살짝 보임",
+          "value": "--seed-dimension-x4 · --seed-radius-r4",
+          "reason": "카탈로그에 갤러리 룰 없음 — 넘길 수 있다는 단서(usability:어포던스)",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "[전체 보기](case-view-all) = ActionButton ghost small · 보조색 · 제목 줄 오른쪽 끝(안쪽 x3) · 누름 영역 세로 x10 이상",
+          "reason": "새 라운드 시공 사례 목록 진입 — F 주 행동 우세: 화면의 주 버튼보다 작은 글자 링크(톤 다운)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F",
+          "value": "--seed-dimension-x3"
+        },
+        {
+          "decision": "탭 앱 바 가운데 로고 = opk Master 높이 32(x8 · 가로 ≈ 112) — 앱 바 높이 x14 안, 위 · 아래 여백 x3 씩. 이전 높이 x6(24, ® 포함 옛 로고)",
+          "value": "--seed-dimension-x8 · --seed-dimension-x14",
+          "reason": "새 로고는 가로가 3.5배(옛 1.8배)로 길어 같은 높이 24 에서는 「Master」 글자가 7px 이하로 읽기 어렵다. 높이 32 이상(가로 ≥ 96)을 최소로 둔다(§20.22)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        }
+      ],
+      "caseCardPress": {
+        "value": "눌림 scale --seed-scale-s98 + 면 --seed-color-bg-layer-default-pressed, 전환 --seed-duration-pressed-scale · --seed-duration-color-transition",
+        "source": "ds-spec",
+        "note": "§20.13 case-card"
+      },
+      "caseExampleBadge": {
+        "value": "Badge neutral solid medium · 사진 왼쪽 위 안쪽 --seed-dimension-x2",
+        "source": "prd"
+      },
+      "caseDetailSheet": {
+        "note": "BottomSheet — 사진 가로 넘김(4:3 · r4 · scroll-snap) + PageDots → 별점 읽기 + 숫자 → 후기 한 줄 → 정보 3줄 → [이 문으로 가격 알아보기] 푸터",
+        "hierarchy": {
+          "1": {
+            "slot": "review-quote",
+            "value": "--seed-font-size-t6",
+            "source": "ui-detail:A"
+          },
+          "2": {
+            "slot": "fact-value",
+            "value": "--seed-font-size-t5",
+            "source": "ui-detail:A"
+          },
+          "3": {
+            "slot": "fact-label",
+            "value": "--seed-font-size-t4",
+            "source": "ui-detail:A"
+          }
+        },
+        "spacing": {
+          "dotsTop": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          },
+          "ratingTop": {
+            "value": "--seed-dimension-x4",
+            "source": "ui-detail:B"
+          },
+          "quoteTop": {
+            "value": "--seed-dimension-x2",
+            "source": "ui-detail:B"
+          },
+          "factsTop": {
+            "value": "--seed-dimension-x5",
+            "source": "ui-detail:B"
+          },
+          "factsRowGap": {
+            "value": "--seed-dimension-x3",
+            "source": "ui-detail:B"
+          }
+        },
+        "actionHierarchy": {
+          "value": "case-detail-start 시트의 유일한 큰 버튼(brandSolid large) · 닫기는 글자 버튼",
+          "source": "ui-detail:F"
+        }
+      },
+      "hierarchy": {
+        "1": {
+          "slot": "card-title-grade1 · section-title",
+          "value": "--seed-font-size-t8",
+          "source": "ui-detail:A",
+          "note": "§29.1"
+        },
+        "2": {
+          "slot": "card-title-grade3",
+          "value": "--seed-font-size-t6",
+          "source": "ui-detail:A",
+          "note": "안심 이유 카드 제목"
+        },
+        "3": {
+          "slot": "body",
+          "value": "--seed-font-size-t5",
+          "source": "ui-detail:A"
+        },
+        "4": {
+          "slot": "meta",
+          "value": "--seed-font-size-t4",
+          "source": "ui-detail:A"
+        }
+      }
+    },
+    "my-orders": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Tabs": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ImageFrame": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Badge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "NotificationBadge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomTabBar": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "tab-label",
+              "value": "--seed-font-size-t3",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-bold"
+            },
+            "2": {
+              "slot": "tab-icon",
+              "value": "--seed-dimension-x6",
+              "source": "custom-spec"
+            }
+          },
+          "spacing": {
+            "height": {
+              "value": "--seed-dimension-x14",
+              "source": "ds-spec"
+            },
+            "iconToLabel": {
+              "value": "--seed-dimension-x1",
+              "source": "ui-detail:B"
+            }
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "empty-orders.png · empty 머리글"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "my-profile.png · logged-out 머리글"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "status/network-error.png · error 머리글"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "empty-orders.png 는 96(= calc(x16 * 1.5)) — §20.3 · logged-out my-profile.png 도 96"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "끝난 줄의 상태 라벨(시공 완료 · 실측 종료 · 취소)은 같은 Badge neutral weak, 글자로 구분",
+          "reason": "색만으로 구분하지 않기 (ux-21)"
+        },
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "빈 · logged-out · 예외 머리글 3D 아이콘 칸 = 96(calc(var(--seed-dimension-x16) * 1.5), 면 없음) · 본문 영역 세로 가운데(아래 보정 --seed-dimension-x16) — 모든 error · empty · logged-out 화면 공통",
+          "reason": "카탈로그 M(비주얼 비중)을 빈 · 예외 상태에 적용한 프로젝트 규칙. 위 1/3 쏠림 · 64 아이콘이 작아 비어 보임(ui-12). SEED 에 x24 토큰이 없어 x16 의 1.5배 (design-rules §20.3)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:M",
+          "value": "--seed-dimension-x16"
+        },
+        {
+          "decision": "비선택 탭 글자 = --seed-color-fg-neutral-muted (fg-neutral-subtle 3.11:1 금지)",
+          "reason": "ui-05 · 비선택 탭이 비활성처럼 보이지 않게(ui-detail:L)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:L",
+          "value": "--seed-color-fg-neutral-muted"
+        },
+        {
+          "decision": "주문 줄 썸네일 = 정사각 object-fit: cover (세로 사진도 칸을 채운다)",
+          "reason": "ui-25 · design-rules §17",
+          "needsUserConfirm": false,
+          "source": "ds-spec"
+        },
+        {
+          "decision": "경고(기한) 글자 = --seed-color-fg-warning-contrast (fg-warning 은 글자에 쓰지 않는다)",
+          "reason": "ui-04 · fg-warning(yellow-700)은 흰 면 4.12:1 · 연노랑 면 3.84:1 로 AA 미달, contrast(yellow-900)는 9:1 이상. 토큰 덮기 없음",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A",
+          "value": "--seed-color-fg-warning-contrast"
+        },
+        {
+          "decision": "empty 의 둘째 길 [시공 사례 보기](browse-cases) — 모양 · 위치 그대로, 도착만 case-list(전체)로 바뀜",
+          "reason": "새 라운드 시공 사례 목록 — 시각 변화 없음",
+          "needsUserConfirm": false,
+          "source": "prd",
+          "value": "--seed-color-fg-neutral-muted"
+        }
+      ],
+      "stateNotes": {
+        "login-sheet": {
+          "value": "로그인 시트: 한 BottomSheet 안에서 방식 → 약관 → 문자 인증 → 이름 단계가 바뀜. 제목 t7 굵게 · 설명 t5 보조색 · 주 버튼 1개(단계마다 하나, 마지막 [시작하기]). measure-payment 가입 시트와 같은 모양 · 같은 순서",
+          "source": "ui-detail:L"
+        }
+      },
+      "listRowAlignment": {
+        "value": "왼쪽 칸 flex 1 1 0 · min-width 0, 금액/배지/화살표 flex none — 오른쪽 끝 한 세로선(§20.12)",
+        "source": "ui-detail:C",
+        "note": "space-between 사용 안 함"
+      }
+    },
+    "issue-result": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Badge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Grid": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "StageProgress": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "step-name",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:A"
+            },
+            "2": {
+              "slot": "step-name-current",
+              "value": "--seed-color-fg-positive-contrast",
+              "source": "ds-spec",
+              "weight": "--seed-font-weight-bold",
+              "note": "LQ-064 지금 단계 이름 = 그린"
+            }
+          },
+          "spacing": {
+            "segGap": {
+              "value": "--seed-dimension-x1_5",
+              "source": "custom-spec"
+            },
+            "barToName": {
+              "value": "--seed-dimension-x2",
+              "source": "ui-detail:B"
+            }
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "status/issue.png (default) · issue-reviewing.png (reviewing · appeal) · issue-revisit.png · issue-compensation.png · issue-rejected.png (rejected · appeal-rejected) · 머리글 아이콘 타일"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "default: issue-received.png(서류 + 그린 체크) 64 — status/issue.png 아님 · compensation-received: issue-compensation.png 64"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "시트(흰 바탕) 안 SelectTile(revisit-slot-sheet slot-tile) 미선택 면 = --seed-color-bg-neutral-weak, 선택됨 = bg-positive-weak + stroke-positive-solid 2px (rv-56)",
+          "reason": "카탈로그 H(정보/조작 구분)·L(상태 표현)을 시트 바탕에 적용한 프로젝트 규칙 — design-rules §14 시트 안 선택 타일 면"
+        },
+        {
+          "decision": "compensation-received = compensation 구조에서 받기 버튼 제거 + \"지갑 환불금으로 들어왔어요\" 한 줄 + 주 버튼 [지갑에서 확인하기](보상 칩 미리 선택)",
+          "reason": "wr-02 · 중복 수령 방지 · usability:피드백",
+          "needsUserConfirm": false,
+          "source": "prd"
+        },
+        {
+          "decision": "customer-support-sheet 공통: BottomSheet · 머리 my-support 64 → 제목 t7 굵게 → 안내 t4 muted → [카카오톡 채널 상담] brandSolid large(주) → [전화 상담] neutralWeak large · 카카오 노랑 쓰지 않음 · 8곳 같은 모양",
+          "reason": "F16 · pc-45 · design-rules §20.7 — 같은 시트는 어느 화면에서 열어도 같은 부품",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "compensation-method-sheet = 머리 issue-compensation 64 → 제목 t7 → 보상 금액 t9 굵게 → [지갑 환불금으로 받기] brandSolid large(유일한 주) → [계좌로 받기] neutralWeak large(사이 x2) + 아래 입금 시기 t4 muted",
+          "reason": "pc-58 · 시트의 유일한 주 버튼은 바로 받는 쪽 · 한 시트에 brandSolid 하나(ui-detail:F)",
+          "needsUserConfirm": false,
+          "source": "prd",
+          "value": "--seed-dimension-x2"
+        }
+      ]
+    },
+    "as-request": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H",
+        "L"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "RadioGroup": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "TextField": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "AttachmentInput": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "DatePicker": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "StageProgress": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "step-name",
+              "value": "--seed-font-size-t4",
+              "source": "ui-detail:A"
+            },
+            "2": {
+              "slot": "step-name-current",
+              "value": "--seed-color-fg-positive-contrast",
+              "source": "ds-spec",
+              "weight": "--seed-font-weight-bold",
+              "note": "LQ-064 지금 단계 이름 = 그린"
+            }
+          },
+          "spacing": {
+            "segGap": {
+              "value": "--seed-dimension-x1_5",
+              "source": "custom-spec"
+            },
+            "barToName": {
+              "value": "--seed-dimension-x2",
+              "source": "ui-detail:B"
+            }
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "as-repair.png (default · out-of-warranty · status) · 머리글"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "status/celebrate.png · submitted 머리글"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "submitted-paid: celebrate 64 · pay-error: pay-fail.png 96(본문 없는 예외) · wallet-insufficient 충전 시트: wallet-charge 64 · paying: 아이콘 없음(ProgressCircle)"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "paying = 입력 폼 읽기 전용 + 하단 버튼이 같은 자리 · 같은 크기에서 ProgressCircle 24 + \"결제하고 있어요\"(brandSolid large loading, aria-disabled). pay-error = 예외 한 모양(96 + t10 + Callout critical + [다시 결제하기]). wallet-insufficient = §16.6 지갑 잔액 부족과 같은 구조. submitted-paid = submitted + 결제 내역 카드 + visit-refund-note 카드 글자",
+          "reason": "screens.json v5 새 상태 — 같은 기능은 같은 모양(usability:일관성) · measure-payment · quote-checkout 의 같은 상태와 같은 규칙 (design-rules §20.7)",
+          "needsUserConfirm": false,
+          "source": "ds-spec"
+        },
+        {
+          "decision": "사진 카드 숫자 0/5 는 추가 칸 안 하나만(카드 머리 오른쪽 삭제) · 빈 사진 칸 = 점선 + + 타일",
+          "reason": "ui-38 · ui-26 · 같은 정보 두 번 강조 금지(ui-detail:H)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:H"
+        }
+      ],
+      "stateNotes": {
+        "as-visit-card": {
+          "value": "status: 맨 위 흰 카드 'A/S 일정' — 방문 일시 t6 굵게(1순위) · 담당 기사 t5. order-detail as-requested 와 같은 모양",
+          "source": "ui-detail:H"
+        },
+        "inspection-fee-note": {
+          "value": "out-of-warranty: 방문비 줄 바로 아래 t4 보조색 한 줄(점검 비용 · 수리 · 부품비는 먼저 알리고 동의). 버튼 변화 없음",
+          "source": "ui-detail:A"
+        },
+        "as-original-master-badge": {
+          "value": "status 의 as-visit-card: order-detail as-requested 와 같은 모양 · 같은 규칙 (§22.7)",
+          "source": "ui-detail:H"
+        }
+      }
+    },
+    "chat": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "TextField": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Snackbar": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ChatBubble": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "message",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:A"
+            },
+            "2": {
+              "slot": "time",
+              "value": "--seed-font-size-t3",
+              "source": "ui-detail:A"
+            }
+          },
+          "spacing": {
+            "padding": {
+              "value": "--seed-dimension-x3",
+              "source": "custom-spec"
+            },
+            "between": {
+              "value": "--seed-dimension-x2",
+              "source": "ui-detail:B"
+            }
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x10",
+          "source": "custom-spec",
+          "note": "chat-bubble.png · 주문 상태 카드 40"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "empty-chat.png · empty 시스템 카드 머리"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "채팅 입력 바는 하단 행동 영역과 같은 자리 · 같은 면(흰 · 위 모서리 r6)",
+          "reason": "주 행동(보내기)이 입력창 옆에 붙어 버튼이 전체 폭이 아님 — F 의 '전체 폭 주 버튼' 예외"
+        },
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "customer-support-sheet 공통: BottomSheet · 머리 my-support 64 → 제목 t7 굵게 → 안내 t4 muted → [카카오톡 채널 상담] brandSolid large(주) → [전화 상담] neutralWeak large · 카카오 노랑 쓰지 않음 · 8곳 같은 모양",
+          "reason": "F16 · pc-45 · design-rules §20.7 — 같은 시트는 어느 화면에서 열어도 같은 부품",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "number-warning 잠긴 [보내기] = §4 비활성 모양(빈 입력과 같음)",
+          "reason": "ui-14",
+          "needsUserConfirm": false,
+          "source": "ui-detail:L",
+          "value": "--seed-color-fg-neutral-subtle"
+        }
+      ]
+    },
+    "masked-call": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Avatar": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ProgressCircle": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "masked-call.png · default · connecting 머리글"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "status/expired.png · out-of-hours 머리글"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "connecting [취소] = neutralOutline medium (연회색 바탕 위 neutralWeak 금지)",
+          "reason": "ui-15",
+          "needsUserConfirm": false,
+          "source": "ui-detail:H",
+          "value": "--seed-color-stroke-neutral-weak"
+        }
+      ]
+    },
+    "my": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "List": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Avatar": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Dialog": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomTabBar": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "tab-label",
+              "value": "--seed-font-size-t3",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-bold"
+            },
+            "2": {
+              "slot": "tab-icon",
+              "value": "--seed-dimension-x6",
+              "source": "custom-spec"
+            }
+          },
+          "spacing": {
+            "height": {
+              "value": "--seed-dimension-x14",
+              "source": "ds-spec"
+            },
+            "iconToLabel": {
+              "value": "--seed-dimension-x1",
+              "source": "ui-detail:B"
+            }
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x10",
+          "source": "custom-spec",
+          "note": "my-profile · my-notification · my-deposit · my-support · my-terms · 메뉴 줄 아이콘 40 칸"
+        },
+        {
+          "value": "--seed-dimension-x10",
+          "source": "custom-spec",
+          "note": "my-wallet.png · 지갑 요약 카드 40"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "customer-support-sheet 공통: BottomSheet · 머리 my-support 64 → 제목 t7 굵게 → 안내 t4 muted → [카카오톡 채널 상담] brandSolid large(주) → [전화 상담] neutralWeak large · 카카오 노랑 쓰지 않음 · 8곳 같은 모양",
+          "reason": "F16 · pc-45 · design-rules §20.7 — 같은 시트는 어느 화면에서 열어도 같은 부품",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "프로필 아바타 폴백 = fg-positive(진한 그린 면) + fg-neutral-inverted 굵은 이니셜(56 칸 t7). 지갑 요약 카드 = wallet 잔액 카드와 같은 부품",
+          "reason": "ui-36 · ui-08",
+          "needsUserConfirm": false,
+          "source": "ui-detail:M",
+          "value": "--seed-color-fg-positive"
+        },
+        {
+          "decision": "support-after-hours = 같은 customer-support-sheet 의 시간 밖 모습: 전화 줄 §4 비활성 모양(tel 링크 없음) + support-hours-note(t4 muted 두 줄까지 · 왼쪽) · 카카오 그대로 눌림. 모든 진입점 8곳이 같은 컴포넌트라 같이 바뀐다",
+          "reason": "screens.json 회차 16 · 눌러도 반응 없는 버튼은 이유를 곁에 말한다",
+          "needsUserConfirm": false,
+          "source": "prd",
+          "value": "--seed-color-fg-neutral-subtle"
+        }
+      ],
+      "stateNotes": {
+        "login-sheet": {
+          "value": "로그인 시트: 한 BottomSheet 안에서 방식 → 약관 → 문자 인증 → 이름 단계가 바뀜. 제목 t7 굵게 · 설명 t5 보조색 · 주 버튼 1개(단계마다 하나, 마지막 [시작하기]). measure-payment 가입 시트와 같은 모양 · 같은 순서",
+          "source": "ui-detail:L"
+        },
+        "support-sheet-additions": {
+          "value": "고객센터 시트: 상담 시간 아래 support-masked-hint t4 보조색 한 줄. [카카오톡 채널로 상담하기] · [전화로 상담하기] 눌러도 시트는 안 닫히고 support-test-notice Dialog 가 위에 뜬다",
+          "source": "ui-detail:F"
+        },
+        "small-screen-menu-label": {
+          "value": "메뉴 라벨 nowrap · keep-all · 줄어들지 않음, 값 칸이 줄어듦(금액 · 보관 중 덩어리별 nowrap) — §23.1",
+          "source": "ui-detail:G"
+        }
+      },
+      "listRowAlignment": {
+        "value": "왼쪽 칸 flex 1 1 0 · min-width 0, 금액/배지/화살표 flex none — 오른쪽 끝 한 세로선(§20.12)",
+        "source": "ui-detail:C",
+        "note": "space-between 사용 안 함"
+      }
+    },
+    "profile-edit": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "TextField": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "my-profile.png (default) · status/sms.png (reauth) · 머리글"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "reauth [인증번호 다시 받기] = neutralWeak medium 전체 폭 + 아래 가운데 ghost medium [인증문자가 안 와요] — 시트와 같은 모양",
+          "reason": "ui-11",
+          "needsUserConfirm": false,
+          "source": "llm-inferred",
+          "value": "--seed-dimension-x10"
+        }
+      ],
+      "listRowAlignment": {
+        "value": "왼쪽 칸 flex 1 1 0 · min-width 0, 금액/배지/화살표 flex none — 오른쪽 끝 한 세로선(§20.12)",
+        "source": "ui-detail:C",
+        "note": "space-between 사용 안 함"
+      }
+    },
+    "notification-settings": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "List": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Switch": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Snackbar": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "my-notification.png · 머리글"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        }
+      ],
+      "stateNotes": {
+        "locked-order-notice-row": {
+          "value": "주문 진행 알림(끌 수 없음) 줄: SEED Switch disabled + checked(비활성 켜짐 = 옅은 진녹)로 다른 켜진 스위치와 모양을 구분 · 줄 누르면 이유 토스트(aria-disabled). 켜고 끌 수 있는 행은 줄 전체를 스위치 라벨로 감싸 줄 전체(높이 x14)가 누르는 영역 — rv-70 · rv-65",
+          "source": "ui-detail:L"
+        },
+        "order-notice-switch-hit-area": {
+          "value": "스위치 보이는 크기는 SEED size 24 그대로 · 누르는 영역 = 줄 전체(--seed-dimension-x14, 최소 --seed-dimension-x10)",
+          "source": "ds-spec"
+        }
+      },
+      "listRowAlignment": {
+        "value": "왼쪽 칸 flex 1 1 0 · min-width 0, 금액/배지/화살표 flex none — 오른쪽 끝 한 세로선(§20.12)",
+        "source": "ui-detail:C",
+        "note": "space-between 사용 안 함"
+      }
+    },
+    "wallet": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "List": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Chip": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomSheet": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "TextField": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Snackbar": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ProgressCircle": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x10",
+          "source": "custom-spec",
+          "note": "my-wallet.png · 잔액 카드 40"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "wallet-charge.png · charge-sheet 머리 64 (default · empty · charging)"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "status/pay-fail.png · charge-error 시트 머리"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "empty-history.png · empty 머리글"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "잔액 카드 = my 지갑 요약과 한 부품 · 라벨과 금액이 한 시작선(아이콘 칸 오른쪽 x3) · 충전금/환불금 행은 카드 아래 전체 폭",
+          "reason": "ui-08 · 같은 정보는 같은 모양(ui-detail:D · usability:일관성)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:D",
+          "value": "--seed-dimension-x3"
+        },
+        {
+          "decision": "내역 칩 5개(전체 · 충전 · 결제 사용 · 환불 입금 · 보상)는 가로 스크롤 없이 flex-wrap · 칩 높이 x10 · 보상 행은 \"+ 금액 + 보상 입금\" 라벨(부호 + 라벨). ?filter=compensation 이면 보상 칩 미리 선택",
+          "reason": "wr-02 · screens.json v5 · 360 넘침 0(§13)",
+          "needsUserConfirm": false,
+          "source": "prd",
+          "value": "--seed-dimension-x10"
+        },
+        {
+          "decision": "충전 입력값은 10,000원 형식(천 단위 쉼표 + 원 접미) 표시",
+          "reason": "ui-22 · §3 통화 형식",
+          "needsUserConfirm": false,
+          "source": "ui-detail:I"
+        },
+        {
+          "decision": "환불금 줄 [계좌로 받기] = neutralWeak medium(누르는 영역 x10 이상) · 환불금 0원이면 §4 비활성 모양 + 바로 아래 이유 한 줄 · 충전금 줄에는 버튼 없음",
+          "reason": "pc-57 · 눌러도 반응 없는 버튼을 두지 않고 이유를 말한다(usability:오류예방)",
+          "needsUserConfirm": false,
+          "source": "prd",
+          "value": "--seed-dimension-x10"
+        },
+        {
+          "decision": "refund-account-sheet = 머리 my-wallet 64 → 제목 t7 → 신청 금액 회색 면 카드(t9 굵게) → 은행 Select · 계좌번호 · 예금주(같은 outline large, 사이 x3) → 입금 시기 t4 muted 왼쪽 → [환불 신청하기] brandSolid large. refund-requesting = 같은 자리 ProgressCircle + \"신청하고 있어요\" · 입력 readOnly. refund-error = 버튼 위 Callout critical + [다시 시도](입력 유지, 머리 pay-fail 64). refund-requested = 시트 닫힘 + 토스트 + 화면 위 신청 완료 카드(그린 체크 + 금액 한 줄 + 계좌 끝 4자리 · 입금 시기)",
+          "reason": "screens.json 회차 16 · 같은 입력 부품 = withdraw.refund-account(ui-31) · 같은 기능은 같은 모양",
+          "needsUserConfirm": false,
+          "source": "ds-spec",
+          "value": "--seed-dimension-x3"
+        }
+      ],
+      "listRowAlignment": {
+        "value": "왼쪽 칸 flex 1 1 0 · min-width 0, 금액/배지/화살표 flex none — 오른쪽 끝 한 세로선(§20.12)",
+        "source": "ui-detail:C",
+        "note": "space-between 사용 안 함"
+      }
+    },
+    "deposit": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "G",
+        "H",
+        "I"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "List": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Badge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomSheet": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x10",
+          "source": "custom-spec",
+          "note": "my-deposit.png · 합계 카드 40"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "empty-history.png · empty 머리글"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        }
+      ],
+      "listRowAlignment": {
+        "value": "왼쪽 칸 flex 1 1 0 · min-width 0, 금액/배지/화살표 flex none — 오른쪽 끝 한 세로선(§20.12)",
+        "source": "ui-detail:C",
+        "note": "space-between 사용 안 함"
+      }
+    },
+    "withdraw": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "카드 사이 x3 (§2)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 상단 가운데 블록 x6 (§1). 아이콘 칸 왼쪽 끝 = 카드 안쪽 시작선"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역 · 탭 바 · 채팅 입력 바(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "RadioGroup": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Select": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "TextField": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Dialog": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "withdraw-wave.png (default) · 머리글"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "status/issue.png (blocked) · my-wallet.png (refund-account) · 머리글"
+        }
+      ],
+      "uncataloged": [
+        {
+          "decision": "3D 아이콘 칸 = 고정 정사각 · object-fit contain · 칸 왼쪽 끝 = 카드 안쪽 시작선 · 칸 위 여백 = 카드 안쪽 좌우 값 · 아이콘별 보정 없음 · 선택 타일은 72 칸",
+          "reason": "카탈로그 D(정렬)를 아이콘에 적용한 프로젝트 규칙 (design-rules §14 · 사용자 피드백). 72 = x16 + x2 (SEED 에 x18 토큰 없음)"
+        },
+        {
+          "decision": "두 카드 모두 제목(t7 굵게) + 같은 글머리(엑스 fg-critical · 체크 fg-positive-contrast) · 은행 · 계좌 입력은 같은 outline large 모양",
+          "reason": "ui-30 · ui-31",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A",
+          "value": "--seed-color-fg-critical"
+        },
+        {
+          "decision": "refund-account: 은행 · 계좌번호 · 예금주 세 입력 = wallet 환불 계좌 시트와 같은 부품 · 같은 outline large · 환불 금액 줄 아래 입금 시기(refund-timing-note)",
+          "reason": "pc-56 · pc-57 · ui-31",
+          "needsUserConfirm": false,
+          "source": "ui-detail:D",
+          "value": "--seed-dimension-x3"
+        }
+      ]
+    },
+    "splash": {
+      "rulesApplied": [
+        "A",
+        "D",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x6",
+          "source": "custom-spec",
+          "note": "로고와 오류 안내 사이 x6 (오류 상태만 — 오류 상태는 로고를 그리지 않는 예외 한 모양이라 실제로는 쓰이지 않음)"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x6",
+          "source": "custom-spec",
+          "note": "모든 요소 가운데 정렬 · 좌우 x6 안쪽"
+        },
+        "exceptions": []
+      },
+      "components": {
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ImageFrame": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "스플래시 바탕 = 연회색(basement) · 로고(opk Master 새 로고) 가로 160(x16 × 2.5 · 원본 242 의 2/3, 상한 200 안) 고정 · 진녹 전면 바탕은 쓰지 않는다",
+          "value": "--seed-color-bg-layer-basement · --seed-dimension-x16",
+          "reason": "다음 화면(온보딩 · 로그인 시작)과 같은 바탕이라 전환이 끊기지 않고, 방향 B(연회색 + 흰 카드)를 벗어나지 않는다",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "splash.error = 예외 한 모양: network-error 96 → t10 제목 → 보조 t6 → 아래 고정 흰 행동 영역 [다시 시도] brandSolid large. 로고 · 작은 가운데 medium 버튼 폐기",
+          "reason": "ui-07 · 진입점이 달라도 같은 오류는 같은 모양(usability:일관성) · pv-31(연회색 바탕 위 neutralWeak 금지)은 하단 흰 영역으로 해결",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F",
+          "value": "--seed-color-bg-brand-solid"
+        },
+        {
+          "decision": "로고 = opk Master(assets-source/logo/opk-master-logo.svg → public/assets/brand/opk-master-logo.svg, 242×69) 가로 160 가운데 · 아래 높이 ≈ 46. 로고 자체 색(#444445 · #F4511E · #4BA94F)은 브랜드 아트워크라 파일 그대로 — UI 토큰에 대입하지 않는다(§20.22)",
+          "value": "--seed-dimension-x16",
+          "reason": "사용자 결정(2026-11-11) — 새 로고 교체. 연회색 바탕(#F2F3F5) 위에서 글자 #444445 는 대비 8.8:1, 주황 알약 안 흰 글자는 아트워크라 대비 규칙 밖(큰 글자 · 로고타입 예외)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        }
+      ]
+    },
+    "onboarding": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "글 칸과 진행 점 x4 · 그래픽 칸과 글 칸 x6 · 가운데 묶음은 세로 가운데 정렬 · 하단 행동 영역 위 x3 (onb-2·4)"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x6",
+          "source": "ui-detail:C",
+          "note": "그래픽 칸 아래 글 칸 x6 · 제목과 보조 x4"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x6",
+          "source": "custom-spec",
+          "note": "가운데 묶음 좌우 x6 · 모든 글 가운데 정렬 · 카드 없음"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역(전체 폭)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Flex": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ImageFrame": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "PageDots": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "current-dot",
+              "value": "--seed-dimension-x6",
+              "source": "custom-spec",
+              "note": "현재 점 길이 x6 · 높이 x2 · 진녹"
+            },
+            "2": {
+              "slot": "other-dot",
+              "value": "--seed-dimension-x2",
+              "source": "custom-spec"
+            }
+          },
+          "spacing": {
+            "gap": {
+              "value": "--seed-dimension-x2",
+              "source": "custom-spec"
+            }
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "온보딩 면 정리 — 연회색 basement 바탕 + 흰 카드 + 위 모서리 둥근 하단 판 3겹을 없애고 화면 전체를 bg-layer-default 한 면으로. 하단 행동 영역은 별도 배경 · 둥근 모서리 없음",
+          "value": "--seed-color-bg-layer-default",
+          "reason": "면이 3겹이라 하단 판이 바텀시트로 오해됨 (onb-1) · 사용자 A안 확정",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "세로 균형 — [그래픽(고정 x16×3.75=240) → 제목·보조 → 점]을 앱 바와 하단 영역 사이에서 세로 가운데 정렬. 글 칸은 제목 t11 두 줄 + x4 + 보조 두 줄 높이 고정이라 장이 바뀌어도 자리 같음 · pv-45: 글 칸은 아래 정렬(flex-end) — 제목이 한 줄이어도 보조 글 ↔ 진행 점 간격이 늘 x4 로 같고, 남는 높이는 그래픽 ↔ 제목 사이로 간다",
+          "value": "--seed-dimension-x16",
+          "reason": "그림이 카드 아래에 붙어 위 40% 가 비던 문제 · flex 1 이라 기기 높이마다 위치가 흔들림 (onb-2·3)",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "진행 점을 글 묶음 바로 아래(묶음의 마지막)로, 버튼과 떨어뜨려 소속 분명히",
+          "value": "--seed-dimension-x4",
+          "reason": "점이 카드 · 버튼 어디에도 속하지 않아 보임 (onb-4)",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "상단 앱 바 높이 x14 → x12(건너뛰기 누르는 영역 x12 와 같음), 배경 없음",
+          "value": "--seed-dimension-x12",
+          "reason": "상단 56px 낭비 · 건너뛰기 터치 영역은 유지 (onb-5 · ux-36)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "제목 t10 → t11 굵게, 제목–보조 간격 x3 → x4 (위계 강화)",
+          "value": "--seed-font-size-t11",
+          "reason": "제목과 보조가 붙어 위계가 약함 (onb-6) · 360 폭 제목 두 줄 이내인지 prototype 에서 재측정 필요",
+          "needsUserConfirm": false,
+          "source": "ui-detail:A"
+        },
+        {
+          "decision": "3D 그래픽 접지 — 그림 아래 bg-neutral-weak 타원(폭 64% · 높이 x5 · blur x2) 은은한 바닥 그림자",
+          "value": "--seed-color-bg-neutral-weak",
+          "reason": "흰 면 위에서 떠 보임 (onb-7). 그림자 형태는 SEED 카탈로그에 없어 CSS 장식으로 처리",
+          "needsUserConfirm": true,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "[건너뛰기] = 우상단 ghost medium 보조색 · 누르는 영역 x12 이상 · 주 버튼만 brandSolid (유지)",
+          "value": "--seed-dimension-x12",
+          "reason": "주 행동 우세 (ui-detail:F) · ux-36 · ux-42",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "진행 점 비선택 = --seed-color-fg-neutral-subtle(3:1 이상) (유지)",
+          "value": "--seed-color-fg-neutral-subtle",
+          "reason": "ui-17",
+          "needsUserConfirm": false,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "3D 그래픽 4장(onboard-price · master · care · login-hero)은 §20.22 색 변환본을 쓴다 — 서브 그린 #51B95E 로 이동해 PageDots 현재 점(bg-positive-solid)과 같은 톤. 주황 포인트가 들어간 재생성본(asset-prompts-v3.md)이 오면 같은 파일명으로 교체",
+          "value": "--seed-color-bg-positive-solid",
+          "reason": "진녹 3D 와 밝은 그린 점의 두 톤 문제 해소(사용자 결정 2026-11-11)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:M"
+        }
+      ]
+    },
+    "login-start": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x2_5",
+          "source": "custom-spec",
+          "note": "방식 버튼 사이 x2_5 · 버튼 묶음과 [둘러보기] 사이 x3"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C",
+          "note": "그래픽 원 → 로고 → 제목 사이 x3 (로고 + 제목은 한 덩어리) · 위 칸 세로 가운데 · 안쪽 좌우 x6 · 위아래 x4 (design-rules §20.19)"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x5",
+          "source": "custom-spec",
+          "note": "방식 묶음 안쪽 좌우 x5 · 위 x3 · 둥근 판 없음(바탕 bg-layer-default 한 면) · 상단 블록은 가운데 정렬 좌우 x6"
+        },
+        "exceptions": []
+      },
+      "components": {
+        "ImageFrame": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomSheet": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "TextField": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Checkbox": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Badge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ProgressCircle": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "SocialLoginButton": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "kakao-label",
+              "value": "--seed-font-weight-bold",
+              "source": "custom-spec",
+              "note": "카카오(주)만 굵게"
+            },
+            "2": {
+              "slot": "other-label",
+              "value": "--seed-font-weight-medium",
+              "source": "ui-detail:F"
+            }
+          },
+          "spacing": {
+            "symbolInset": {
+              "value": "--seed-dimension-x5",
+              "source": "custom-spec"
+            },
+            "gap": {
+              "value": "--seed-dimension-x2_5",
+              "source": "custom-spec"
+            }
+          }
+        },
+        "QuestionProgress": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "step-label",
+              "value": "--seed-font-size-t4",
+              "source": "custom-spec",
+              "weight": "--seed-font-weight-bold"
+            }
+          },
+          "spacing": {
+            "barGap": {
+              "value": "--seed-dimension-x1_5",
+              "source": "custom-spec"
+            }
+          }
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "로그인 방식 4개 중 진하게 채우는 것은 카카오 하나(공식 노랑). 네이버 · Apple · 휴대폰은 흰 면 + 얇은 선(한 단계 낮게). [둘러보기]는 ghost",
+          "value": "--seed-font-weight-bold · --seed-font-weight-medium",
+          "reason": "계약(카카오만 진하게) + 브랜드 가이드(노랑 공식 버튼) 동시 충족. brandSolid(진녹)는 error 의 [다시 시도] 하나만 예외(§19.8) — 그 밖 상태 주 버튼은 노랑 하나 (design-rules §19.3)",
+          "needsUserConfirm": false,
+          "source": "prd"
+        },
+        {
+          "decision": "카카오 노랑 · 85% 검정 글 · 네이버 초록 N 은 SEED 토큰이 아닌 브랜드 공식 색 — stack.json projectVars(--op-social-*) 로 등록해야 앱 코드에서 쓸 수 있다",
+          "value": "--op-social-kakao-bg · --op-social-kakao-fg · --op-social-naver-mark",
+          "reason": "lint-tokens 가 토큰 밖 색 직접값을 막는다. 공식 심볼 파일은 아직 없음 — 자리만 정의",
+          "needsUserConfirm": true,
+          "source": "ds-spec"
+        },
+        {
+          "decision": "처리 중(signing-in) = 네 방식 모두 잠그고 고른 방식 버튼 안에 ProgressCircle + 진행 글, 나머지는 심볼 · 글 · 면이 함께 opacity 0.4. 카카오 노랑도 같은 방식으로 흐려진다",
+          "value": "--seed-dimension-x2_5",
+          "reason": "pv-29 · 카카오만 진하게 남아 누를 수 있어 보이던 문제. SEED ActionButton loading 은 스피너를 그리지 않아 ProgressCircle 을 버튼 안에 직접 넣는다(이름 저장 중 pv-32 도 같은 방식)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:L"
+        },
+        {
+          "decision": "login-start.error = Callout critical 바로 아래 같은 묶음(간격 x2)에 [다시 시도](retry-login · brandSolid medium · 전체 폭 · 진녹 면 + 흰 글 대비 4.98) — 직전 방식을 다시 연다. 방식 버튼 · [둘러보기] 유지. error 에서만 진녹 brandSolid 를 쓴다(rv-89). 높이 medium 40 그대로 → 히어로 136 · 360×844 첫 화면 [둘러보기] 끝 832 유지",
+          "value": "--seed-color-bg-brand-solid · --seed-dimension-x2",
+          "reason": "pv-30 · 계약 주 행동 retry-login(single) · rv-89: 회색 neutralWeak 는 노랑 카카오보다 약해 계약 주 행동이 가장 약했다. design-rules §19.8",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "모든 로그인 · 가입 시트의 눌리지 않는 이유 줄(약관 [다음] · 인증번호 받기 · 시작하기 위) = 왼쪽 정렬 한 규칙, t4 보조색, 주 버튼 바로 위 간격 x3",
+          "value": "--seed-font-size-t4 · --seed-color-fg-neutral-muted · --seed-dimension-x3",
+          "reason": "rv-91 · 같은 역할 줄이 시트마다 달리 놓임. 시트 제목 · 설명 · 라벨이 모두 왼쪽 정렬이라 같은 시작선에 맞춘다(ui-detail:D)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:D"
+        },
+        {
+          "decision": "시트 단계 표시 글자 오른쪽 끝 ↔ 닫기 버튼 왼쪽 끝 최소 간격 x3(12px) — 줄 오른쪽 안쪽 비움은 닫기 버튼 자리 + x3 이상, 측정으로 확인",
+          "value": "--seed-dimension-x3 · --seed-dimension-x14",
+          "reason": "rv-86 · 앱에서 측정 간격 0. 시안 360 · 390 · 430 측정 12. 근접 법칙 · ui-detail:B",
+          "needsUserConfirm": false,
+          "source": "ui-detail:B"
+        },
+        {
+          "decision": "이름 저장 중 입력칸 = disabled 가 아닌 읽기 전용(readOnly): 글자 fg-neutral 유지(대비 4.5:1 이상), 잠김은 면 bg-layer-basement 로 표현, 진행 표시는 버튼이 맡음",
+          "value": "--seed-color-fg-neutral · --seed-color-bg-layer-basement",
+          "reason": "rv-87 · disabled 글자색이 1.36:1 로 사라진 듯 보임. 시안 측정 15.49:1. ui-detail:L 상태 표현은 면으로, 글자는 읽히게",
+          "needsUserConfirm": false,
+          "source": "ui-detail:L"
+        },
+        {
+          "decision": "error 의 [다시 시도] = brandSolid large(카카오와 같은 높이) · \"채움 버튼 하나\"는 OPK 면 색(진녹) 기준이며 카카오 공식 노랑 면(제3자 브랜드 가이드)은 계산에서 제외 · error 히어로 칸 136 → 120",
+          "reason": "ui-06 · 위계를 크기 · 순서 · 위치로 만든다(design-rules §20.4). 카카오 공식 면 · 글은 바꾸지 않는다",
+          "needsUserConfirm": true,
+          "source": "ui-detail:F",
+          "value": "--seed-color-bg-brand-solid"
+        },
+        {
+          "decision": "단계 표시 라벨 칸 폭 고정(calc(x16 * 1.5)) · 단계 1개 시트(기존 회원 인증)는 막대 · 라벨 숨김",
+          "reason": "ui-34",
+          "needsUserConfirm": false,
+          "source": "ui-detail:D",
+          "value": "--seed-dimension-x16"
+        },
+        {
+          "decision": "login-start 면 = 온보딩과 같은 bg-layer-default 한 면. 둥근 흰 판 · 회색 바탕 폐기. 위 칸 [3D 그래픽(옅은 진녹 원) → 로고 128 + 제목 t10 한 덩어리] 세로 가운데, 아래 방식 4 + 둘러보기. 위 · 아래 빈 칸 같게(390×844: 77 · 77)",
+          "value": "--seed-color-bg-layer-default · --seed-color-bg-positive-weak · --seed-radius-full · --seed-dimension-x16 · --seed-dimension-x3",
+          "reason": "로고가 캡션처럼 끼어 위계 최약 · 노랑이 가장 채도 높음 · 온보딩과 흐름 끊김 · 회색 빈 공간 (사용자 요청 · design-rules §20.19)",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "로고(opk Master 새 로고, ® 없음) 가로 128(x16 × 2 · 높이 ≈ 36) — 이전 96 + ® clip-path 처리는 폐기(CSS clip-path 삭제). 제목 바로 위 한 덩어리 간격 x3 유지",
+          "value": "--seed-dimension-x16 · --seed-dimension-x3",
+          "reason": "새 로고에는 ® 가 없어 잘라 낼 것이 없다. 알약 모양이라 가로 128 에서도 이전 96 보다 크게 읽힌다. 확대 상한 200(원본이 0.5 단위 픽셀 트레이스) 안 — §20.22",
+          "needsUserConfirm": false,
+          "source": "ui-detail:F"
+        },
+        {
+          "decision": "브랜드 색 hex 는 brand.css 한 곳에서 SEED 브랜드 의미 토큰 8개(주황)와 SEED positive 의미 토큰 8개(그린)의 값으로 직접 대입한다. --op-brand-* 폐기, 소셜 3색만 --op-social-* 예외 유지. 로그인 그래픽 뒤 원 = bg-positive-weak(3D 는 §20.22 변환 그린). 카카오 노랑 옆 주황은 error 의 [다시 시도] 한 곳뿐 — §20.21",
+          "value": "--seed-color-bg-brand-solid · --seed-color-bg-positive-weak",
+          "reason": "SEED green 팔레트는 #117956 계열 청록이라 대체하면 브랜드 색 변경 — 사용자 결정 필요. 하네스 lint 예외 지원도 코디네이터 결정 필요 (design-rules §20.19)",
+          "needsUserConfirm": true,
+          "source": "ui-detail:F"
+        }
+      ],
+      "stateNotes": {
+        "small-screen-hero": {
+          "value": "높이 700 이하: 히어로 칸 128 · 이미지 112(error 와 같은 값) — default · existing-member 에도. 방식 4 + 둘러보기 첫 화면 — §23.2",
+          "source": "ui-detail:F"
+        }
+      }
+    },
+    "case-list": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x2",
+          "source": "custom-spec",
+          "note": "사례 카드 사이(홈 case-feed 와 같음) — 칩 줄 ↔ 카드 그리드는 칩 줄 아래 x4"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x4",
+          "source": "ui-detail:C",
+          "note": "앱 바 · 칩 줄 아래 x4 에서 카드 시작"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x5",
+          "source": "custom-spec",
+          "note": "칩 줄 · 카드 그리드 좌우 x5 — 같은 왼쪽 시작선(칩 첫 칸 왼쪽 끝 = 카드 왼쪽 끝). 앱 바 뒤로 가기는 x2 안쪽 + 누름 영역 x12 라 아이콘이 x5 쯤에 놓임"
+        },
+        "exceptions": [
+          {
+            "element": "칩 줄 오른쪽 끝(가로 넘김 — 마지막 칩이 화면 밖으로 이어짐)",
+            "fullBleed": true
+          }
+        ]
+      },
+      "components": {
+        "Flex": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Grid": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ImageFrame": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Badge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Chip": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomSheet": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "List": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "StarRating": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": {
+              "slot": "rating-number",
+              "value": "--seed-font-size-t5",
+              "source": "ui-detail:A",
+              "weight": "--seed-font-weight-bold"
+            }
+          }
+        },
+        "PageDots": {
+          "kind": "custom",
+          "spacing": {
+            "dotGap": {
+              "value": "--seed-dimension-x2",
+              "source": "custom-spec"
+            }
+          }
+        }
+      },
+      "iconPlacement": [
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "empty-history.png · empty 머리글 96(§20.3, 새 그림 없음)"
+        },
+        {
+          "value": "--seed-dimension-x16",
+          "source": "custom-spec",
+          "note": "status/network-error.png · error 머리글 96"
+        }
+      ],
+      "stateNotes": {
+        "default": {
+          "value": "전체 · 칩 [전체] 선택 · 카드 2열 · 실제 후기 먼저 예시 뒤",
+          "source": "prd"
+        },
+        "filtered": {
+          "value": "종류 칩 하나 선택 · 같은 종류만 · 실제 0건이어도 예시가 있으면 예시 배지와 함께 이 모습(empty 아님)",
+          "source": "prd"
+        },
+        "from-measure": {
+          "value": "실측 의뢰에서 들어온 맥락 — 머리 뒤로가기에 글자 실측 의뢰로 · 시트 행동은 [이 문으로 고르기] 하나. 맥락은 칩 · loading · empty · error 를 거쳐도 유지된다",
+          "source": "prd"
+        },
+        "loading-empty-error": {
+          "value": "맥락 있음 · 없음 모두 머리 뒤로가기 글자(실측 의뢰로 유무) 말고는 같은 모습 — 칩 한 줄은 loading · empty 에서 그대로, error 는 예외 한 모양(칩 없음)",
+          "source": "prd"
+        },
+        "from-door": {
+          "value": "앱 바 제목 숨김. 뒤로가기 '{door} 상세로' 줄임표 없이 nowrap 한 줄(앱 바 폭 안, 360 포함 · measure 로 확인)",
+          "source": "prd"
+        }
+      },
+      "uncataloged": [
+        {
+          "decision": "도어 종류 칩 9개(전체 + 8종)는 한 줄 가로 넘김(overflow-x auto · wrap 금지 · 스크롤바 숨김) · 선택된 칩이 화면 밖이면 보이는 자리로 스크롤",
+          "reason": "screens.json purpose 가 가로로 넘김으로 계약 — wallet 내역 칩 5개(flex-wrap 한 줄)와 달리 9개는 360 한 줄에 못 들어간다. 칩 모양 · 선택 표시는 wallet · §20.15 와 같은 chip-pick(일관성)",
+          "needsUserConfirm": false,
+          "source": "prd",
+          "value": "--seed-dimension-x2"
+        },
+        {
+          "decision": "칩 높이 36(Chip medium) · 누름 영역 세로 x10 이상(::after inset 위아래 x1)",
+          "reason": "§2 rv-65 누르는 영역 · wallet 내역 칩과 같은 규칙",
+          "needsUserConfirm": false,
+          "source": "ds-spec",
+          "value": "--seed-dimension-x10"
+        },
+        {
+          "decision": "뒤로가기 글자(from=measure 의 실측 의뢰로)는 t5 Medium · 아이콘 오른쪽 x1 · 한 줄(white-space nowrap) · 제목은 앱 바 가운데에 그대로(양쪽 열 1fr · 가운데 auto)",
+          "reason": "precheck 회차 22 의견 — 맥락 있는 모든 상태에서 같은 글자. 360 에서 제목이 밀리지 않는 것을 시안 측정으로 확인(390 시안 · 360 은 P4 측정)",
+          "needsUserConfirm": false,
+          "source": "llm-inferred",
+          "value": "--seed-font-size-t5"
+        },
+        {
+          "decision": "사례 카드 누름 · 예시 배지 · 카드 구조는 홈 case-card 와 같은 부품(§20.13) — 목록에서는 카드 2행 이상이라 카드 아래 여백 = 그리드 아래 x6",
+          "reason": "일관성(같은 정보 같은 모양)",
+          "needsUserConfirm": false,
+          "source": "ds-spec",
+          "value": "--seed-dimension-x6"
+        },
+        {
+          "decision": "empty 의 [전체 사례 보기] = neutralOutline medium(선 있는 버튼) 하나(brandSolid 없음)",
+          "reason": "screens.json purpose 의 보조 행동(§20 empty 행 · 라운드 23 에서 선 있는 버튼으로 확정) · 칩 한 줄이 남아 있어 다른 종류를 바로 고를 수 있어 막다른 곳이 아니다. F 주 행동 우세는 이 상태에 다른 행동이 없어 유지",
+          "needsUserConfirm": false,
+          "source": "prd",
+          "value": "--seed-color-fg-neutral"
+        }
+      ]
+    },
+    "door-detail": {
+      "rulesApplied": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "F",
+        "G",
+        "H",
+        "L"
+      ],
+      "section": {
+        "between": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "섹션 카드 사이 x3"
+        },
+        "headerToContent": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:C"
+        },
+        "betweenCards": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "새 카드(열림 모션 · 어울리는 공간 · 움직임 · 맞춤 옵션 · 특징)도 카드 사이 x3 · 안쪽 위아래 x6 좌우 x5"
+        },
+        "betweenGroups": {
+          "value": "--seed-dimension-x8",
+          "source": "ui-detail:C",
+          "note": "§29.1 1차 → 2차 묶음 사이"
+        },
+        "innerSpacing": {
+          "value": "--seed-dimension-x3",
+          "source": "ui-detail:B",
+          "note": "§29.6 카드 안 두 단계: 요소 사이 x3 · 묶음 사이 x5"
+        },
+        "innerGroupGap": {
+          "value": "--seed-dimension-x5",
+          "source": "ui-detail:B"
+        }
+      },
+      "alignment": {
+        "left": {
+          "value": "--seed-dimension-x4",
+          "source": "custom-spec",
+          "note": "카드 바깥 x4 · 안쪽 x5 · 위아래 x6"
+        },
+        "exceptions": [
+          {
+            "element": "하단 행동 영역(전체 폭) · 사례 가로 넘김(왼쪽 x4 시작 · 오른쪽 끝까지)",
+            "fullBleed": true
+          }
+        ],
+        "name-card": {
+          "value": "start",
+          "source": "prd",
+          "note": "v11 이름 카드 문 이름 · 한 줄 설명 왼쪽 정렬(아래 카드와 같은 정렬)"
+        }
+      },
+      "components": {
+        "Text": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Box": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ActionButton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "ImageFrame": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Skeleton": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "BottomSheet": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "List": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Flex": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Callout": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Badge": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Grid": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        },
+        "Icon": {
+          "kind": "seed",
+          "internal": {
+            "source": "ds-spec"
+          }
+        }
+      },
+      "hierarchy": {
+        "1": {
+          "slot": "door-name",
+          "value": "--seed-font-size-t10",
+          "source": "ui-detail:A"
+        },
+        "2": {
+          "slot": "card-title-grade1",
+          "value": "--seed-font-size-t8",
+          "source": "ui-detail:A",
+          "note": "§29.1 1차 카드 제목(설치 조건 · 가격)"
+        },
+        "3": {
+          "slot": "card-title-grade2-3",
+          "value": "--seed-font-size-t6",
+          "source": "ui-detail:A",
+          "note": "§29.1 2차 · 3차 카드 제목(t7 폐기)"
+        },
+        "4": {
+          "slot": "body-judgement",
+          "value": "--seed-font-size-t5",
+          "source": "ui-detail:A",
+          "note": "§29.2 판단 문장은 t5 이상"
+        },
+        "5": {
+          "slot": "meta",
+          "value": "--seed-font-size-t4",
+          "source": "ui-detail:A",
+          "note": "§29.2 메타만 · 카드 안 1줄 이내"
+        }
+      },
+      "primaryAction": {
+        "element": "check-fit",
+        "value": "brandSolid large 하단 고정 - 화면에 하나",
+        "source": "ui-detail:F"
+      },
+      "stateNotes": {
+        "default": {
+          "value": "머리 카드(3D 아이콘 버튼 + 안내 메타 · 이름(별칭) t10 · 한 줄 · 공간 칩 outline t4) > 설치 조건(1차 t8 · 라벨 t5 · 위에서 본 3D 그림 + 이름표 · 구분선 · 확인 줄 t5 · 참고용 t5 보조색) > 대략 가격대(1차 t8 · 가격 t9 · 안내 문장마다 한 줄 t5) > [x8] 움직임의 특징(2차 t6) > 장점과 단점(2차 t6 · 같은 체계 +/−) > 이 문 시공 사례(카드 없는 묶음) > 맞춤 옵션 + 이 문의 특징(3차 한 카드 · 선 아이콘 없음) > 하단 [우리 집에 달 수 있는지 확인]. 눌리는 것은 문 아이콘 · 사례 카드뿐",
+          "source": "ui-detail:C"
+        },
+        "loading": {
+          "value": "맨 위 3D 아이콘 자리 스켈레톤은 카드 밖(default 와 같은 모양) · 그 아래 이름 카드 · 섹션 카드 스켈레톤 · 하단 행동 없음",
+          "source": "prd"
+        },
+        "error": {
+          "value": "case-list.error 와 같은 예외 머리글 + [다시 시도]",
+          "source": "ui-detail:F"
+        },
+        "case-detail-sheet": {
+          "value": "홈과 같은 시트에서 [이 문으로 가격 알아보기]만 뺀다 - 닫기만",
+          "source": "prd"
+        },
+        "icon-open": {
+          "value": "default 와 같은 순서 · 같은 블록. 문 아이콘이 열린 모습(aria-pressed=true)이고 안내 글자가 '눌러서 닫기'로 바뀐 상태. 전환 없이 열린 채 시작",
+          "source": "prd"
+        },
+        "icon-toggle": {
+          "value": "문 아이콘 버튼 calc(x16*2.5) 정사각 가운데 · 아래 안내 t4 보조색 한 줄(링크 색 · 밑줄 · 화살표 없음) · 눌림 scale s98 · 이름과 x4 이상 간격",
+          "source": "ui-detail:F"
+        },
+        "cases-many": {
+          "value": "default 와 같은 순서 · 같은 블록. 사례 구간만 다름 — 사례 카드 3장 + 끝 '사례 더 보기 ›' 글자 카드(door-cases-more): 사례 카드와 같은 폭(x16*2.5) · 사진 자리 높이에 맞춘 연한 면(bg-neutral-weak) 글자 카드(사진 없음) + 글자 t5 Medium + › 로 눌러 볼 수 있어 보임. 누르면 case-list from-door 로 이동(시트 열지 않음). 주 행동은 check-fit 하나",
+          "source": "prd"
+        },
+        "requirements-label-col": {
+          "value": "설치 조건 라벨 열 폭 calc(--seed-dimension-x16 * 1.5)(96) = 아이콘 x5 + 간격 x2 + 라벨 '열릴 자리' 한 줄(nowrap). 세 줄 라벨 열 폭 · 줄 높이 같고 값 시작 x 같음 (rv-178)",
+          "source": "custom-spec"
+        },
+        "example-case-photos": {
+          "value": "피벗 · 양개 슬라이딩 예시 사례 1장 — 사진 public/assets/photo/door-types/pivot.webp · bi-parting-sliding.webp, 기존 예시 사례 카드 규칙 그대로('예시' 배지 · 1장 = 폭 가득 한 장 카드)",
+          "source": "prd"
+        }
+      },
+      "lineBreak": {
+        "rule": "제목 · 한 줄 설명 text-wrap: balance · word-break keep-all",
+        "source": "ui-detail:G"
+      },
+      "uncataloged": [
+        {
+          "decision": "문 아이콘 전환 길이 1초 안팎을 SEED duration 곱셈(calc(var(--seed-duration-d6) * 3) = 0.9초)으로 만든다",
+          "value": "--seed-duration-d6",
+          "reason": "SEED 최대 길이 d6=300ms 라 0.9초는 토큰 하나로 안 된다. 직접 ms 대신 토큰 곱 — lint-tokens 가 calc 곱을 허용하는지 빌더가 확인(안 되면 기존 --op-motion-slow 직접값 예외처럼 사용자 결정 필요)",
+          "needsUserConfirm": true,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "전환 중 문 종류 방향 이동의 회전 각도(12도 이하) · scaleX(0.9~0.94) 값",
+          "value": "--seed-dimension-x3",
+          "reason": "이동 거리는 --seed-dimension-x3 토큰이지만 각도 · 배율에 대응하는 SEED 토큰이 없다. 의미를 전하지 않는 보조 느낌이라 작게(12도 · 6~10%) 한정",
+          "needsUserConfirm": true,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "맞춤 옵션 6개를 칩이 아닌 2열 글자 목록으로 둔다",
+          "value": "--seed-dimension-x2",
+          "reason": "어울리는 공간 칩(Badge)과 같은 모양이면 둘 다 누르는 것처럼 읽힐 수 있어 모양을 나눴다",
+          "needsUserConfirm": true,
+          "source": "ui-detail:H"
+        },
+        {
+          "decision": "선 아이콘을 목록 줄에서 없애고, 앞으로 그릴 선 아이콘은 24 viewBox · stroke 1.5 · round 한 세트로 icons.tsx 에만 둔다(§29.5). SEED 아이콘 패키지 미설치로 이름 확인 불가",
+          "value": "--seed-dimension-x5",
+          "reason": "카탈로그에 목록 줄 아이콘 룰 없음 — rv-189. 패키지 설치 시 SEED 아이콘 교체 여부 사용자 확인",
+          "needsUserConfirm": true,
+          "source": "llm-inferred"
+        },
+        {
+          "decision": "장점/단점 구분 기호(+ / −)를 글자로 그린다 · 정보 구분에 초록을 쓰지 않는다",
+          "value": "--seed-color-bg-neutral-weak",
+          "reason": "rv-188 — 카탈로그에 장단점 표기 룰 없음. 색 대신 기호 + 같은 체계",
+          "needsUserConfirm": true,
+          "source": "ui-detail:A"
+        }
+      ],
+      "motion": {
+        "total": {
+          "value": "--seed-duration-d6",
+          "source": "custom-spec",
+          "note": "전환 한 번 = calc(d6 x 3) = 0.9초 · 누를 때만(자동 재생 없음)"
+        },
+        "crossfade": {
+          "value": "--seed-timing-function-easing",
+          "source": "ds-spec",
+          "note": "나가는 그림 1→0 · 들어오는 그림 0→1 동시"
+        },
+        "direction": {
+          "value": "--seed-dimension-x3",
+          "source": "custom-spec",
+          "note": "문 종류별 이동 거리 상한 x3(design-rules 25.3)"
+        },
+        "pressed": {
+          "value": "--seed-scale-s98",
+          "source": "ds-spec",
+          "note": "눌림 scale · 길이 --seed-duration-pressed-scale"
+        },
+        "reduced": {
+          "value": "prefers-reduced-motion: reduce → 전환 없이 즉시 교체(상태 아님 · 동작 규칙)",
+          "source": "prd"
+        }
+      },
+      "colors": {
+        "value": "장점·단점 소제목 모두 --seed-color-fg-neutral · 초록은 상태에만(§29.4)",
+        "source": "ui-detail:A"
+      },
+      "scroll": {
+        "cases": {
+          "value": "scrollbar-width: none · ::-webkit-scrollbar { display: none }",
+          "source": "prd",
+          "note": "door-cases-scroll 가로 목록 막대 숨김 · scroll-snap 유지"
+        }
+      },
+      "icons": {
+        "value": "목록 줄 앞 선 아이콘 폐기 — 3D 는 대표 그림, 선 아이콘은 조작·상태 기호만(§29.5)",
+        "source": "ui-detail:H",
+        "note": "근사 SVG 9개 · door-option-icon · door-requirement-icon 요소 폐기"
+      },
+      "topImage": {
+        "ratio": {
+          "value": "3:2",
+          "source": "prd"
+        },
+        "width": {
+          "value": "카드 폭 가득",
+          "source": "prd"
+        },
+        "labelToImage": {
+          "value": "--seed-dimension-x2",
+          "source": "ui-detail:B"
+        },
+        "radius": {
+          "value": "--seed-radius-r3",
+          "source": "ds-spec"
+        }
+      }
+    }
+  }
+}

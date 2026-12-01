@@ -1,0 +1,66 @@
+{
+  "tool": "measure",
+  "tag": "LQ-061",
+  "phase": "after",
+  "screen": "wallet",
+  "state": "default",
+  "overlay": null,
+  "url": "/wallet?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "colorMode": "light",
+  "codeHash": "sha256:ccf37a19be1a12611ef7519e8e3fe877953ca6fe0df8647d8f3544a92ef2e325",
+  "measuredAt": "2026-11-24T07:17:56.447Z",
+  "screenshot": "design/04-build/evidence/LQ-061--wallet--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=wallet-refund-row] > span:nth-child(2)",
+      "index": 0,
+      "tag": "span",
+      "text": "3,000원",
+      "disabled": false,
+      "rect": {
+        "x": 188.8,
+        "y": 229,
+        "width": 57.2,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card.walletbal"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 194.8,
+            "y": 240
+          },
+          "rgb": "rgb(233, 198, 157)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 184.8,
+            "y": 240
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.61
+      }
+    }
+  ]
+}

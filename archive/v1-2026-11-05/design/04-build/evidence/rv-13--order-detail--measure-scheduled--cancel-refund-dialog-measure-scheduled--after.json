@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-13",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "measure-scheduled",
+  "overlay": "cancel-refund-dialog-measure-scheduled",
+  "url": "/order-detail?state=measure-scheduled",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:4a3208a3b2067dd5d0d915209e4809ecf139e1ab0cc2da97c8d372a3105dfd92",
+  "measuredAt": "2026-11-05T07:45:16.311Z",
+  "screenshot": "design/04-build/evidence/rv-13--order-detail--measure-scheduled--cancel-refund-dialog-measure-scheduled--after.png",
+  "elements": [
+    {
+      "selector": ".seed-dialog__description",
+      "index": 0,
+      "tag": "p#_r_0_-description.seed-dialog__description.seed-dialog__description--skipAnimation_false",
+      "text": "방문 전날인 11월 8일⁠(일)⁠까지 취소하면 실측비를 전액 환불해요",
+      "disabled": false,
+      "rect": {
+        "x": 79,
+        "y": 1099,
+        "width": 232,
+        "height": 66
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p#_r_0_-description.seed-dialog__description.seed-dialog__description--skipAnimation_false",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-dialog__content.seed-dialog__content--skipAnimation_false"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 85,
+            "y": 1132
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 75,
+            "y": 1132
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

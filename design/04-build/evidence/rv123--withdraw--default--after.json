@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv123",
+  "phase": "after",
+  "screen": "withdraw",
+  "state": "default",
+  "overlay": null,
+  "url": "/withdraw?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:f41ff9abf70d017340695eff41fdd7d16825c2b5a45bd86307a2e48c45d7b493",
+  "measuredAt": "2026-11-10T08:58:54.881Z",
+  "screenshot": "design/04-build/evidence/rv123--withdraw--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"withdraw\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_criticalSolid",
+      "text": "탈퇴하기",
+      "disabled": false,
+      "rect": {
+        "x": 20,
+        "y": 776,
+        "width": 350,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_criticalSolid",
+      "backgroundColor": "rgb(190, 18, 60)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-box.bottom-action-area"
+      },
+      "surface": "rgb(190, 18, 60)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 26,
+            "y": 802
+          },
+          "rgb": "rgb(190, 18, 60)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 16,
+            "y": 802
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.29,
+        "surfaceOnBackdrop": 6.29,
+        "pixelSurfaceOnBackdrop": 6.29
+      }
+    }
+  ]
+}

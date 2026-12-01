@@ -1,0 +1,382 @@
+/* 모션 (design-rules §6 · 30개) — lint-tokens 가 --mo-* 별칭 · --op-motion-slow 를 허용하지 않아 SEED 토큰을 직접 쓴다.
+   [원문] — 토큰 별칭 · 키프레임 · 적용 · 모션 줄이기.
+   움직이는 속성은 transform · opacity 가 기본 (예외: 안내 박스 grid-template-rows 는 쓰지 않고 올라옴으로 대체 · 색 outline-color · background-color).
+   새 모션은 모두 한 번 재생 후 정지. 반복은 mo-38 하나. 금액은 끝값을 바로 보인다(카운트업 없음). */
+
+
+/* ───────── 모션 줄이기 — 앱 전체 (§6.7) ───────── */
+@media (prefers-reduced-motion: reduce) {
+  *:not(.seed-progress-circle__root):not(.seed-progress-circle__root *),
+  *::before,
+  *::after {
+    animation-duration: var(--seed-duration-d3) !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: var(--seed-duration-d3) !important;
+    transition-delay: 0ms !important;
+  }
+  :root :is(.ordercard__open, .orderrow__open, .deprow, .helprow, .menurow, .addresslist__item, .selectfield, .addressfield, .walletbal__top--link, .tabbar__tab, .st__star, .stile):active {
+    scale: none;
+  }
+  .mo-confetti,
+  .mo-ring {
+    display: none;
+  }
+  .chatmain {
+    scroll-behavior: auto;
+  }
+}
+
+/* ───────── 캡처 중 — 정지 이미지가 모션 중간에 찍히지 않게 모든 모션을 끝 상태로 (SEED ProgressCircle 회전은 그대로) ───────── */
+html.is-capture *:not(.seed-progress-circle__root):not(.seed-progress-circle__root *),
+html.is-capture *::before,
+html.is-capture *::after {
+  animation-duration: 0.01ms !important;
+  animation-delay: 0ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+html.is-capture .mo-confetti {
+  display: none;
+}
+
+/* ───────── 키프레임 ───────── */
+@keyframes mo-fwd { from { opacity: 0; transform: translateX(var(--seed-dimension-x6)); } }
+@keyframes mo-back { from { opacity: 0; transform: translateX(calc(var(--seed-dimension-x6) * -1)); } }
+@keyframes mo-fade { from { opacity: 0; } }
+@keyframes mo-rise { from { opacity: 0; transform: translateY(var(--seed-dimension-x2)); } }
+@keyframes mo-rise-photo { from { opacity: 0; transform: translateY(var(--seed-dimension-x12)); } }
+@keyframes mo-pop { from { opacity: 0; transform: scale(0.85); } }
+@keyframes mo-celebrate {
+  0% { opacity: 0; transform: scale(0.85) rotate(-6deg); }
+  60% { opacity: 1; transform: scale(1.08) rotate(2deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+@keyframes mo-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(calc(var(--seed-dimension-x1) * -1)); }
+  40% { transform: translateX(var(--seed-dimension-x1)); }
+  60% { transform: translateX(calc(var(--seed-dimension-x1) * -0.6)); }
+  80% { transform: translateX(calc(var(--seed-dimension-x1) * 0.6)); }
+}
+@keyframes mo-fill { from { transform: scaleX(0); } }
+@keyframes mo-flash { from { background-color: var(--seed-color-bg-positive-weak-pressed); } }
+@keyframes mo-outline-flash { from { outline-color: var(--seed-color-stroke-critical-solid); } to { outline-color: transparent; } }
+@keyframes mo-burst-1 { from { opacity: 1; transform: rotate(0deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(0deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-burst-2 { from { opacity: 1; transform: rotate(36deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(36deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-burst-3 { from { opacity: 1; transform: rotate(72deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(72deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-burst-4 { from { opacity: 1; transform: rotate(108deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(108deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-burst-5 { from { opacity: 1; transform: rotate(144deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(144deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-burst-6 { from { opacity: 1; transform: rotate(180deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(180deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-burst-7 { from { opacity: 1; transform: rotate(216deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(216deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-burst-8 { from { opacity: 1; transform: rotate(252deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(252deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-burst-9 { from { opacity: 1; transform: rotate(288deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(288deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-burst-10 { from { opacity: 1; transform: rotate(324deg) translateX(0) scale(1); } to { opacity: 0; transform: rotate(324deg) translateX(var(--seed-dimension-x12)) scale(0.6); } }
+@keyframes mo-ring {
+  from { opacity: 0.45; transform: scale(0.6); }
+  to { opacity: 0; transform: scale(1.7); }
+}
+
+/* ───────── mo-01 눌림 — 직접 만든 button (SEED 버튼은 SEED 가 처리) ───────── */
+:root :is(.ordercard__open, .orderrow__open, .deprow, .helprow, .menurow, .addresslist__item, .selectfield, .addressfield, .walletbal__top--link, .tabbar__tab, .st__star:not(.st__star--static), .stile) {
+  transition:
+    scale var(--seed-duration-pressed-scale) var(--seed-timing-function-pressed-scale),
+    background-color var(--seed-duration-color-transition);
+}
+:root :is(.ordercard__open, .orderrow__open, .deprow, .helprow, .menurow, .addresslist__item, .selectfield, .addressfield, .walletbal__top--link, .tabbar__tab, .st__star:not(.st__star--static), .stile):active {
+  scale: var(--seed-scale-s98);
+}
+
+/* ───────── mo-02 화면 이동 (본문만 · 앞으로 오른쪽 → / 뒤로 왼쪽 →) + mo-06 불러온 내용 페이드 ───────── */
+html[data-after-load] .main,
+html[data-after-load] .onb__main {
+  animation: mo-fade var(--seed-duration-d5) var(--seed-timing-function-easing) both;
+}
+.route[data-dir="fwd"] .main {
+  animation: mo-fwd var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+.route[data-dir="back"] .main {
+  animation: mo-back var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+
+/* ───────── mo-24 질문 단계 (오른쪽에서 / 이전은 왼쪽에서) ───────── */
+.main[data-step-dir="fwd"] {
+  animation: mo-fwd var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+.main[data-step-dir="back"] {
+  animation: mo-back var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+
+/* ───────── mo-13 진행 칸 — 새로 채워지는 칸만 왼→오 ───────── */
+.qp__seg--on:not(:has(~ .qp__seg--on)),
+.stg__col[data-state="current"] .stg__bar,
+.sp__col[data-state="current"] .sp__bar {
+  transform-origin: left center;
+  animation: mo-fill var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+.stg__col[data-state="current"] .stg__bar { animation-delay: 80ms; }
+.sp__col[data-state="current"] .sp__bar { animation-delay: 80ms; }
+
+/* ───────── mo-07 안내 박스 — 위에서 살짝 내려오며 나타남 (뒤따르는 내용을 밀어 내리는 펼침은 높이 애니메이션 대신 올라옴으로 대체) ───────── */
+.seed-callout__root:not([data-still]) {
+  animation: mo-rise var(--seed-duration-d6) var(--seed-timing-function-enter) both;
+}
+/* §6.4 정지 유지 — 거절·기한·시간 안내 상자는 올라옴 없음 */
+.seed-callout__root[data-testid="hours-callout"],
+.seed-callout__root[data-testid="blocked-callout"],
+.seed-callout__root[data-testid="expired-callout"] {
+  animation: none;
+}
+
+/* ───────── mo-43 오류 / mo-27 상태 카드 / mo-26 지역 밖 / mo-10 완료 — 3D 아이콘 튀어 오름 → 제목 → 안내 ───────── */
+.hero[data-mo="pop"] > :is(.hero__icon3d, .hero__ico) {
+  animation: mo-pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both;
+}
+.hero[data-mo="pop"] > .h1 {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+  animation-delay: 80ms;
+}
+.hero[data-mo="pop"] > :is(.lead, .warnline, .badge, [class*="seed-badge"]) {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+  animation-delay: calc(80ms * 2);
+}
+.hero--exception ~ .outer,
+.hero--exception ~ .lead--exception,
+.exception-fill > .applied-notice {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+  animation-delay: calc(80ms * 2);
+}
+.hero[data-still] * {
+  animation: none !important;
+}
+.applied-notice__check {
+  animation: mo-pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both;
+  animation-delay: calc(80ms * 2);
+}
+[data-testid="account-linked-sheet"] .sheet-header__icon,
+.notice-card__check {
+  animation: mo-pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both;
+}
+
+/* ───────── mo-33 완료 축하 (코드판 — Blender 판 mo-45 가 같은 자리 .celebrate 칸에서 교체) ───────── */
+.celebrate {
+  position: relative;
+  display: inline-block;
+  flex: none;
+}
+.celebrate > img {
+  display: block;
+  animation: mo-celebrate 500ms var(--seed-timing-function-enter-expressive) both;
+}
+.mo-confetti {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: var(--seed-dimension-x1_5);
+  height: var(--seed-dimension-x1_5);
+  margin: calc(var(--seed-dimension-x1_5) / -2) 0 0 calc(var(--seed-dimension-x1_5) / -2);
+  border-radius: var(--seed-radius-full);
+  background: var(--seed-color-bg-brand-solid);
+  opacity: 0;
+  pointer-events: none;
+  transform-origin: center;
+}
+.mo-confetti:nth-child(even) {
+  background: var(--seed-color-bg-positive-weak-pressed);
+}
+.hero[data-mo="celebrate"] > .h1 {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+  animation-delay: 80ms;
+}
+.hero[data-mo="celebrate"] > :is(.lead, .warnline, .badge, [class*="seed-badge"]) {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+  animation-delay: calc(80ms * 2);
+}
+.review-head[data-mo="celebrate"] > :is(.h1, .lead) {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+  animation-delay: 80ms;
+}
+/* mo-45 Blender 판 — 투명 영상이 칸 가운데에 size×1.5 로 겹친다. 멈춘 아이콘 자리는 정지 아이콘(img)과 같아서 img 는 자리만 지킨다 */
+.celebrate__video {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+}
+/* 재생 시작 전에는 정지 아이콘이 보이고 영상은 숨김 — 재생이 시작되면(.celebrate--playing) 영상으로 넘긴다 */
+.celebrate--video > img {
+  animation: none;
+}
+.celebrate--video > .celebrate__video {
+  opacity: 0;
+}
+.celebrate--playing > img {
+  visibility: hidden;
+}
+.celebrate--playing > .celebrate__video {
+  opacity: 1;
+}
+/* 모션 줄이기 — 아이콘은 정지 */
+@media (prefers-reduced-motion: reduce) {
+  .celebrate > img { animation: none; }
+}
+
+/* ───────── mo-08 입력 오류 흔들기 (빨간 선은 남음) ───────── */
+.mo-shake,
+[data-invalid][class*="text-field"] {
+  animation: mo-shake var(--seed-duration-d6) var(--seed-timing-function-easing) both;
+}
+
+/* ───────── mo-12 값 바뀜 — 새 줄 / 바뀐 줄 + 옅은 그린 면이 서서히 사라짐 (900ms) ───────── */
+.histrow[data-new],
+.mo-changed[data-changed="true"] {
+  animation:
+    mo-rise var(--seed-duration-d6) var(--seed-timing-function-enter) both,
+    mo-flash 900ms var(--seed-timing-function-easing) both;
+  border-radius: var(--seed-radius-r3);
+}
+
+/* ───────── mo-15 내 주문 탭 목록 / 목록 교체 ───────── */
+.cards[data-tab] {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+
+/* ───────── mo-16 선택 — 면 색 150 + 체크 튀어 오름 ───────── */
+.stile {
+  transition: background-color var(--seed-duration-d3) var(--seed-timing-function-easing), box-shadow var(--seed-duration-d3) var(--seed-timing-function-easing), scale var(--seed-duration-pressed-scale) var(--seed-timing-function-pressed-scale);
+}
+.stile--option:has(input:checked) .stile__check > *,
+.stile--option[data-checked] .stile__check > * {
+  animation: mo-pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both;
+}
+
+/* ───────── mo-17 잠긴 줄 흔들기 ───────── */
+
+/* ───────── mo-20 스플래시 — 로고 85→100% 후 홈 페이드 ───────── */
+.splash__logo {
+  animation: mo-pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both;
+}
+
+/* ───────── mo-21 온보딩 장 전환 — 그림 48px · 글 8px 올라옴 ───────── */
+.onb__gfx > .gfx {
+  animation: mo-rise-photo var(--seed-duration-d6) var(--seed-timing-function-enter) both;
+}
+.onb__text {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+.onb__text-keyed {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+
+/* ───────── mo-23 로그인·가입 시트 단계 — 안쪽이 옆에서 이어짐 ───────── */
+.sheet-opk--auth .sheet-body,
+.sheet-opk--auth .sheet-footer {
+  animation: mo-fwd var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+
+/* ───────── mo-25 견적 계산 중 → 카드 튀어 오름 (금액은 끝값) ───────── */
+.estimate[data-ready] {
+  animation: mo-pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both;
+}
+
+/* ───────── mo-31 사진 페이드 ───────── */
+.seed-image-frame__root img,
+.cb__photo,
+.kv__thumb {
+  animation: mo-fade var(--seed-duration-d5) var(--seed-timing-function-easing) both;
+}
+
+/* ───────── mo-32 별점 — 고른 별까지 40ms 간격으로 튀어 오름 ───────── */
+.st__star--on:not(.st__star--static) > * {
+  animation: mo-pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both;
+}
+.st__star:nth-child(2) > * { animation-delay: 40ms; }
+.st__star:nth-child(3) > * { animation-delay: 80ms; }
+.st__star:nth-child(4) > * { animation-delay: 120ms; }
+.st__star:nth-child(5) > * { animation-delay: 160ms; }
+
+/* ───────── mo-35 채팅 새 말풍선 (처음 열 때 있던 것은 움직이지 않음) ───────── */
+.cb[data-fresh] {
+  animation: mo-rise var(--seed-duration-d5) var(--seed-timing-function-enter) both;
+}
+.chatmain {
+  scroll-behavior: smooth;
+}
+
+/* ───────── mo-36 안심번호 경고 — 입력창 테두리가 빨갛게 켜졌다 사라짐 (1.4초) ───────── */
+.inputbar-warn + .inputbar {
+  outline: var(--seed-dimension-x0_5) solid transparent;
+  outline-offset: calc(var(--seed-dimension-x0_5) * -1);
+  animation: mo-outline-flash 1400ms var(--seed-timing-function-easing) both;
+}
+
+/* ───────── mo-38 안심번호 연결 중 — 퍼지는 원 2개 (허용되는 유일한 반복) ───────── */
+.mo-call {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.mo-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: var(--seed-radius-full);
+  border: var(--seed-dimension-x0_5) solid var(--seed-color-bg-positive-solid);
+  opacity: 0;
+  pointer-events: none;
+  animation: mo-ring 1600ms var(--seed-timing-function-easing) infinite;
+}
+.mo-ring:nth-child(2) {
+  animation-delay: 800ms;
+}
+html.is-capture .mo-ring {
+  opacity: 0.3;
+  animation: none !important;
+}
+
+/* 화면 이동 틀 — 레이아웃에 끼지 않는다 */
+.route {
+  display: contents;
+}
+
+/* mo-21 현재 점이 길어짐 (너비 전환 — 점 3개짜리 한 번 · 예외 허용) */
+.pdots__dot {
+  transition: width var(--seed-duration-d5) var(--seed-timing-function-enter), background-color var(--seed-duration-d3) var(--seed-timing-function-easing);
+}
+/* mo-17 잠긴 줄 한 번 흔들림 (이유는 토스트가 말한다) */
+.setrow[data-shake] {
+  animation: mo-shake var(--seed-duration-d6) var(--seed-timing-function-easing) both;
+}
+
+.mo-confetti:nth-child(2) { animation: mo-burst-1 500ms var(--seed-timing-function-enter-expressive) both; }
+.mo-confetti:nth-child(3) { animation: mo-burst-2 500ms var(--seed-timing-function-enter-expressive) both; }
+.mo-confetti:nth-child(4) { animation: mo-burst-3 500ms var(--seed-timing-function-enter-expressive) both; }
+.mo-confetti:nth-child(5) { animation: mo-burst-4 500ms var(--seed-timing-function-enter-expressive) both; }
+.mo-confetti:nth-child(6) { animation: mo-burst-5 500ms var(--seed-timing-function-enter-expressive) both; }
+.mo-confetti:nth-child(7) { animation: mo-burst-6 500ms var(--seed-timing-function-enter-expressive) both; }
+.mo-confetti:nth-child(8) { animation: mo-burst-7 500ms var(--seed-timing-function-enter-expressive) both; }
+.mo-confetti:nth-child(9) { animation: mo-burst-8 500ms var(--seed-timing-function-enter-expressive) both; }
+.mo-confetti:nth-child(10) { animation: mo-burst-9 500ms var(--seed-timing-function-enter-expressive) both; }
+.mo-confetti:nth-child(11) { animation: mo-burst-10 500ms var(--seed-timing-function-enter-expressive) both; }
+
+/* ───────── 모션 줄이기 키프레임 (§6.7) — transform 없이 투명도 페이드만. 위 키프레임보다 뒤에 두어 덮어쓴다 ───────── */
+@media (prefers-reduced-motion: reduce) {
+  @keyframes mo-fwd { from { opacity: 0; } }
+  @keyframes mo-back { from { opacity: 0; } }
+  @keyframes mo-rise { from { opacity: 0; } }
+  @keyframes mo-rise-photo { from { opacity: 0; } }
+  @keyframes mo-pop { from { opacity: 0; } }
+  @keyframes mo-celebrate { from { opacity: 0; } }
+  @keyframes mo-shake { from { opacity: 1; } }
+  @keyframes mo-fill { from { opacity: 0; } }
+  .qp__seg--on:not(:has(~ .qp__seg--on)),
+  .stg__col[data-state="current"] .stg__bar,
+  .sp__col[data-state="current"] .sp__bar {
+    transform: none;
+  }
+  .celebrate > img { animation: none; }
+}
+
+/* mo-26 칩 선택 — 체크 튀어 오름 (design-rules §20.15) */
+.chip-pick[data-checked] .chip-pick__check {
+  display: inline-flex;
+  animation: mo-pop var(--seed-duration-d6) var(--seed-timing-function-enter-expressive) both;
+}

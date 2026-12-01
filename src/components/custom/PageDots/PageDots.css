@@ -1,0 +1,17 @@
+.pdots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+  height: var(--seed-dimension-x2);
+}
+.pdots__dot {
+  width: var(--seed-dimension-x2);
+  height: var(--seed-dimension-x2);
+  border-radius: var(--seed-radius-full);
+  background: var(--seed-color-fg-neutral-subtle);
+}
+.pdots__dot[data-current] {
+  width: var(--seed-dimension-x6);
+  background: var(--seed-color-bg-positive-solid);
+}

@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-68",
+  "phase": "after",
+  "screen": "profile-edit",
+  "state": "default",
+  "overlay": null,
+  "url": "/profile-edit?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bad44c6bfbf2f9b1a87194bc996fff54e5b836cf7d3d9b6bfb4bc1feefd409c6",
+  "measuredAt": "2026-11-05T18:17:46.143Z",
+  "screenshot": "design/04-build/evidence/rv-68--profile-edit--default--after.png",
+  "elements": [
+    {
+      "selector": ".seed-field-label__root",
+      "index": 0,
+      "tag": "label#field:_r_0_:label.seed-field-label__root.seed-field-label__root--weight_medium",
+      "text": "이름",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 235,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "label#field:_r_0_:label.seed-field-label__root.seed-field-label__root--weight_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 246
+          },
+          "rgb": "rgb(255, 255, 192)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 246
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.03
+      }
+    },
+    {
+      "selector": ".seed-field-label__root",
+      "index": 1,
+      "tag": "label#field:_r_2_:label.seed-field-label__root.seed-field-label__root--weight_medium",
+      "text": "휴대폰 번호",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 337,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "label#field:_r_2_:label.seed-field-label__root.seed-field-label__root--weight_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 348
+          },
+          "rgb": "rgb(47, 49, 59)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 348
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 12.94
+      }
+    },
+    {
+      "selector": ".field-label",
+      "index": 0,
+      "tag": "p.field-label",
+      "text": "기본 주소",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 466,
+        "width": 318,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.field-label",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 477
+          },
+          "rgb": "rgb(190, 247, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 477
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.17
+      }
+    }
+  ]
+}

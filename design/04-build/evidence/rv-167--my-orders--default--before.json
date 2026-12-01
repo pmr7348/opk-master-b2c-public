@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-167",
+  "phase": "before",
+  "screen": "my-orders",
+  "state": "default",
+  "overlay": null,
+  "url": "/my-orders?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:56608a97564da3eb13bf1969bfaed33ade8729c465d95b8ddff69ec4e4eeedeb",
+  "measuredAt": "2026-11-16T00:55:07.653Z",
+  "screenshot": "design/04-build/evidence/rv-167--my-orders--default--before.png",
+  "elements": [
+    {
+      "selector": ".orderrow__name",
+      "index": 0,
+      "tag": "span.orderrow__name",
+      "text": "2연동 슬라이딩",
+      "disabled": false,
+      "rect": {
+        "x": 108,
+        "y": 179.7,
+        "width": 96.4,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.orderrow__name",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 114,
+            "y": 190.7
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 104,
+            "y": 190.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    },
+    {
+      "selector": ".orderrow__name",
+      "index": 1,
+      "tag": "span.orderrow__name",
+      "text": "3·4연동",
+      "disabled": false,
+      "rect": {
+        "x": 108,
+        "y": 392.9,
+        "width": 52,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.orderrow__name",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 114,
+            "y": 403.9
+          },
+          "rgb": "rgb(219, 191, 136)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 104,
+            "y": 403.9
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.78
+      }
+    },
+    {
+      "selector": ".orderrow__name",
+      "index": 2,
+      "tag": "span.orderrow__name",
+      "text": "여닫이",
+      "disabled": false,
+      "rect": {
+        "x": 108,
+        "y": 550.1,
+        "width": 41.5,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.orderrow__name",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 114,
+            "y": 561.1
+          },
+          "rgb": "rgb(190, 106, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 104,
+            "y": 561.1
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 3.98
+      }
+    }
+  ]
+}

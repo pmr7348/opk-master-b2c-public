@@ -1,0 +1,515 @@
+{
+  "tool": "measure",
+  "tag": "ui-warn",
+  "phase": "audit",
+  "screen": "home",
+  "state": "default",
+  "overlay": null,
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:47:24.318Z",
+  "screenshot": "design/04-build/evidence/ui-warn--home--default--audit.png",
+  "elements": [
+    {
+      "selector": ":text('까지 확인해 주세요')",
+      "index": 0,
+      "tag": "span.metaline.ordercard__due",
+      "text": "11월 17일⁠(화)⁠까지 확인해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 100,
+        "y": 117.2,
+        "width": 254,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(155, 120, 33)",
+      "textFrom": "span.metaline.ordercard__due",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 106,
+            "y": 126.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 96,
+            "y": 126.7
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 4.12,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "img",
+      "index": 0,
+      "tag": "img.appbar__logo",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 173.3,
+        "y": 16,
+        "width": 43.3,
+        "height": 24
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.appbar__logo",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "header.appbar.appbar--tab"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 179.3,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 169.3,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "img",
+      "index": 1,
+      "tag": "img.ico3d.ico3d--48",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 99.6,
+        "width": 48,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--48",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 123.6
+          },
+          "rgb": "rgb(209, 198, 186)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 123.6
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.68
+      }
+    },
+    {
+      "selector": "img",
+      "index": 2,
+      "tag": "img.ico3d.ico3d--64",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 287.2,
+        "width": 64,
+        "height": 64
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--64",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 319.2
+          },
+          "rgb": "rgb(253, 199, 56)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 319.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.57
+      }
+    },
+    {
+      "selector": "img",
+      "index": 3,
+      "tag": "img.ico3d.ico3d--56",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 45,
+        "y": 612.2,
+        "width": 56,
+        "height": 56
+      },
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--56",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.seed-box.doorcell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 51,
+            "y": 640.2
+          },
+          "rgb": "rgb(200, 180, 159)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 41,
+            "y": 640.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2
+      }
+    },
+    {
+      "selector": "img",
+      "index": 4,
+      "tag": "img.ico3d.ico3d--56",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 167,
+        "y": 612.2,
+        "width": 56,
+        "height": 56
+      },
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--56",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.seed-box.doorcell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 173,
+            "y": 640.2
+          },
+          "rgb": "rgb(243, 226, 209)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 163,
+            "y": 640.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.26
+      }
+    },
+    {
+      "selector": "img",
+      "index": 5,
+      "tag": "img.ico3d.ico3d--56",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 289,
+        "y": 612.2,
+        "width": 56,
+        "height": 56
+      },
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--56",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.seed-box.doorcell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 295,
+            "y": 640.2
+          },
+          "rgb": "rgb(245, 228, 209)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 285,
+            "y": 640.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.24
+      }
+    },
+    {
+      "selector": "img",
+      "index": 6,
+      "tag": "img.ico3d.ico3d--56",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 45,
+        "y": 746.2,
+        "width": 56,
+        "height": 56
+      },
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--56",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.seed-box.doorcell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 51,
+            "y": 774.2
+          },
+          "rgb": "rgb(195, 178, 165)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 41,
+            "y": 774.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 2.05
+      }
+    },
+    {
+      "selector": "img",
+      "index": 7,
+      "tag": "img.ico3d.ico3d--56",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 167,
+        "y": 746.2,
+        "width": 56,
+        "height": 56
+      },
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--56",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.seed-box.doorcell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 173,
+            "y": 774.2
+          },
+          "rgb": "rgb(221, 198, 181)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 163,
+            "y": 774.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.64
+      }
+    },
+    {
+      "selector": "img",
+      "index": 8,
+      "tag": "img.ico3d.ico3d--56",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 289,
+        "y": 746.2,
+        "width": 56,
+        "height": 56
+      },
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--56",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.seed-box.doorcell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 295,
+            "y": 774.2
+          },
+          "rgb": "rgb(246, 228, 205)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 285,
+            "y": 774.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.24
+      }
+    },
+    {
+      "selector": "img",
+      "index": 9,
+      "tag": "img.ico3d.ico3d--56",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 45,
+        "y": 880.2,
+        "width": 56,
+        "height": 56
+      },
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--56",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.seed-box.doorcell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 51,
+            "y": 908.2
+          },
+          "rgb": "rgb(242, 220, 196)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 41,
+            "y": 908.2
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.33
+      }
+    }
+  ]
+}

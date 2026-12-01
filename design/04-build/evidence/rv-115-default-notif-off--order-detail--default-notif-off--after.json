@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "rv-115-default-notif-off",
+  "phase": "after",
+  "screen": "order-detail",
+  "state": "default-notif-off",
+  "overlay": null,
+  "url": "/order-detail?state=default-notif-off",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:a4d44765388286b78a38bc4b488e58e737c05cc7b61836d5a97d55e94f4ee985",
+  "measuredAt": "2026-11-09T08:49:17.326Z",
+  "screenshot": "design/04-build/evidence/rv-115-default-notif-off--order-detail--default-notif-off--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"match-notice-group\"]",
+      "index": 0,
+      "tag": "div.match-notice-group",
+      "text": "앱을 닫아도 괜찮아요. 배정되면 내 주문에서 바로 확인할 수 있어요 보통",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 309,
+        "width": 358,
+        "height": 120
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.match-wait",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 369
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 369
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=\"match-wait-notice\"]",
+      "index": 0,
+      "tag": "p.match-wait",
+      "text": "앱을 닫아도 괜찮아요. 배정되면 내 주문에서 바로 확인할 수 있어요",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 325,
+        "width": 326,
+        "height": 44
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.match-wait",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.match-notice-group"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 347
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 347
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"match-eta-note\"]",
+      "index": 0,
+      "tag": "p.match-eta",
+      "text": "보통 하루 안에 배정돼요. 24시간이 지나면 날짜를 바꾸거나 환불받을 수",
+      "disabled": false,
+      "rect": {
+        "x": 32,
+        "y": 375,
+        "width": 326,
+        "height": 38
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.match-eta",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.match-notice-group"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 38,
+            "y": 394
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 28,
+            "y": 394
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

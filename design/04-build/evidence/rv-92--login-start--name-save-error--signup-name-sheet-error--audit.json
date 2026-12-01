@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-92",
+  "phase": "audit",
+  "screen": "login-start",
+  "state": "name-save-error",
+  "overlay": "signup-name-sheet-error",
+  "url": "/login-start?state=name-save-error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:14:29.161Z",
+  "screenshot": "design/04-build/evidence/rv-92--login-start--name-save-error--signup-name-sheet-error--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=name-save-error]",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_critical",
+      "text": "저장하지 못했어요. 이름은 그대로 있으니 다시 시도해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 680,
+        "width": 358,
+        "height": 68
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.seed-callout__description.seed-callout__description--tone_critical",
+      "backgroundColor": "rgb(253, 240, 240)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 714
+          },
+          "rgb": "rgb(253, 240, 240)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 714
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1.11,
+        "pixelSurfaceOnBackdrop": 1.11
+      }
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+ "360x640": {
+  "step-width": {
+   "img": {
+    "x": 108,
+    "y": 326,
+    "w": 144,
+    "h": 96,
+    "right": 252,
+    "bottom": 422
+   },
+   "tile1": {
+    "x": 16,
+    "y": 481,
+    "w": 328,
+    "h": 75,
+    "right": 344,
+    "bottom": 556
+   },
+   "nextBar": {
+    "x": 20,
+    "y": 572,
+    "w": 320,
+    "h": 52,
+    "right": 340,
+    "bottom": 624
+   },
+   "bottomBar": {
+    "y": 556,
+    "h": 84
+   },
+   "tile1VisibleAboveBar": true
+  },
+  "step-sidewall": {
+   "firstTile": "sidewall-tile-both",
+   "firstTitleX": 124,
+   "unsureTitleX": 124,
+   "figure": {
+    "x": 32,
+    "y": 305.21875,
+    "w": 80,
+    "h": 62.21875,
+    "right": 112,
+    "bottom": 367.4375
+   },
+   "unsureIconBox": {
+    "x": 32,
+    "y": 604.296875,
+    "w": 80,
+    "h": 56,
+    "right": 112,
+    "bottom": 660.296875
+   },
+   "unsureIconImg": {
+    "x": 44,
+    "y": 604.296875,
+    "w": 56,
+    "h": 56,
+    "right": 100,
+    "bottom": 660.296875
+   },
+   "iconCenterX": 72,
+   "figureCenterX": 72,
+   "titleXMatch": true
+  },
+  "step-ceiling": {
+   "firstTile": "ceiling-tile-plaster",
+   "firstTitleX": 124,
+   "unsureTitleX": 124,
+   "figure": {
+    "x": 32,
+    "y": 269.21875,
+    "w": 80,
+    "h": 62.21875,
+    "right": 112,
+    "bottom": 331.4375
+   },
+   "unsureIconBox": {
+    "x": 32,
+    "y": 568.296875,
+    "w": 80,
+    "h": 56,
+    "right": 112,
+    "bottom": 624.296875
+   },
+   "unsureIconImg": {
+    "x": 44,
+    "y": 568.296875,
+    "w": 56,
+    "h": 56,
+    "right": 100,
+    "bottom": 624.296875
+   },
+   "iconCenterX": 72,
+   "figureCenterX": 72,
+   "titleXMatch": true
+  }
+ },
+ "360x844": {
+  "step-width": {
+   "img": {
+    "x": 16,
+    "y": 326,
+    "w": 328,
+    "h": 218.65625,
+    "right": 344,
+    "bottom": 544.65625
+   },
+   "tile1": {
+    "x": 16,
+    "y": 603.65625,
+    "w": 328,
+    "h": 75,
+    "right": 344,
+    "bottom": 678.65625
+   },
+   "nextBar": {
+    "x": 20,
+    "y": 776,
+    "w": 320,
+    "h": 52,
+    "right": 340,
+    "bottom": 828
+   },
+   "bottomBar": {
+    "y": 760,
+    "h": 84
+   },
+   "tile1VisibleAboveBar": true
+  },
+  "step-sidewall": {
+   "firstTile": "sidewall-tile-both",
+   "firstTitleX": 140,
+   "unsureTitleX": 140,
+   "figure": {
+    "x": 32,
+    "y": 299,
+    "w": 96,
+    "h": 74.65625,
+    "right": 128,
+    "bottom": 373.65625
+   },
+   "unsureIconBox": {
+    "x": 32,
+    "y": 604.296875,
+    "w": 96,
+    "h": 56,
+    "right": 128,
+    "bottom": 660.296875
+   },
+   "unsureIconImg": {
+    "x": 52,
+    "y": 604.296875,
+    "w": 56,
+    "h": 56,
+    "right": 108,
+    "bottom": 660.296875
+   },
+   "iconCenterX": 80,
+   "figureCenterX": 80,
+   "titleXMatch": true
+  },
+  "step-ceiling": {
+   "firstTile": "ceiling-tile-plaster",
+   "firstTitleX": 140,
+   "unsureTitleX": 140,
+   "figure": {
+    "x": 32,
+    "y": 263,
+    "w": 96,
+    "h": 74.65625,
+    "right": 128,
+    "bottom": 337.65625
+   },
+   "unsureIconBox": {
+    "x": 32,
+    "y": 568.296875,
+    "w": 96,
+    "h": 56,
+    "right": 128,
+    "bottom": 624.296875
+   },
+   "unsureIconImg": {
+    "x": 52,
+    "y": 568.296875,
+    "w": 56,
+    "h": 56,
+    "right": 108,
+    "bottom": 624.296875
+   },
+   "iconCenterX": 80,
+   "figureCenterX": 80,
+   "titleXMatch": true
+  }
+ },
+ "390x844": {
+  "step-width": {
+   "img": {
+    "x": 16,
+    "y": 291,
+    "w": 358,
+    "h": 238.65625,
+    "right": 374,
+    "bottom": 529.65625
+   },
+   "tile1": {
+    "x": 16,
+    "y": 588.65625,
+    "w": 358,
+    "h": 75,
+    "right": 374,
+    "bottom": 663.65625
+   },
+   "nextBar": {
+    "x": 20,
+    "y": 776,
+    "w": 350,
+    "h": 52,
+    "right": 370,
+    "bottom": 828
+   },
+   "bottomBar": {
+    "y": 760,
+    "h": 84
+   },
+   "tile1VisibleAboveBar": true
+  },
+  "step-sidewall": {
+   "firstTile": "sidewall-tile-both",
+   "firstTitleX": 140,
+   "unsureTitleX": 140,
+   "figure": {
+    "x": 32,
+    "y": 299,
+    "w": 96,
+    "h": 74.65625,
+    "right": 128,
+    "bottom": 373.65625
+   },
+   "unsureIconBox": {
+    "x": 32,
+    "y": 604.296875,
+    "w": 96,
+    "h": 56,
+    "right": 128,
+    "bottom": 660.296875
+   },
+   "unsureIconImg": {
+    "x": 52,
+    "y": 604.296875,
+    "w": 56,
+    "h": 56,
+    "right": 108,
+    "bottom": 660.296875
+   },
+   "iconCenterX": 80,
+   "figureCenterX": 80,
+   "titleXMatch": true
+  },
+  "step-ceiling": {
+   "firstTile": "ceiling-tile-plaster",
+   "firstTitleX": 140,
+   "unsureTitleX": 140,
+   "figure": {
+    "x": 32,
+    "y": 263,
+    "w": 96,
+    "h": 74.65625,
+    "right": 128,
+    "bottom": 337.65625
+   },
+   "unsureIconBox": {
+    "x": 32,
+    "y": 568.296875,
+    "w": 96,
+    "h": 56,
+    "right": 128,
+    "bottom": 624.296875
+   },
+   "unsureIconImg": {
+    "x": 52,
+    "y": 568.296875,
+    "w": 56,
+    "h": 56,
+    "right": 108,
+    "bottom": 624.296875
+   },
+   "iconCenterX": 80,
+   "figureCenterX": 80,
+   "titleXMatch": true
+  }
+ }
+}

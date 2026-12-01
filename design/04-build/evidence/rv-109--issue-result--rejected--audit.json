@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-109",
+  "phase": "audit",
+  "screen": "issue-result",
+  "state": "rejected",
+  "overlay": null,
+  "url": "/issue-result?state=rejected",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:a914c7e5dc4071f5274df1b9f30d17ce6c54b239401bea7281a03dc3215f84e3",
+  "measuredAt": "2026-11-09T02:08:55.952Z",
+  "screenshot": "design/04-build/evidence/rv-109--issue-result--rejected--audit.png",
+  "elements": [
+    {
+      "selector": ".hero > :first-child",
+      "index": 0,
+      "tag": "img.ico3d.ico3d--64",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 163,
+        "y": 64,
+        "width": 64,
+        "height": 64
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "img.ico3d.ico3d--64",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 169,
+            "y": 96
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 159,
+            "y": 96
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".hero .h1",
+      "index": 0,
+      "tag": "h1.h1",
+      "text": "접수한 문제가 반려됐어요",
+      "disabled": false,
+      "rect": {
+        "x": 65.4,
+        "y": 144,
+        "width": 259.2,
+        "height": 35
+      },
+      "fontSize": "26px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h1.h1",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 71.4,
+            "y": 161.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 61.4,
+            "y": 161.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

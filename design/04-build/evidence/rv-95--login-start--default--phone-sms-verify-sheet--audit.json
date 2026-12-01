@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-95",
+  "phase": "audit",
+  "screen": "login-start",
+  "state": "default",
+  "overlay": "phone-sms-verify-sheet",
+  "url": "/login-start?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:99ee1ee57b9f86ba14a4d7c168bf7ba880854acddf1178fc3fbcc2add032f7d5",
+  "measuredAt": "2026-11-06T07:25:46.773Z",
+  "screenshot": "design/04-build/evidence/rv-95--login-start--default--phone-sms-verify-sheet--audit.png",
+  "elements": [
+    {
+      "selector": ".lstep__label",
+      "index": 0,
+      "tag": "span.lstep__label",
+      "text": "휴대폰 인증",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 433,
+        "width": 96,
+        "height": 16
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(31, 106, 26)",
+      "textFrom": "span.lstep__label",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 441
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 441
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.7,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=customer-support-sheet] h2, .seed-bottom-sheet__title",
+      "index": 0,
+      "tag": "h2#_r_0_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "text": "휴대폰 번호를 입력해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 0,
+        "y": 469,
+        "width": 390,
+        "height": 30
+      },
+      "fontSize": "22px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "h2#_r_0_-title.seed-bottom-sheet__title.seed-bottom-sheet__title--headerAlign_left",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 6,
+            "y": 484
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 394,
+            "y": 484
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    }
+  ]
+}

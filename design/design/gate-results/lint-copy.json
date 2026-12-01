@@ -1,0 +1,38 @@
+{
+  "script": "lint-copy",
+  "gate": "G3",
+  "verdict": "WAIT",
+  "exitCode": 2,
+  "passed": 0,
+  "total": 6,
+  "failed": [],
+  "waiting": [
+    {
+      "label": "G2 승인 기록 (design/approvals.json)",
+      "reason": "design/approvals.json 없음 — G2 승인 전 (/approve G2)"
+    },
+    {
+      "label": "G2 승인 뒤 산출물 변경 없음",
+      "reason": "G2 승인 기록 없음"
+    },
+    {
+      "label": "content.json 이 계약의 화면×필수 상태를 덮음",
+      "reason": "design/03-rules/content.json 없음 — ux-writer(/write-copy) 전 · design/02-structure/screens.json 없음 — G2(/structure) 전"
+    },
+    {
+      "label": "맞춤법 표 위반 0",
+      "reason": "design/03-rules/content.json 없음 — ux-writer(/write-copy) 전 · design/02-structure/screens.json 없음 — G2(/structure) 전"
+    },
+    {
+      "label": "크롬 문구 마침표 0",
+      "reason": "design/03-rules/content.json 없음 — ux-writer(/write-copy) 전 · design/02-structure/screens.json 없음 — G2(/structure) 전"
+    },
+    {
+      "label": "프로젝트 사전 금지 표기 0",
+      "reason": "design/03-rules/content.json 없음 — ux-writer(/write-copy) 전 · design/02-structure/screens.json 없음 — G2(/structure) 전"
+    }
+  ],
+  "held": [],
+  "unverified": 0,
+  "at": "2026-11-06T14:05:37+09:00"
+}

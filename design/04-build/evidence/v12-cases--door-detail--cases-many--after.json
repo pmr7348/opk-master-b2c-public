@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "v12-cases",
+  "phase": "after",
+  "screen": "door-detail",
+  "state": "cases-many",
+  "overlay": null,
+  "url": "/door-detail?state=cases-many",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:7c37236b1b2718ed757574fb1025b209c36a1c112a15f3631abda1477833998a",
+  "measuredAt": "2026-11-13T07:37:30.112Z",
+  "screenshot": "design/04-build/evidence/v12-cases--door-detail--cases-many--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"door-requirements-space\"] dt",
+      "index": 0,
+      "tag": "dt",
+      "text": "열릴 자리",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 875,
+        "width": 96,
+        "height": 22
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "dt",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 886
+          },
+          "rgb": "rgb(85, 93, 109)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 886
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 6.62
+      }
+    },
+    {
+      "selector": "[data-testid=\"door-requirements-floor\"] dt",
+      "index": 0,
+      "tag": "dt",
+      "text": "바닥",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 909,
+        "width": 96,
+        "height": 22
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "dt",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 920
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 920
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"door-requirements-work\"] dt",
+      "index": 0,
+      "tag": "dt",
+      "text": "공사",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 943,
+        "width": 96,
+        "height": 22
+      },
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "dt",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 954
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 954
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.62,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"door-cases-more\"]",
+      "index": 0,
+      "tag": "button.dd-cases-more",
+      "text": "사례 더 보기",
+      "disabled": false,
+      "rect": {
+        "x": 552,
+        "y": 1795,
+        "width": 160,
+        "height": 217
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.dd-cases-more",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 558,
+            "y": 1903.5
+          },
+          "rgb": null
+        },
+        "backdrop": {
+          "at": {
+            "x": 548,
+            "y": 1903.5
+          },
+          "rgb": null
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": null
+      }
+    },
+    {
+      "selector": "[data-testid=\"door-case-1\"] .casecell__photo",
+      "index": 0,
+      "tag": "span.casecell__photo",
+      "text": "예시",
+      "disabled": false,
+      "rect": {
+        "x": 44,
+        "y": 1803,
+        "width": 144,
+        "height": 144
+      },
+      "fontSize": "11px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "span.seed-badge__label.seed-badge__label--size_medium",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "button.casecell"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 50,
+            "y": 1875
+          },
+          "rgb": "rgb(200, 198, 194)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 40,
+            "y": 1875
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.71
+      }
+    }
+  ]
+}

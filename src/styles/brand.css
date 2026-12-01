@@ -1,0 +1,47 @@
+/* OPK 브랜드 테마 — design-rules.md §20.21. 브랜드 주황 · 서브 그린 hex 는 이 파일 한 곳에서만, SEED 브랜드 의미 토큰의 값으로 직접 대입한다.
+   원색 #F57231 은 UI 토큰에 넣지 않는다. */
+:root {
+  /* 소셜 로그인 브랜드 색 (사용자 승인 · design-rules §19.3 · custom-registry SocialLoginButton.brandColorException) */
+  --op-social-kakao-bg: #fee500;
+  --op-social-kakao-fg: #191919;
+  --op-social-naver-mark: #03c75a;
+}
+
+:root:root:root {
+  /* 메인 주황 — 주 행동 · 링크 · 포커스 (주 버튼 면은 흰 글자 4.5:1 이상인 진한 단계) */
+  --seed-color-bg-brand-solid: #c8501a;
+  --seed-color-bg-brand-solid-pressed: #a8410f;
+  --seed-color-fg-brand: #c8501a;
+  --seed-color-fg-brand-contrast: #a8430f;
+  --seed-color-stroke-brand-solid: #c8501a;
+  --seed-color-bg-brand-weak: #feefe7;
+  --seed-color-bg-brand-weak-pressed: #fcddcb;
+  --seed-color-stroke-brand-weak: #f8c3a5;
+  /* 서브 그린 — 선택 · 완료 · 진행 · 옅은 면 */
+  --seed-color-bg-positive-solid: #51b95e;
+  --seed-color-bg-positive-solid-pressed: #3f9f4d;
+  --seed-color-bg-positive-weak: #eaf7ec;
+  --seed-color-bg-positive-weak-pressed: #d5efd9;
+  --seed-color-fg-positive: #2a7f3a;
+  --seed-color-fg-positive-contrast: #1f6a2e;
+  --seed-color-stroke-positive-solid: #3b9a4a;
+  --seed-color-stroke-positive-weak: #bfe5c5;
+  /* 위험(critical) — 흰 글자 6.29:1 (design-rules §20.21.2 · rv-123) */
+  --seed-color-bg-critical-solid: #be123c;
+  --seed-color-bg-critical-solid-pressed: #9f0f2f;
+  --seed-color-fg-critical: #be123c;
+  --seed-color-stroke-critical-solid: #be123c;
+}
+
+/* SEED 부품 안쪽 색 — Checkbox · RadioGroup · Switch 의 켜짐 면은 부품 안에서 bg-brand-solid 를 읽는다.
+   부품 범위(mark 요소)에서만 그 변수를 그린 토큰으로 다시 가리킨다. hex 없음 · 주 버튼 등 다른 곳은 주황 그대로 (design-rules §20.21.7-9) */
+.seed-checkmark__root--variant_square-tone_brand,
+.seed-radiomark__root--tone_brand,
+.seed-switchmark__root--tone_brand {
+  --seed-color-bg-brand-solid: var(--seed-color-fg-positive);
+  --seed-color-bg-brand-solid-pressed: var(--seed-color-fg-positive-contrast);
+}
+.seed-checkmark__root--variant_ghost-tone_brand,
+.seed-checkmark__icon--variant_ghost-tone_brand {
+  --seed-color-fg-brand: var(--seed-color-fg-positive);
+}

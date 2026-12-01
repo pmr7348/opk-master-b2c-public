@@ -1,0 +1,78 @@
+/* 토스 스타일 두 안의 공통 바탕 — 시안용 (버리는 코드). SEED 토큰만 쓴다 (1px 선 · 원 크기만 직접값).
+   방향이 다른 부분(바탕색 · 카드 · 정렬)은 a.css · b.css 가 맡는다. */
+html, body { margin: 0; }
+img { display: block; }
+button { font-family: inherit; }
+
+.t-page {
+  --t-side: var(--seed-dimension-x6);
+  display: flex; flex-direction: column;
+  max-width: 480px; min-height: 100dvh; margin: 0 auto;
+  font-family: var(--seed-font-family);
+  color: var(--seed-color-fg-neutral);
+  word-break: keep-all; overflow-wrap: break-word; text-wrap: pretty;
+}
+.t-page * { word-break: keep-all; }
+.t-num { font-variant-numeric: tabular-nums; }
+
+/* 앱 바 — 뒤로 가기 + (가운데 제목) */
+.t-appbar { position: sticky; top: 0; z-index: 1; display: grid; grid-template-columns: var(--seed-dimension-x12) 1fr var(--seed-dimension-x12); align-items: center; height: var(--seed-dimension-x14); padding: 0 var(--seed-dimension-x2); }
+.t-appbar__title { text-align: center; font-size: var(--seed-font-size-t6); font-weight: var(--seed-font-weight-medium); }
+.t-iconbtn { width: var(--seed-dimension-x12); height: var(--seed-dimension-x12); display: grid; place-items: center; border: 0; background: none; color: var(--seed-color-fg-neutral); border-radius: var(--seed-radius-full); }
+
+/* 큰 문장형 제목 — 한 화면 한 질문 */
+.t-h1 { margin: 0; font-size: var(--seed-font-size-t10); line-height: var(--seed-line-height-t10); font-weight: var(--seed-font-weight-bold); text-wrap: balance; }
+.t-lead { margin: 0; font-size: var(--seed-font-size-t6); line-height: 1.5; color: var(--seed-color-fg-neutral-muted); text-wrap: balance; }
+.t-warn { margin: 0; font-size: var(--seed-font-size-t5); line-height: 1.5; font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-warning-contrast); }
+.t-sec-title { margin: 0; font-size: var(--seed-font-size-t7); line-height: 1.4; font-weight: var(--seed-font-weight-bold); }
+.t-cap { font-size: var(--seed-font-size-t4); line-height: 1.5; color: var(--seed-color-fg-neutral-muted); }
+.t-body { font-size: var(--seed-font-size-t5); line-height: 1.55; }
+.t-muted { color: var(--seed-color-fg-neutral-muted); }
+
+/* 테두리 없는 목록 행 — 왼쪽 회색 라벨 · 오른쪽 값 */
+.t-kv { display: flex; flex-direction: column; }
+.t-kv__row { display: grid; grid-template-columns: minmax(5.5em, max-content) 1fr; column-gap: var(--seed-dimension-x4); align-items: baseline; padding: var(--seed-dimension-x3_5) 0; }
+.t-kv__k { white-space: nowrap; font-size: var(--seed-font-size-t5); line-height: 1.5; color: var(--seed-color-fg-neutral-muted); }
+.t-kv__v { font-size: var(--seed-font-size-t5); line-height: 1.5; text-align: right; font-weight: var(--seed-font-weight-medium); text-wrap: balance; }
+.t-kv__v--dim { color: var(--seed-color-fg-neutral-muted); font-weight: var(--seed-font-weight-regular); }
+.t-amt { display: flex; justify-content: space-between; align-items: baseline; gap: var(--seed-dimension-x4); padding: var(--seed-dimension-x3_5) 0; font-size: var(--seed-font-size-t5); line-height: 1.5; }
+.t-amt__k { color: var(--seed-color-fg-neutral-muted); }
+.t-amt__v { font-weight: var(--seed-font-weight-medium); font-variant-numeric: tabular-nums; }
+.t-amt--minus .t-amt__v { color: var(--seed-color-fg-positive-contrast); }
+.t-amt--total { margin-top: var(--seed-dimension-x1); border-top: 1px solid var(--seed-color-stroke-neutral-subtle); }
+.t-amt--total .t-amt__k { color: var(--seed-color-fg-neutral); font-weight: var(--seed-font-weight-bold); }
+.t-amt--total .t-amt__v { font-weight: var(--seed-font-weight-bold); }
+.t-linkrow { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: var(--seed-dimension-x14); font-family: inherit; padding: 0; border: 0; background: none; text-align: left; font-size: var(--seed-font-size-t5); font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral); }
+.t-linkrow svg { color: var(--seed-color-fg-neutral-subtle); }
+
+/* 사진 */
+.t-photos { display: grid; grid-template-columns: 1fr 1fr; gap: var(--seed-dimension-x2); }
+
+/* 선택 행 — 행 + 라디오 (SEED RadioGroup) */
+.t-opts { display: flex; flex-direction: column; }
+.t-opt { display: flex !important; align-items: center; gap: var(--seed-dimension-x4); width: 100%; box-sizing: border-box; min-height: var(--seed-dimension-x14); padding: var(--seed-dimension-x4) 0; cursor: pointer; }
+.t-opt__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--seed-dimension-x0_5); }
+.t-opt__title { font-size: var(--seed-font-size-t6); line-height: 1.45; font-weight: var(--seed-font-weight-medium); color: var(--seed-color-fg-neutral); }
+.t-opt__desc { font-size: var(--seed-font-size-t4); line-height: 1.5; color: var(--seed-color-fg-neutral-muted); }
+.t-opt[data-checked] .t-opt__title, .t-opt:has(:checked) .t-opt__title { font-weight: var(--seed-font-weight-bold); }
+.t-opt .seed-radiomark__root { order: 2; }
+
+/* 체크 원 (진행 단계) */
+.t-check { flex: none; width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); box-sizing: border-box; display: grid; place-items: center; border-radius: var(--seed-radius-full); background: var(--seed-color-fg-positive); color: var(--seed-color-fg-neutral-inverted); }
+
+/* 하단 단일 CTA — 화면 아래에 붙는 전체 폭 주 버튼 (시안 캡처는 전체 길이 한 장이라 본문 끝에 놓인다) */
+.t-bar { position: relative; /* 실제 화면은 sticky bottom 0 — 전체 길이 캡처에서 본문을 가리지 않게 본문 끝에 둔다 */ margin-top: auto; z-index: 1; padding: var(--seed-dimension-x3) var(--seed-dimension-x5) calc(var(--seed-dimension-x4) + env(safe-area-inset-bottom)); background: var(--seed-color-bg-layer-default); }
+.t-bar [class*="seed-action-button"] { width: 100%; }
+.t-bar__sub { display: block; margin-top: var(--seed-dimension-x2_5); text-align: center; font-size: var(--seed-font-size-t4); color: var(--seed-color-fg-neutral-muted); text-decoration: underline; text-underline-offset: 3px; }
+
+.t-page [class*="seed-callout__title"] { display: block; }
+.t-page [class*="seed-callout__description"] { text-wrap: balance; }
+
+/* 3D 도어 아이콘 — 투명 PNG · 출처 public/assets/3d-blender/door-types/ · 크기 단계 56(목록 행) · 88(타일) */
+.t-opt__icon { flex: none; width: 56px; height: 56px; object-fit: contain; }
+.t-opt__alias, .t-opt__alias-inline { font-size: var(--seed-font-size-t4); line-height: 1.4; color: var(--seed-color-fg-neutral-muted); font-weight: var(--seed-font-weight-regular); }
+.t-opt__alias-inline { white-space: nowrap; margin-left: var(--seed-dimension-x1); }
+.t-opt__alias { min-height: 1.4em; }
+.t-opt .seed-checkmark__root, .t-page [class*="seed-checkmark"] { flex: none; }
+
+/* 반응형 범위 360~430 유동 · 430 초과는 .t-page max-width 480 가운데. 하단 CTA 도 .t-page 안이라 같은 폭 */

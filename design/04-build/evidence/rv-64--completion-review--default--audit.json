@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-64",
+  "phase": "audit",
+  "screen": "completion-review",
+  "state": "default",
+  "overlay": null,
+  "url": "/completion-review?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bda52803c6645ed3bacd7ab7664d0373557f0f57ae1bb0cc3a63371df2288a18",
+  "measuredAt": "2026-11-05T17:56:01.793Z",
+  "screenshot": "design/04-build/evidence/rv-64--completion-review--default--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=deposit-info-link]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "자세히 보기",
+      "disabled": false,
+      "rect": {
+        "x": 151.4,
+        "y": 1062,
+        "width": 87.2,
+        "height": 32
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(31, 106, 26)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 157.4,
+            "y": 1078
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 147.4,
+            "y": 1078
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.7,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

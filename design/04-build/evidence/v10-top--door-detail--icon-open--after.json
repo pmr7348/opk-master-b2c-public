@@ -1,0 +1,155 @@
+{
+  "tool": "measure",
+  "tag": "v10-top",
+  "phase": "after",
+  "screen": "door-detail",
+  "state": "icon-open",
+  "overlay": null,
+  "url": "/door-detail?state=icon-open",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:f35ee8a4647f038d1ed6d1d901de31ff817872bda8f9f962b1e16e6851813c25",
+  "measuredAt": "2026-11-13T05:47:54.445Z",
+  "screenshot": "design/04-build/evidence/v10-top--door-detail--icon-open--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"door-requirements-top\"] svg",
+      "index": 0,
+      "tag": "svg",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 988,
+        "width": 318,
+        "height": 128
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "svg",
+      "backgroundColor": "rgb(255, 255, 255)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 1052
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 1052
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"door-icon-toggle\"]",
+      "index": 0,
+      "tag": "button.dd-icon.dd-icon--one-sliding",
+      "text": "",
+      "disabled": false,
+      "rect": {
+        "x": 115,
+        "y": 76,
+        "width": 160,
+        "height": 160
+      },
+      "fontSize": "13.3333px",
+      "fontWeight": "400",
+      "color": "rgb(0, 0, 0)",
+      "textFrom": "button.dd-icon.dd-icon--one-sliding",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 121,
+            "y": 156
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 111,
+            "y": 156
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 19.07,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=\"door-icon-hint-open\"]",
+      "index": 0,
+      "tag": "p.dd-icon-hint",
+      "text": "눌러서 닫기",
+      "disabled": false,
+      "rect": {
+        "x": 163,
+        "y": 244,
+        "width": 64,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p.dd-icon-hint",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 169,
+            "y": 253.5
+          },
+          "rgb": "rgb(85, 93, 147)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 159,
+            "y": 253.5
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 5.65
+      }
+    }
+  ]
+}

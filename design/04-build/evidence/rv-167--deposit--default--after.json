@@ -1,0 +1,70 @@
+{
+  "tool": "measure",
+  "tag": "rv-167",
+  "phase": "after",
+  "screen": "deposit",
+  "state": "default",
+  "overlay": null,
+  "url": "/deposit?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:c0b22176ec60835344edebcbde83f9e569ecc9de46ae975ff8ae6ed482ee82e1",
+  "measuredAt": "2026-11-16T01:10:55.091Z",
+  "screenshot": "design/04-build/evidence/rv-167--deposit--default--after.png",
+  "elements": [
+    {
+      "selector": ".deprow__name",
+      "index": 0,
+      "tag": "span.deprow__name",
+      "text": "2연동 슬라이딩(미서기)",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 321.5,
+        "width": 192.8,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.deprow__name",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 332.5
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 332.5
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/rv-167--deposit--default--before.json",
+    "beforeCodeHash": "sha256:56608a97564da3eb13bf1969bfaed33ade8729c465d95b8ddff69ec4e4eeedeb",
+    "changes": []
+  }
+}

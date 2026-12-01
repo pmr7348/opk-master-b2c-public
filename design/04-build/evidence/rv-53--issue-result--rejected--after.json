@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-53",
+  "phase": "after",
+  "screen": "issue-result",
+  "state": "rejected",
+  "overlay": null,
+  "url": "/issue-result?state=rejected",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:1ddb16c82dbfb74628b9a9c89472260820133e73e88dd113acfb4c38d16577af",
+  "measuredAt": "2026-11-06T02:54:14.443Z",
+  "screenshot": "design/04-build/evidence/rv-53--issue-result--rejected--after.png",
+  "elements": [
+    {
+      "selector": ".card__text",
+      "index": 0,
+      "tag": "p.card__text",
+      "text": "촬영한 영상에서 레일 이상이 확인되지 않았어요. 문짝 높이를 한 번 더 ",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 337,
+        "width": 318,
+        "height": 66
+      },
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.card__text",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 370
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 370
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

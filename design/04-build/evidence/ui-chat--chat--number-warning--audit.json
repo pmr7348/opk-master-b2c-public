@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "ui-chat",
+  "phase": "audit",
+  "screen": "chat",
+  "state": "number-warning",
+  "overlay": null,
+  "url": "/chat?state=number-warning",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:21d0568690bebbe1b219e15e3c83ea4620dedff036a17d0230dcf4ad8b0db4d3",
+  "measuredAt": "2026-11-06T04:48:10.072Z",
+  "screenshot": "design/04-build/evidence/ui-chat--chat--number-warning--audit.png",
+  "elements": [
+    {
+      "selector": "button:has-text('보내기')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "text": "보내기",
+      "disabled": false,
+      "rect": {
+        "x": 283.7,
+        "y": 788,
+        "width": 90.3,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_neutralWeak",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.inputbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 289.7,
+            "y": 808
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 279.7,
+            "y": 808
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "button:has-text('내용 고치기')",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "내용 고치기",
+      "disabled": false,
+      "rect": {
+        "x": 196.3,
+        "y": 710,
+        "width": 95.7,
+        "height": 40
+      },
+      "fontSize": "14px",
+      "fontWeight": "700",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_ghost",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(253, 240, 240)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_critical"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 202.3,
+            "y": 730
+          },
+          "rgb": "rgb(253, 240, 240)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 192.3,
+            "y": 730
+          },
+          "rgb": "rgb(253, 240, 240)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.96,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

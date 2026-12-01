@@ -1,0 +1,170 @@
+{
+  "tool": "measure",
+  "tag": "rv-08",
+  "phase": "after",
+  "screen": "measure-request",
+  "state": "default",
+  "overlay": null,
+  "url": "/measure-request?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:4a3208a3b2067dd5d0d915209e4809ecf139e1ab0cc2da97c8d372a3105dfd92",
+  "measuredAt": "2026-11-05T07:45:00.240Z",
+  "screenshot": "design/04-build/evidence/rv-08--measure-request--default--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=next-step]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "text": "다음",
+      "disabled": true,
+      "rect": {
+        "x": 16,
+        "y": 780,
+        "width": 358,
+        "height": 52
+      },
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(209, 211, 216)",
+      "textFrom": "button.seed-action-button.seed-action-button--variant_brandSolid",
+      "backgroundColor": "rgb(243, 244, 245)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-box.bottom-action-area"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 806
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 806
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 1.36,
+        "surfaceOnBackdrop": 1.1,
+        "pixelSurfaceOnBackdrop": 1.1
+      }
+    },
+    {
+      "selector": "[data-testid=option-tiles]",
+      "index": 0,
+      "tag": "div.seed-field__root",
+      "text": "퍼펙트 슬라이딩(3~6연동) 문짝 3~6개가 연결돼 한쪽으로 모여 열려요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 157,
+        "width": 358,
+        "height": 676
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "div.seed-select-box__label.seed-select-box__label--layout_horizontal",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.screen"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 495
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 495
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ],
+  "compare": {
+    "against": "design/04-build/evidence/rv-08--measure-request--default--before.json",
+    "beforeCodeHash": "sha256:469210c76c9b6c27d1f7a1dbb589d58b6092ac298bc8c700f436958ba260289c",
+    "changes": [
+      {
+        "element": "[data-testid=next-step][0]",
+        "field": "rect.y",
+        "before": 959,
+        "after": 780
+      },
+      {
+        "element": "[data-testid=next-step][0]",
+        "field": "backdrop",
+        "before": "rgb(243, 244, 245)",
+        "after": "rgb(255, 255, 255)"
+      },
+      {
+        "element": "[data-testid=next-step][0]",
+        "field": "pixel.backdrop",
+        "before": "rgb(243, 244, 245)",
+        "after": "rgb(255, 255, 255)"
+      },
+      {
+        "element": "[data-testid=option-tiles][0]",
+        "field": "rect.width",
+        "before": 324,
+        "after": 358
+      },
+      {
+        "element": "[data-testid=option-tiles][0]",
+        "field": "rect.x",
+        "before": 33,
+        "after": 16
+      },
+      {
+        "element": "[data-testid=option-tiles][0]",
+        "field": "rect.y",
+        "before": 178,
+        "after": 157
+      },
+      {
+        "element": "[data-testid=option-tiles][0]",
+        "field": "backdrop",
+        "before": "rgb(255, 255, 255)",
+        "after": "rgb(243, 244, 245)"
+      },
+      {
+        "element": "[data-testid=option-tiles][0]",
+        "field": "pixel.surface",
+        "before": "rgb(255, 255, 255)",
+        "after": "rgb(243, 244, 245)"
+      },
+      {
+        "element": "[data-testid=option-tiles][0]",
+        "field": "pixel.backdrop",
+        "before": "rgb(255, 255, 255)",
+        "after": "rgb(243, 244, 245)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{"codeHash":"sha256:08e995be080103bfd7d95d91d3d5a38bf0642ccdcd85816a9918e22abb9d7759","tool":"measure.mjs (실제 높이) + responsive-check.json 누르는 영역 검사(elementFromPoint 탐침, 덮인 요소 제외) · 라운드 8","rows":[
+{"route":"completion-review.default.issue-reported-toast","sel":"[data-testid=deposit-info-link]","w":87.2,"h":40,"note":"보이는 버튼 자체 높이 40(min-height x10) — 투명 ::after 제거 · 토스트에 덮이는 4px 없음 · before 87×36","evidence":"rv-79--completion-review--default--issue-reported-toast--after.json"},
+{"route":"completion-review.default.issue-reported-toast","sel":"[data-testid=view-issue-result-button]","w":358,"h":40,"evidence":"rv-79--completion-review--default--issue-reported-toast--after.json"},
+{"route":"order-detail.issue-reported","sel":"[data-testid=view-issue-result]","w":121.7,"h":24,"hitH":40,"note":"::after 로 40","evidence":"rv-64--order-detail--issue-reported--after.json"},
+{"route":"issue-result.compensation.compensation-method-sheet","sel":"[data-testid=compensation-to-wallet]","w":358,"h":52,"evidence":"rv-74--issue-result--compensation--compensation-method-sheet--after.json"}
+],"responsive":"evidence/responsive-check.json 360·390·430·520 각 163곳 — 40 미만 누르는 곳 0"}

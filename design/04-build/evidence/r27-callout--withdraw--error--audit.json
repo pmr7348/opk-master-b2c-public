@@ -1,0 +1,245 @@
+{
+  "tool": "measure",
+  "tag": "r27-callout",
+  "phase": "audit",
+  "screen": "withdraw",
+  "state": "error",
+  "overlay": null,
+  "url": "/withdraw?state=error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:f41ff9abf70d017340695eff41fdd7d16825c2b5a45bd86307a2e48c45d7b493",
+  "measuredAt": "2026-11-10T09:00:48.855Z",
+  "screenshot": "design/04-build/evidence/r27-callout--withdraw--error--audit.png",
+  "elements": [
+    {
+      "selector": ".seed-callout__root",
+      "index": 0,
+      "tag": "div.seed-callout__root.seed-callout__root--tone_critical",
+      "text": "연결 상태를 확인하고 다시 시도해 주세요. 탈퇴는 아직 진행되지 않았어요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 446,
+        "width": 358,
+        "height": 66
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.line-block",
+      "backgroundColor": "rgb(253, 240, 240)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 479
+          },
+          "rgb": "rgb(253, 240, 240)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 479
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1.01,
+        "pixelSurfaceOnBackdrop": 1.01
+      }
+    },
+    {
+      "selector": ".seed-callout__root *",
+      "index": 0,
+      "tag": "div.seed-callout__content.seed-callout__content--tone_critical",
+      "text": "연결 상태를 확인하고 다시 시도해 주세요. 탈퇴는 아직 진행되지 않았어요",
+      "disabled": false,
+      "rect": {
+        "x": 30,
+        "y": 460,
+        "width": 226.8,
+        "height": 38
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.line-block",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(253, 240, 240)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_critical"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36,
+            "y": 479
+          },
+          "rgb": "rgb(253, 240, 240)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 26,
+            "y": 479
+          },
+          "rgb": "rgb(253, 240, 240)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-callout__root *",
+      "index": 1,
+      "tag": "span.seed-callout__description.seed-callout__description--tone_critical",
+      "text": "연결 상태를 확인하고 다시 시도해 주세요. 탈퇴는 아직 진행되지 않았어요",
+      "disabled": false,
+      "rect": {
+        "x": 30,
+        "y": 460,
+        "width": 226.8,
+        "height": 38
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.line-block",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(253, 240, 240)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_critical"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36,
+            "y": 479
+          },
+          "rgb": "rgb(253, 240, 240)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 26,
+            "y": 479
+          },
+          "rgb": "rgb(253, 240, 240)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-callout__root *",
+      "index": 2,
+      "tag": "span.line-block",
+      "text": "연결 상태를 확인하고 다시 시도해 주세요.",
+      "disabled": false,
+      "rect": {
+        "x": 30,
+        "y": 460,
+        "width": 226.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.line-block",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(253, 240, 240)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_critical"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36,
+            "y": 469.5
+          },
+          "rgb": "rgb(253, 240, 240)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 26,
+            "y": 469.5
+          },
+          "rgb": "rgb(253, 240, 240)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": ".seed-callout__root *",
+      "index": 3,
+      "tag": "span.line-block",
+      "text": "탈퇴는 아직 진행되지 않았어요",
+      "disabled": false,
+      "rect": {
+        "x": 30,
+        "y": 479,
+        "width": 226.8,
+        "height": 19
+      },
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "color": "rgb(146, 23, 8)",
+      "textFrom": "span.line-block",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(253, 240, 240)",
+        "from": "div.seed-callout__root.seed-callout__root--tone_critical"
+      },
+      "surface": "rgb(253, 240, 240)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 36,
+            "y": 488.5
+          },
+          "rgb": "rgb(239, 219, 218)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 26,
+            "y": 488.5
+          },
+          "rgb": "rgb(253, 240, 240)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 8.05,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1.19
+      }
+    }
+  ]
+}

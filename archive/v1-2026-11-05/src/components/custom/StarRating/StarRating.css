@@ -1,0 +1,33 @@
+.st {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--seed-dimension-x2);
+}
+.st__stars {
+  display: flex;
+  gap: var(--seed-dimension-x2);
+}
+.st__star {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--seed-dimension-x10);
+  height: var(--seed-dimension-x10);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  /* 빈 별: 흰 카드 위에서 보이는 선 + 보조색 */
+  color: var(--seed-color-fg-neutral-subtle);
+  cursor: pointer;
+}
+.st__star--on {
+  color: var(--seed-color-bg-brand-solid);
+}
+.st__label {
+  margin: 0;
+  font-size: var(--seed-font-size-t4);
+  line-height: var(--seed-line-height-t4);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+}

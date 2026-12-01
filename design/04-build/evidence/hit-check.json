@@ -1,0 +1,53 @@
+{
+ "codeHash": "sha256:99ee1ee57b9f86ba14a4d7c168bf7ba880854acddf1178fc3fbcc2add032f7d5",
+ "cases": [
+  {
+   "route": "/order-detail?state=issue-reported",
+   "id": "view-issue-result",
+   "visible": {
+    "w": 122,
+    "h": 24
+   },
+   "extendUp": 8,
+   "extendDown": 7,
+   "insideHit": true,
+   "effectiveH": 39
+  },
+  {
+   "route": "/measure-payment?state=default",
+   "id": "payment-method-select",
+   "visible": {
+    "w": 50,
+    "h": 32
+   },
+   "extendUp": 4,
+   "extendDown": 3,
+   "insideHit": true,
+   "effectiveH": 39
+  },
+  {
+   "route": "/wallet?state=default",
+   "id": "history-chip-compensation",
+   "visible": {
+    "w": 52,
+    "h": 40
+   },
+   "extendUp": 4,
+   "extendDown": 3,
+   "insideHit": true,
+   "effectiveH": 47
+  },
+  {
+   "route": "/wallet?state=default",
+   "id": "withdraw-refund",
+   "visible": {
+    "w": 96,
+    "h": 40
+   },
+   "extendUp": 0,
+   "extendDown": 0,
+   "insideHit": true,
+   "effectiveH": 40
+  }
+ ]
+}

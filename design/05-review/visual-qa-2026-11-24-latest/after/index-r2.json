@@ -1,0 +1,2397 @@
+{
+  "capturedAt": "2026-11-24T08:45:16.837Z",
+  "baseUrl": "http://localhost:5412",
+  "mode": "all",
+  "only": "order-detail,measure-request,quote-checkout,my,chat,door-detail,withdraw,as-request,measure-payment,wallet,deposit,completion-review",
+  "skip": null,
+  "results": [
+    {
+      "width": 390,
+      "file": "after/390/measure-request--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--door-preselected.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--step-width.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--step-sidewall.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--step-sidewall--exit-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--step-ceiling.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--step-wallwork.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--door-recommended.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--door-picked.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--door-fit-ok.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--door-fit-hard.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--door-fit-unsure.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--step-existing.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--step-address.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--step-address--exit-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--step-extra.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--estimate.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--estimate-unsure.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--schedule.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--confirm.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--out-of-area.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--out-of-area--open-alert-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-request--out-of-area-applied.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default--login-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default--sms-verify-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default--sms-code-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default--sms-verify-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default--signup-terms-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default--signup-name-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default--kakao-terms-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--default--account-linked-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--wallet-insufficient.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--existing-member.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--existing-member--existing-kakao-sms-verify-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--existing-member--existing-kakao-sms-code-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--name-saving.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--name-saving--signup-name-sheet-saving.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--name-save-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--name-save-error--signup-name-sheet-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/measure-payment--error--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--default--cancel-refund-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--default-notif-off.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--default-notif-off--cancel-refund-dialog-notif-off.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--payment-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--payment-pending--cancel-refund-dialog-payment-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--measure-scheduled.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--measure-scheduled--cancel-refund-dialog-measure-scheduled.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--quote-ready.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--quote-ready--cancel-refund-dialog-quote-ready.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--production.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--production--cancel-refund-dialog-production.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-pick.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-pick--install-slot-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-pick--install-slot-confirmed-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-pick--cancel-refund-dialog-schedule-pick.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-pick--install-slot-none-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-pick--install-slot-none-requested-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--measuring.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--measuring--cancel-refund-dialog-measuring.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-confirmed.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-confirmed--cancel-refund-dialog-schedule-confirmed.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-confirmed--install-change-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-confirmed--install-change-requested-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--in-progress.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--in-progress--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--confirm-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done--warranty-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-pending--unpublish-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-pending--unpublished-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-pending--warranty-sheet-review-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-published.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-published--unpublish-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-published--unpublished-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-published--warranty-sheet-review-published.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-private.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--done-review-private--warranty-sheet-review-private.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--as-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--as-requested--warranty-sheet-as-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--closed.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--closed--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--cancelled.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--cancelled--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--unassigned-24h.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--unassigned-24h--change-date-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--unassigned-24h--refund-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--issue-reported.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--issue-reported--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-change-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--schedule-change-requested--cancel-refund-dialog-schedule-change-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/order-detail--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--default--decline-reason-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--default--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--recalculating.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--paying.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--pay-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--pay-error--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--wallet-insufficient.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--expired.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/quote-checkout--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--default--issue-report-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--default--issue-reported-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--default--deposit-info-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--no-photos.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--no-photos--issue-report-sheet-no-photos.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--no-photos--deposit-info-sheet-no-photos.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--review.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--review--privacy-guide-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--review--review-submitted-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--review--review-private-saved-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/completion-review--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/door-detail--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/door-detail--default--case-detail-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/door-detail--icon-open.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/door-detail--cases-many.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/door-detail--cases-many--case-detail-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/door-detail--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/door-detail--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--default--as-slot-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--default--as-leave-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--out-of-warranty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--out-of-warranty--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--paying.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--pay-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--wallet-insufficient.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--submitted.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--submitted-paid.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--status.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/as-request--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/chat--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/chat--default--photo-attach-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/chat--empty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/chat--number-warning.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/chat--number-warning--number-warning-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/chat--closed.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/chat--closed--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/chat--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/chat--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--default--logout-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--default--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--default--customer-support-sheet-test-notice.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--logged-out.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--logged-out--login-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--logged-out--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--support-after-hours.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--support-after-hours--customer-support-sheet-after-hours.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/my--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--default--charge-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--default--charge-done-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--default--refund-account-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--default--refund-bank-select-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--default--refund-requested-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--empty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--empty--charge-sheet-empty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--charging.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--charge-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--refund-zero.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--refund-requesting.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--refund-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--refund-error--refund-account-sheet-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--refund-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/wallet--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--default--deposit-row-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--default--deposit-info-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--released.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--released--deposit-row-sheet-released.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--compensated.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--compensated--deposit-row-sheet-compensated.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--empty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/deposit--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/withdraw--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/withdraw--default--withdraw-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/withdraw--blocked.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/withdraw--refund-account.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/withdraw--refund-account--bank-select-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/withdraw--refund-account--withdraw-confirm-dialog-refund.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/withdraw--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "file": "after/390/withdraw--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--door-preselected.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--step-width.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--step-sidewall.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--step-sidewall--exit-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--step-ceiling.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--step-wallwork.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--door-recommended.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--door-picked.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--door-fit-ok.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--door-fit-hard.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--door-fit-unsure.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--step-existing.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--step-address.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--step-address--exit-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--step-extra.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--estimate.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--estimate-unsure.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--schedule.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--confirm.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--out-of-area.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--out-of-area--open-alert-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-request--out-of-area-applied.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default--login-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default--sms-verify-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default--sms-code-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default--sms-verify-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default--signup-terms-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default--signup-name-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default--kakao-terms-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--default--account-linked-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--wallet-insufficient.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--existing-member.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--existing-member--existing-kakao-sms-verify-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--existing-member--existing-kakao-sms-code-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--name-saving.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--name-saving--signup-name-sheet-saving.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--name-save-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--name-save-error--signup-name-sheet-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/measure-payment--error--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--default--cancel-refund-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--default-notif-off.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--default-notif-off--cancel-refund-dialog-notif-off.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--payment-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--payment-pending--cancel-refund-dialog-payment-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--measure-scheduled.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--measure-scheduled--cancel-refund-dialog-measure-scheduled.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--quote-ready.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--quote-ready--cancel-refund-dialog-quote-ready.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--production.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--production--cancel-refund-dialog-production.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-pick.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-pick--install-slot-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-pick--install-slot-confirmed-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-pick--cancel-refund-dialog-schedule-pick.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-pick--install-slot-none-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-pick--install-slot-none-requested-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--measuring.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--measuring--cancel-refund-dialog-measuring.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-confirmed.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-confirmed--cancel-refund-dialog-schedule-confirmed.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-confirmed--install-change-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-confirmed--install-change-requested-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--in-progress.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--in-progress--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--confirm-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done--warranty-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-pending--unpublish-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-pending--unpublished-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-pending--warranty-sheet-review-pending.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-published.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-published--unpublish-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-published--unpublished-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-published--warranty-sheet-review-published.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-private.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--done-review-private--warranty-sheet-review-private.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--as-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--as-requested--warranty-sheet-as-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--closed.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--closed--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--cancelled.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--cancelled--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--unassigned-24h.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--unassigned-24h--change-date-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--unassigned-24h--refund-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--issue-reported.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--issue-reported--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-change-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--schedule-change-requested--cancel-refund-dialog-schedule-change-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/order-detail--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--default--decline-reason-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--default--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--recalculating.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--paying.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--pay-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--pay-error--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--wallet-insufficient.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--expired.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/quote-checkout--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--default--issue-report-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--default--issue-reported-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--default--deposit-info-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--no-photos.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--no-photos--issue-report-sheet-no-photos.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--no-photos--deposit-info-sheet-no-photos.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--review.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--review--privacy-guide-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--review--review-submitted-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--review--review-private-saved-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/completion-review--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/door-detail--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/door-detail--default--case-detail-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/door-detail--icon-open.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/door-detail--cases-many.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/door-detail--cases-many--case-detail-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/door-detail--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/door-detail--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--default--as-slot-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--default--as-leave-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--out-of-warranty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--out-of-warranty--payment-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--paying.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--pay-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--wallet-insufficient.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--submitted.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--submitted-paid.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--status.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/as-request--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/chat--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/chat--default--photo-attach-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/chat--empty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/chat--number-warning.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/chat--number-warning--number-warning-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/chat--closed.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/chat--closed--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/chat--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/chat--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--default--logout-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--default--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--default--customer-support-sheet-test-notice.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--logged-out.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--logged-out--login-method-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--logged-out--customer-support-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--support-after-hours.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--support-after-hours--customer-support-sheet-after-hours.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/my--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--default--charge-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--default--charge-done-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--default--refund-account-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--default--refund-bank-select-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--default--refund-requested-toast.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--empty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--empty--charge-sheet-empty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--charging.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--charge-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--refund-zero.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--refund-requesting.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--refund-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--refund-error--refund-account-sheet-error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--refund-requested.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/wallet--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--default--deposit-row-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--default--deposit-info-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--released.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--released--deposit-row-sheet-released.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--compensated.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--compensated--deposit-row-sheet-compensated.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--empty.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/deposit--error.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/withdraw--default.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/withdraw--default--withdraw-confirm-dialog.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/withdraw--blocked.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/withdraw--refund-account.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/withdraw--refund-account--bank-select-sheet.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/withdraw--refund-account--withdraw-confirm-dialog-refund.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/withdraw--loading.png",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "file": "after/360/withdraw--error.png",
+      "ok": true,
+      "errors": []
+    }
+  ]
+}

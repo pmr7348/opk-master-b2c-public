@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-85",
+  "phase": "audit",
+  "screen": "splash",
+  "state": "error",
+  "overlay": null,
+  "url": "/splash?state=error",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:1ddb16c82dbfb74628b9a9c89472260820133e73e88dd113acfb4c38d16577af",
+  "measuredAt": "2026-11-06T03:13:51.731Z",
+  "screenshot": "design/04-build/evidence/rv-85--splash--error--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=splash-error-text]",
+      "index": 0,
+      "tag": "p",
+      "text": "인터넷 연결을 확인하고 다시 시도해 주세요",
+      "disabled": false,
+      "rect": {
+        "x": 51,
+        "y": 420.9,
+        "width": 288,
+        "height": 54
+      },
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page.splash"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 57,
+            "y": 447.9
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 47,
+            "y": 447.9
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    },
+    {
+      "selector": "[data-testid=splash-error]",
+      "index": 0,
+      "tag": "div.splash__error",
+      "text": "인터넷 연결을 확인하고 다시 시도해 주세요 다시 시도",
+      "disabled": false,
+      "rect": {
+        "x": 51,
+        "y": 420.9,
+        "width": 288,
+        "height": 106
+      },
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "color": "rgb(85, 93, 109)",
+      "textFrom": "p",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "div.page.splash"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 57,
+            "y": 473.9
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 47,
+            "y": 473.9
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.01,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

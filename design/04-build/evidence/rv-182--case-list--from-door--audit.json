@@ -1,0 +1,65 @@
+{
+  "tool": "measure",
+  "tag": "rv-182",
+  "phase": "audit",
+  "screen": "case-list",
+  "state": "from-door",
+  "overlay": null,
+  "url": "/case-list?state=from-door",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:2223bcf89f0d8ab77ffe3468a4eeea11dc4461a67cf484a8b7741b3517439be7",
+  "measuredAt": "2026-11-13T08:44:06.825Z",
+  "screenshot": "design/04-build/evidence/rv-182--case-list--from-door--audit.png",
+  "elements": [
+    {
+      "selector": "[data-testid=\"case-list-back\"]",
+      "index": 0,
+      "tag": "button.seed-action-button.seed-action-button--variant_ghost",
+      "text": "원슬라이딩 상세로",
+      "disabled": false,
+      "rect": {
+        "x": 8,
+        "y": 4,
+        "width": 166.5,
+        "height": 48
+      },
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.cl-back__label",
+      "backgroundColor": "rgba(255, 255, 255, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(243, 244, 245)",
+        "from": "header.appbar.cl-appbar"
+      },
+      "surface": "rgb(243, 244, 245)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 14,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 4,
+            "y": 28
+          },
+          "rgb": "rgb(243, 244, 245)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 15.49,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

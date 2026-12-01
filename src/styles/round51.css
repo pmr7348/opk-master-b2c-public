@@ -1,0 +1,180 @@
+/* 라운드 51 — 시각 디테일 개정 (design-rules §29 · 앱 공통 · 값은 SEED 토큰만) */
+
+/* 문 이름 별칭 — 한 덩어리 (줄은 이름과 괄호 사이에서만 바뀐다 · §29.9) */
+.door-alias {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: var(--seed-font-weight-medium);
+  color: var(--seed-color-fg-neutral-muted);
+}
+
+/* 카드 머리 한 줄 — 작은 3D 아이콘 왼쪽 · 제목 오른쪽 (§29.1) */
+.hd-row {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x4);
+  min-width: 0;
+}
+.hd-row__title {
+  margin: 0;
+  min-width: 0;
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-neutral);
+  text-wrap: pretty;
+  word-break: keep-all;
+}
+.hd-row__title--1 {
+  font-size: var(--seed-font-size-t8);
+  line-height: var(--seed-line-height-t8);
+}
+.hd-row__title--2 {
+  font-size: var(--seed-font-size-t6);
+  line-height: var(--seed-line-height-t6);
+}
+/* 홈 카드 안 간격 두 단계 — 묶음 사이 x5 · 머리 ↔ 첫 내용 x3 (§29.6) */
+.ordercard,
+[data-testid="intro-card"],
+[data-testid="price-entry-card"],
+[data-testid="trust-card"] {
+  gap: var(--seed-dimension-x5);
+}
+.card > .hd-row + * {
+  margin-top: calc(var(--seed-dimension-x2) * -1);
+}
+.ordercard__open {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--seed-dimension-x3);
+}
+.ordercard__headline {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x3);
+}
+.ordercard__headline > .hd-row {
+  flex: 1;
+}
+.ordercard__lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x1);
+}
+.ordercard__line {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral);
+}
+.card__text--muted {
+  color: var(--seed-color-fg-neutral-muted);
+}
+.card__text {
+  text-wrap: pretty;
+  word-break: keep-all;
+}
+/* 안심 이유 체크 — 중립색 (초록은 상태에만 · §29.4) */
+.facts-list {
+  gap: var(--seed-dimension-x3);
+  margin: 0;
+}
+.facts-list__check {
+  background: var(--seed-color-bg-neutral-weak);
+  color: var(--seed-color-fg-neutral);
+}
+
+/* 요약 행 — 2열 grid · 값은 줄마다 같은 x 에서 왼쪽 정렬 · 값 없음도 같은 색 (§29.8) */
+.kv {
+  gap: var(--seed-dimension-x3);
+}
+.kv .kv__row,
+.kv .kv__row--wide {
+  display: grid;
+  grid-template-columns: calc(var(--seed-dimension-x16) * 1.5) minmax(0, 1fr);
+  column-gap: var(--seed-dimension-x3);
+  row-gap: 0;
+  padding: 0;
+  align-items: baseline;
+}
+.kv .kv__row--thumb {
+  align-items: center;
+}
+.kv .kv__k {
+  font-weight: var(--seed-font-weight-medium);
+}
+.kv .kv__v,
+.kv .kv__row--wide .kv__v {
+  text-align: left;
+  text-wrap: pretty;
+  word-break: keep-all;
+}
+.kv .kv__v--dim {
+  color: var(--seed-color-fg-neutral);
+  font-weight: var(--seed-font-weight-medium);
+}
+.kv .kv__v--thumb {
+  justify-content: flex-start;
+}
+
+/* 문장 글은 칸 폭을 다 쓴다 — balance 는 제목 · 짧은 한 줄 설명에만 (§29.3) */
+.card__cap,
+.warnline,
+.metaline,
+.resultline,
+.due__desc,
+.fact__sub,
+.consent__hint,
+.refund p,
+.bottom-action-area__hint,
+.bottom-action-area__text,
+.center-block__msg,
+.center-block__cap,
+.loading-caption,
+.field-hint,
+.sheet-note,
+.dialog-note,
+.reason__p,
+.card__summary,
+.page [class*="seed-callout__description"],
+.page [class*="seed-inline-banner__description"],
+.line-block,
+.sheet-reason,
+.fee-note__line,
+.estimate__scope,
+.qpage-cap,
+.payinfo__sub,
+.prep__item,
+.service-area-note,
+.paymethod__pay-hint,
+.depositinfo__note,
+.setrow__desc,
+.casedetail__quote,
+.myreview__text,
+.wg__cap,
+.fit-card__sentence,
+.fit-card__note {
+  text-wrap: pretty;
+  word-break: keep-all;
+  max-width: none;
+}
+/* 값 · 단위 묶음(금액 + 원)은 한 줄 */
+.won,
+.nowrap {
+  white-space: nowrap;
+}
+/* 바탕 위 섹션 제목 = 1차 t8 (§29.1) */
+.section-title {
+  font-size: var(--seed-font-size-t8);
+  line-height: var(--seed-line-height-t8);
+}
+
+/* 판단 문장(실측비 · 환불 · 면제 · 취소 기한 · 차감) = t5 진한 본문색 (§29.2) · 메타는 보조색 유지 */
+.fee-note__line,
+.payinfo__sub,
+.card__cap--judge {
+  font-size: var(--seed-font-size-t5);
+  line-height: var(--seed-line-height-t5);
+  color: var(--seed-color-fg-neutral);
+}
+/* 한 줄에 한 문장 (§29.3) */
+.sent {
+  margin: 0;
+}

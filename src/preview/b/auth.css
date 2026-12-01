@@ -1,0 +1,113 @@
+/* B안 · 스플래시 / 온보딩 / 로그인 시작 + 로그인 · 가입 시트 — 시안용 (버리는 코드).
+   소셜 브랜드 색은 이 파일 안 --au-* 에만 둔다(시안 한정). 앱에서는 brand.css 의 --op-social-* 로 등록해야 한다(보고 참고) */
+:root {
+  --au-kakao-bg: #fee500;
+  --au-kakao-fg: #191919;
+  --au-naver-mark: #03c75a;
+}
+.au-touch { min-width: var(--seed-dimension-x12); min-height: var(--seed-dimension-x12); }
+
+/* 스플래시 */
+.au-splash { align-items: center; justify-content: center; gap: var(--seed-dimension-x6); }
+.au-splash__logo { width: calc(var(--seed-dimension-x16) * 2.5); height: auto; } /* 160 · 로고 원본 242×69 의 2/3 — 상한 200 안 (§20.22) */
+.au-splash__error { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x3); }
+.au-splash__error p { margin: 0; max-width: 18em; text-align: center; text-wrap: balance; }
+/* 오류 화면 유일한 행동 — 연회색 바탕에서 면이 보이는 진녹 주 버튼 (pv-31) */
+.au-splash__retry { min-width: calc(var(--seed-dimension-x16) * 2); }
+
+/* 3D 그래픽 · 자리 칸 */
+.au-hero { flex: none; display: block; object-fit: contain; }
+.au-hero--slot { border-radius: var(--seed-radius-r6); background: var(--seed-color-bg-positive-weak); }
+
+/* 온보딩(수정 라운드) — 면 한 장(bg-layer-default): 연회색 바탕 · 흰 카드 · 둥근 하단 판 3겹 제거.
+   세로 균형: [그래픽 고정 칸 → 글 → 점] 한 묶음을 앞 칸에서 세로 가운데 정렬. 장이 바뀌어도 묶음 높이 고정(pv-33) → 자리 같음 */
+.au-onb { background: var(--seed-color-bg-layer-default); }
+.au-onb__bar { display: flex; justify-content: flex-end; align-items: center; height: var(--seed-dimension-x12); padding: 0 var(--seed-dimension-x2); background: transparent; }
+.au-onb__main { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 var(--seed-dimension-x6); }
+.au-onb__group { display: flex; flex-direction: column; align-items: stretch; text-align: center; }
+.au-onb__gfx { position: relative; flex: none; align-self: center; width: calc(var(--seed-dimension-x16) * 3.75); height: calc(var(--seed-dimension-x16) * 3.75); margin-bottom: var(--seed-dimension-x6); }
+/* 접지 그림자 — 그림 밑에 은은한 타원 (bg-neutral-weak) */
+.au-onb__gfx::before { content: ""; position: absolute; left: 18%; right: 18%; bottom: var(--seed-dimension-x2); height: var(--seed-dimension-x5); border-radius: 50%; background: var(--seed-color-bg-neutral-weak); filter: blur(var(--seed-dimension-x2)); }
+.au-onb__gfx .au-hero { position: relative; }
+/* 글 칸: 위 정렬 고정, 제목 두 줄(t11) + x4 + 보조 두 줄 높이를 늘 확보 */
+.au-onb__text { flex: none; display: flex; flex-direction: column; justify-content: flex-end; /* pv-45 — 제목이 한 줄이어도 보조 글이 늘 점 위 x4 에 붙는다 */ min-height: calc(var(--seed-line-height-t11) * 2 + var(--seed-dimension-x4) + var(--seed-font-size-t6) * 3); margin-bottom: var(--seed-dimension-x4); }
+.au-onb__title { font-size: var(--seed-font-size-t11); line-height: var(--seed-line-height-t11); text-wrap: balance; }
+.au-onb__sub { margin: var(--seed-dimension-x4) 0 0; text-wrap: balance; }
+/* 하단 버튼 영역: 별도 면 · 둥근 모서리 없음 (바텀시트 오해 방지) */
+.tb.au-onb .t-bar { background: transparent; border-radius: 0; padding: var(--seed-dimension-x3) var(--seed-dimension-x5) calc(var(--seed-dimension-x4) + env(safe-area-inset-bottom)); }
+.au-dots { display: flex; justify-content: center; align-items: center; gap: var(--seed-dimension-x2); height: var(--seed-dimension-x2); }
+.au-dots__dot { width: var(--seed-dimension-x2); height: var(--seed-dimension-x2); border-radius: var(--seed-radius-full); background: var(--seed-color-fg-neutral-subtle); }
+.au-dots__dot[data-current] { width: var(--seed-dimension-x6); background: var(--seed-color-bg-positive-solid); }
+
+/* 로그인 시작 (수정 라운드) — 온보딩과 같은 면 한 장(bg-layer-default). 흰 둥근 판 · 회색 바탕 제거.
+   위 칸: [3D 그래픽(옅은 진녹 원) → 로고 + 제목 한 덩어리]를 세로 가운데 → 아래: 방식 4 + 둘러보기 */
+.au-login { background: var(--seed-color-bg-layer-default); --au-gfx: calc(var(--seed-dimension-x16) * 4); }
+.au-login[data-error] { --au-gfx: calc(var(--seed-dimension-x16) * 2); }
+.au-login__top { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; padding: var(--seed-dimension-x4) var(--seed-dimension-x6); text-align: center; }
+.au-login__brand { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x3); }
+.au-login__gfx { position: relative; flex: none; width: var(--au-gfx); height: var(--au-gfx); display: grid; place-items: center; }
+.au-login__gfx::before { content: ""; position: absolute; inset: 0; border-radius: var(--seed-radius-full); background: var(--seed-color-bg-positive-weak); }
+.au-login__gfx .au-hero { position: relative; }
+.au-login__id { display: flex; flex-direction: column; align-items: center; gap: var(--seed-dimension-x3); }
+/* 로고 가로 128(x16 × 2) — opk Master 새 로고(® 없음)라 clip-path 없음 (§20.22) */
+.au-login__logo { width: calc(var(--seed-dimension-x16) * 2); height: auto; }
+.au-login__title { text-wrap: balance; }
+/* 말 덩어리 줄끝 규칙 (pv-36): 한글은 어절 단위(keep-all) + 줄 길이 고르게(balance). 붙여야 할 낱말은 content.json 의 줄바꿈 없는 공백(U+00A0) */
+.au-onb__sub, .au-login__error, .au-login__error *, .au-sheet [class*="seed-callout__description"], .au-sheet__foot * { word-break: keep-all; overflow-wrap: break-word; text-wrap: balance; }
+.au-login__actions { padding: var(--seed-dimension-x3) var(--seed-dimension-x5) calc(var(--seed-dimension-x3) + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: var(--seed-dimension-x3); }
+.au-login__buttons { display: flex; flex-direction: column; gap: var(--seed-dimension-x2_5); }
+.au-login__browse { align-self: center; }
+.au-login__error { display: flex; flex-direction: column; gap: var(--seed-dimension-x2); margin-bottom: var(--seed-dimension-x1); } /* [다시 시도] ~ 카카오 = 시트 gap x3 + x1 = x4 (방식 버튼 간격 x2_5 보다 넓게 — 두 묶음) */
+.au-login__error [class*="seed-callout__description"] { text-wrap: balance; }
+.au-login__actions [class*="seed-action-button"] { width: 100%; }
+.au-login__actions .au-login__browse { width: auto; }
+
+/* 소셜 버튼 — 같은 폭 · 같은 높이. 심볼은 왼쪽 고정 칸, 글은 가운데. 카카오만 공식 노랑(주), 나머지는 흰 면 + 선 */
+.au-social { position: relative; width: 100%; justify-content: center; }
+.au-social__sym { position: absolute; left: var(--seed-dimension-x5); top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: var(--seed-dimension-x6); height: var(--seed-dimension-x6); }
+.au-social__label { font-weight: var(--seed-font-weight-bold); padding: 0 var(--seed-dimension-x8); }
+.au-social[data-provider="kakao"] { background: var(--au-kakao-bg) !important; color: var(--au-kakao-fg) !important; border-color: transparent !important; }
+.au-social[data-provider="kakao"]:active { filter: brightness(0.95); }
+.au-social[data-provider="naver"] .au-social__sym { color: var(--au-naver-mark); }
+.au-social[data-provider="apple"] .au-social__sym { color: var(--seed-color-fg-neutral); }
+.au-social[data-provider="naver"] .au-social__label, .au-social[data-provider="apple"] .au-social__label, .au-social[data-provider="phone"] .au-social__label { font-weight: var(--seed-font-weight-medium); }
+.au-social[data-provider="phone"] .au-social__sym { color: var(--seed-color-fg-neutral-muted); }
+/* 처리 중 — 네 방식 모두 잠긴다. 고른 방식은 버튼 안 진행 표시 + 글, 나머지는 심볼 · 글 · 면이 함께 같은 정도로 흐려진다(카카오 노랑도) */
+.au-social[data-lock] { pointer-events: none; }
+.au-social[data-lock="locked"] { opacity: 0.4; }
+.au-social[data-lock="busy"] { cursor: progress; }
+.au-busy { display: inline-flex; align-items: center; gap: var(--seed-dimension-x2_5); }
+.au-busy__text { font-weight: var(--seed-font-weight-bold); }
+.au-spin { --track-color: color-mix(in srgb, currentColor 25%, transparent); --range-color: currentColor; flex: none; }
+
+/* 시트 */
+/* 시트 최소 높이: 뒤 화면 방식 버튼 묶음(윗변 y≈514 @844)을 모든 시트가 덮는다 — 버튼 조각이 시트 윗변에 걸리지 않게 (pv-37) */
+.au-sheet { background: var(--seed-color-bg-layer-default); min-height: calc(var(--seed-dimension-x16) * 5.5); }
+.au-sheet, .au-sheet * { word-break: keep-all; overflow-wrap: break-word; }
+.au-sheet { display: flex; flex-direction: column; }
+.au-sheet [class*="seed-bottom-sheet__footer"] { margin-top: auto; }
+.au-sheet__head { position: relative; padding-top: var(--seed-dimension-x2); }
+.au-sheet__body { display: flex; flex-direction: column; gap: var(--seed-dimension-x4); padding-bottom: var(--seed-dimension-x4); }
+.au-sheet__foot { display: flex; flex-direction: column; gap: var(--seed-dimension-x3); padding-bottom: var(--seed-dimension-x4); }
+.au-sheet [class*="seed-action-button"] { width: 100%; }
+.au-progress { display: block; }
+.au-reason { margin: 0; text-align: left; font-size: var(--seed-font-size-t4); line-height: 1.5; color: var(--seed-color-fg-neutral-muted); }
+.au-consent { display: flex; align-items: center; min-height: var(--seed-dimension-x14); padding: 0 var(--seed-dimension-x4); border-radius: var(--seed-radius-r3); background: var(--seed-color-bg-layer-basement); }
+.au-step { display: flex; align-items: center; gap: var(--seed-dimension-x3); padding: var(--seed-dimension-x2) var(--seed-dimension-x14) var(--seed-dimension-x3) var(--seed-dimension-x4); }
+.au-sheet__head > .au-hero { margin-left: var(--seed-dimension-x4); }
+.au-sheet [class*="seed-action-button"][disabled]:not([data-loading]) { box-shadow: inset 0 0 0 1px var(--seed-color-stroke-neutral-weak); }
+.au-step__bars { display: flex; gap: var(--seed-dimension-x1_5); flex: 1; }
+.au-step__bar { flex: 1; height: var(--seed-dimension-x1_5); border-radius: var(--seed-radius-full); background: var(--seed-color-stroke-neutral-muted); }
+.au-step__bar[data-on] { background: var(--seed-color-bg-positive-solid); }
+.au-step__label { flex: none; font-size: var(--seed-font-size-t4); font-weight: var(--seed-font-weight-bold); color: var(--seed-color-fg-positive-contrast); }
+/* rv-87 저장 중 입력칸 — disabled 가 아니라 읽기 전용: 이름 글자는 또렷하게(fg-neutral), 잠김은 면 색(basement)으로만 표현 */
+.au-field--saving { background: var(--seed-color-bg-layer-basement); cursor: progress; }
+.au-field--saving input { color: var(--seed-color-fg-neutral); -webkit-text-fill-color: var(--seed-color-fg-neutral); cursor: progress; }
+/* rv-86 단계 글자 오른쪽 끝 ↔ 닫기 버튼 왼쪽 끝 최소 간격 x3 — 오른쪽 비움 x14 가 닫기 버튼 자리(앞)와 x3 을 함께 만든다 (360 · 390 · 430 측정 12) */
+
+/* ui-07 · 예외 한 모양 (design-rules §20.3) — 본문 가운데에서 약간 위(아래 보정 x16), 아래 고정 흰 행동 영역 */
+.au-exc-page { justify-content: space-between; }
+.au-exc { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--seed-dimension-x3); padding: 0 var(--seed-dimension-x6) var(--seed-dimension-x16); text-align: center; }
+.au-exc h1, .au-exc p { margin: 0; text-wrap: balance; }
+.au-exc-bottom { background: var(--seed-color-bg-layer-default); border-radius: var(--seed-radius-r6) var(--seed-radius-r6) 0 0; padding: var(--seed-dimension-x4) var(--seed-dimension-x5) calc(var(--seed-dimension-x4) + env(safe-area-inset-bottom)); }
+.au-exc-bottom [class*="seed-action-button"] { width: 100%; }

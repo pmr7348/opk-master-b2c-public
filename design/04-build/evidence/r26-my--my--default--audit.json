@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "r26-my",
+  "phase": "audit",
+  "screen": "my",
+  "state": "default",
+  "overlay": null,
+  "url": "/my?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:178c4535ba6f934e25656aa9b7d63e705d621df5885207a43017c0ca634012ae",
+  "measuredAt": "2026-11-10T08:33:05.613Z",
+  "screenshot": "design/04-build/evidence/r26-my--my--default--audit.png",
+  "elements": [
+    {
+      "selector": ".seed-avatar__fallback",
+      "index": 0,
+      "tag": "div.seed-avatar__fallback.seed-avatar__fallback--size_56",
+      "text": "홍",
+      "disabled": false,
+      "rect": {
+        "x": 36,
+        "y": 88,
+        "width": 56,
+        "height": 56
+      },
+      "fontSize": "20px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textFrom": "div.seed-avatar__fallback.seed-avatar__fallback--size_56",
+      "backgroundColor": "rgb(42, 127, 58)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "section.seed-box.card"
+      },
+      "surface": "rgb(42, 127, 58)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 42,
+            "y": 116
+          },
+          "rgb": "rgb(42, 127, 58)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 32,
+            "y": 116
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 5.01,
+        "surfaceOnBackdrop": 5.01,
+        "pixelSurfaceOnBackdrop": 5.01
+      }
+    },
+    {
+      "selector": ".btab [aria-current], .btab__item--active, [aria-current=page]",
+      "index": 0,
+      "tag": "button.tabbar__tab",
+      "text": "마이",
+      "disabled": false,
+      "rect": {
+        "x": 257.3,
+        "y": 784,
+        "width": 124.7,
+        "height": 56
+      },
+      "fontSize": "13px",
+      "fontWeight": "700",
+      "color": "rgb(31, 106, 46)",
+      "textFrom": "span.tabbar__label",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "nav.tabbar"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 263.3,
+            "y": 812
+          },
+          "rgb": "rgb(255, 255, 255)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 253.3,
+            "y": 812
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 6.65,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 1
+      }
+    }
+  ]
+}

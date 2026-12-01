@@ -1,0 +1,303 @@
+/* 스플래시 · 온보딩 · 로그인 시작 + 로그인 · 가입 시트 (design-rules §19 · 값은 SEED 토큰만) */
+.touch-x12 {
+  min-width: var(--seed-dimension-x12);
+  min-height: var(--seed-dimension-x12);
+}
+
+/* 3D 그래픽 — 투명 PNG · 고정 정사각 칸 · contain · 장식 */
+.gfx {
+  flex: none;
+  display: block;
+  object-fit: contain;
+}
+
+/* 스플래시 */
+.splash {
+  align-items: center;
+  justify-content: center;
+  gap: var(--seed-dimension-x6);
+  padding: var(--seed-dimension-x6);
+  box-sizing: border-box;
+}
+.splash__logo {
+  width: calc(var(--seed-dimension-x16) * 2.5);
+  height: auto;
+}
+.splash__error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--seed-dimension-x3);
+}
+.splash__error p {
+  margin: 0;
+  max-width: calc(var(--seed-dimension-x16) * 4.5);
+  text-align: center;
+  text-wrap: balance;
+  font-size: var(--seed-font-size-t6);
+  line-height: 1.5;
+  color: var(--seed-color-fg-neutral-muted);
+}
+.splash__retry {
+  min-width: calc(var(--seed-dimension-x16) * 2);
+}
+
+/* 온보딩 — 면 한 장(bg-layer-default). [그래픽 240 고정 → 글 → 점] 한 묶음을 상단 줄과 하단 버튼 사이 세로 가운데에 둔다 (design-rules §19.2 · onb-1~7) */
+.page.onb {
+  background: var(--seed-color-bg-layer-default);
+}
+.onb__bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: var(--seed-dimension-x12);
+  padding: 0 var(--seed-dimension-x2);
+  background: transparent;
+}
+.onb__main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 var(--seed-dimension-x6);
+}
+.onb__group {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: center;
+  touch-action: pan-y;
+}
+.onb__gfx {
+  position: relative;
+  flex: none;
+  align-self: center;
+  width: calc(var(--seed-dimension-x16) * 3.75);
+  height: calc(var(--seed-dimension-x16) * 3.75);
+  margin-bottom: var(--seed-dimension-x6);
+}
+/* 접지 그림자 — 그림 밑 은은한 타원 (bg-neutral-weak) */
+.onb__gfx::before {
+  content: "";
+  position: absolute;
+  left: 18%;
+  right: 18%;
+  bottom: var(--seed-dimension-x2);
+  height: var(--seed-dimension-x5);
+  border-radius: 50%;
+  background: var(--seed-color-bg-neutral-weak);
+  filter: blur(var(--seed-dimension-x2));
+}
+.onb__gfx .gfx {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.onb__text {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: calc(var(--seed-line-height-t11) * 2 + var(--seed-dimension-x4) + var(--seed-font-size-t6) * 3);
+  margin-bottom: var(--seed-dimension-x4);
+}
+.onb__title {
+  margin: 0;
+  font-size: var(--seed-font-size-t11);
+  line-height: var(--seed-line-height-t11);
+  font-weight: var(--seed-font-weight-bold);
+  text-wrap: balance;
+}
+.onb__sub {
+  margin: var(--seed-dimension-x4) 0 0;
+  font-size: var(--seed-font-size-t6);
+  line-height: 1.5;
+  color: var(--seed-color-fg-neutral-muted);
+  word-break: keep-all;
+  text-wrap: balance;
+}
+.onb__bottom {
+  position: relative;
+  margin-top: auto;
+  z-index: 1;
+  padding: var(--seed-dimension-x3) var(--seed-dimension-x5) calc(var(--seed-dimension-x4) + env(safe-area-inset-bottom));
+  background: transparent;
+}
+.onb__bottom .seed-action-button {
+  width: 100%;
+}
+
+/* 로그인 시작 — design-rules §20.19 */
+.page.login {
+  background: var(--seed-color-bg-layer-default);
+}
+.login__top {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--seed-dimension-x4) var(--seed-dimension-x6);
+  text-align: center;
+}
+.login__brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--seed-dimension-x3);
+}
+.login__gfx {
+  position: relative;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: calc(var(--seed-dimension-x16) * 4);
+  height: calc(var(--seed-dimension-x16) * 4);
+}
+.login__gfx::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--seed-radius-full);
+  background: var(--seed-color-bg-positive-weak);
+}
+/* error: 그래픽 칸 128 (pv-35 — 첫 화면에 Callout · 다시 시도 · 방식 4 · 둘러보기) */
+.login[data-error] .login__gfx {
+  width: calc(var(--seed-dimension-x16) * 2);
+  height: calc(var(--seed-dimension-x16) * 2);
+}
+.login__id {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--seed-dimension-x3);
+}
+/* 로고 가로 128 (§20.22) */
+.login__logo {
+  width: calc(var(--seed-dimension-x16) * 2);
+  height: auto;
+}
+.login__title {
+  margin: 0;
+  font-size: var(--seed-font-size-t10);
+  line-height: var(--seed-line-height-t10);
+  font-weight: var(--seed-font-weight-bold);
+  text-wrap: balance;
+}
+.login__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x3);
+  box-sizing: border-box;
+  padding: var(--seed-dimension-x3) var(--seed-dimension-x5) calc(var(--seed-dimension-x3) + env(safe-area-inset-bottom));
+}
+.login__buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2_5);
+}
+.login__browse {
+  align-self: center;
+}
+.login__error {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seed-dimension-x2);
+}
+.login__error,
+.login__error * {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+.login__error .seed-action-button {
+  width: 100%;
+}
+
+/* 시트 — 로그인 · 가입 공통 (design-rules §19.4 · pv-37) */
+/* 최소 높이: 뒤 화면 방식 버튼 묶음(윗변 y≈514 @844)을 시트가 덮는다. 푸터(주 버튼)는 시트 바닥에 붙는다 */
+.sheet-opk--min {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(var(--seed-dimension-x16) * 5.5);
+}
+.sheet-opk--min .seed-bottom-sheet__footer {
+  margin-top: auto;
+}
+.sheet-opk [class*="seed-callout__description"],
+.sheet-reason {
+  word-break: keep-all;
+  text-wrap: balance;
+}
+.sheet-reason {
+  margin: 0;
+  text-align: left;
+  font-size: var(--seed-font-size-t4);
+  line-height: 1.5;
+  color: var(--seed-color-fg-neutral-muted);
+}
+.sheet-consent {
+  display: flex;
+  align-items: center;
+  min-height: var(--seed-dimension-x14);
+  padding: 0 var(--seed-dimension-x4);
+  border-radius: var(--seed-radius-r3);
+  background: var(--seed-color-bg-layer-basement);
+}
+.lstep {
+  display: flex;
+  align-items: center;
+  gap: var(--seed-dimension-x3);
+  padding: var(--seed-dimension-x2) calc(var(--seed-dimension-x14) + var(--seed-dimension-x3)) var(--seed-dimension-x3) var(--seed-dimension-x4);
+}
+.lstep .lstep__bars {
+  flex: 1;
+  padding: 0;
+}
+.lstep__label {
+  flex: none;
+  font-size: var(--seed-font-size-t4);
+  font-weight: var(--seed-font-weight-bold);
+  color: var(--seed-color-fg-positive-contrast);
+}
+.sheet-saving {
+  display: block;
+}
+.sheet-saving__inner {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--seed-dimension-x2_5);
+}
+.sheet-saving__text {
+  font-weight: var(--seed-font-weight-bold);
+}
+.sheet-saving__spin {
+  --track-color: color-mix(in srgb, currentColor 25%, transparent);
+  --range-color: currentColor;
+  flex: none;
+}
+.sheet-opk--auth .sheet-footer {
+  gap: var(--seed-dimension-x3);
+}
+.login__hero {
+  position: relative;
+  width: calc(var(--seed-dimension-x16) * 3.5);
+  height: calc(var(--seed-dimension-x16) * 3.5);
+}
+.login[data-error] .login__hero {
+  width: calc(var(--seed-dimension-x16) * 1.75);
+  height: calc(var(--seed-dimension-x16) * 1.75);
+}
+
+/* 저장 중 이름 입력칸 — disabled 대신 읽기 전용: 글자는 그대로 또렷, 잠김은 면(basement)으로 (rv-87 · §19.8) */
+.name-field--saving,
+.name-field--saving input {
+  background: var(--seed-color-bg-layer-basement);
+  color: var(--seed-color-fg-neutral);
+  -webkit-text-fill-color: var(--seed-color-fg-neutral);
+  cursor: progress;
+}

@@ -1,0 +1,110 @@
+{
+  "tool": "measure",
+  "tag": "rv-98",
+  "phase": "after",
+  "screen": "home",
+  "state": "default",
+  "overlay": "case-detail-sheet",
+  "url": "/home?state=default",
+  "viewport": {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2
+  },
+  "codeHash": "sha256:bb159c46e7186e456f34feb1323c4776e5590ca964db92c9d237856015944611",
+  "measuredAt": "2026-11-09T00:32:08.387Z",
+  "screenshot": "design/04-build/evidence/rv-98--home--default--case-detail-sheet--after.png",
+  "elements": [
+    {
+      "selector": "[data-testid=case-detail-rating]",
+      "index": 0,
+      "tag": "div.casedetail__rating",
+      "text": "5",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 1330,
+        "width": 358,
+        "height": 22
+      },
+      "fontSize": "16px",
+      "fontWeight": "700",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "span.casedetail__score",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 1341
+          },
+          "rgb": "rgb(43, 128, 36)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 1341
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 4.98
+      }
+    },
+    {
+      "selector": "[data-testid=case-detail-quote]",
+      "index": 0,
+      "tag": "p.casedetail__quote",
+      "text": "시간 약속을 잘 지키시고 마무리도 깔끔했어요",
+      "disabled": false,
+      "rect": {
+        "x": 16,
+        "y": 1360,
+        "width": 358,
+        "height": 24
+      },
+      "fontSize": "18px",
+      "fontWeight": "400",
+      "color": "rgb(26, 28, 32)",
+      "textFrom": "p.casedetail__quote",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "opacity": 1,
+      "backdrop": {
+        "color": "rgb(255, 255, 255)",
+        "from": "div.seed-bottom-sheet__content.seed-bottom-sheet__content--headerAlign_left"
+      },
+      "surface": "rgb(255, 255, 255)",
+      "pixel": {
+        "surface": {
+          "at": {
+            "x": 22,
+            "y": 1372
+          },
+          "rgb": "rgb(26, 28, 32)"
+        },
+        "backdrop": {
+          "at": {
+            "x": 12,
+            "y": 1372
+          },
+          "rgb": "rgb(255, 255, 255)"
+        }
+      },
+      "contrast": {
+        "textOnSurface": 17.06,
+        "surfaceOnBackdrop": 1,
+        "pixelSurfaceOnBackdrop": 17.06
+      }
+    }
+  ]
+}

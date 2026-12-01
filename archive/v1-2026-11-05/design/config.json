@@ -1,0 +1,9 @@
+{
+  "projectId": "opk-master-b2c-ff2c69",
+  "devPort": 5412,
+  "viewports": {
+    "mobile": { "width": 390, "height": 844 },
+    "desktop": { "width": 1440, "height": 900 }
+  },
+  "referenceSource": ["uibowl", "capture"]
+}
